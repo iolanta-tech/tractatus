@@ -1,0 +1,7 @@
+include = ["jeeves.py"]
+
+[lint]
+select = ["TID251"]
+
+[lint.flake8-tidy-imports.banned-api]
+subprocess.msg = "Use sh to run external commands."
