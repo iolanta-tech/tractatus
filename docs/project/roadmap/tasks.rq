@@ -1,0 +1,15 @@
+PREFIX pm: <https://vocab.methodandstructure.com/process-model#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?roadmap_item ?title ?kind ?status ?blocker
+WHERE {
+  VALUES ?type { pm:Task pm:Goal }
+  ?roadmap_item a ?type ; rdfs:label ?title .
+  BIND(IF(?type = pm:Task, "task", "goal") AS ?kind)
+  OPTIONAL {
+    ?roadmap_item pm:status ?state .
+    BIND(REPLACE(STR(?state), "^urn:roadmap:status:", "") AS ?status)
+  }
+  OPTIONAL { ?blocker <urn:tractatus:vocabulary:blocks> ?roadmap_item }
+}
+ORDER BY ?roadmap_item
