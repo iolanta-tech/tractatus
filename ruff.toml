@@ -1,4 +1,4 @@
-include = ["jeeves.py"]
+include = ["jeeves/**/*.py"]
 
 [lint]
 select = ["TID251"]
