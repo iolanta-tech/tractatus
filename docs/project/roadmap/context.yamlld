@@ -1,0 +1,29 @@
+"@context":
+  pm: https://vocab.methodandstructure.com/process-model#
+  ibis: https://vocab.methodandstructure.com/ibis#
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  title: rdfs:label
+  status:
+    "@id": pm:status
+    "@type": "@vocab"
+    "@context":
+      "@vocab": "urn:roadmap:status:"
+  blockedBy:
+    "@reverse": urn:tractatus:vocabulary:blocks
+    "@type": "@id"
+  blocks:
+    "@id": urn:tractatus:vocabulary:blocks
+    "@type": "@id"
+"@type": http://www.w3.org/ns/json-ld#Context
+http://schema.org/contentUrl:
+  "@id": urn:tractatus:roadmap
+$included:
+  - $id: urn:roadmap:status:open
+    $type: ibis:State
+    rdfs:label: open
+  - $id: urn:roadmap:status:closed
+    $type: ibis:State
+    rdfs:label: closed
+  - $id: urn:roadmap:status:cancelled
+    $type: ibis:State
+    rdfs:label: cancelled
