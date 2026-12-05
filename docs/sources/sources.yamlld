@@ -1,0 +1,60 @@
+"@context":
+  schema: https://schema.org/
+  dcterms: http://purl.org/dc/terms/
+  source:
+    "@id": dcterms:source
+    "@type": "@id"
+  license:
+    "@id": dcterms:license
+    "@type": "@id"
+$id: sources.yamlld
+$type: schema:Dataset
+schema:hasPart:
+  - $id: gutenberg-1922-bilingual.tex
+    $type: schema:DigitalDocument
+    source: https://www.gutenberg.org/files/5740/5740-t/5740-t.tex
+    dcterms:rights: Project Gutenberg identifies this 1922 edition as public domain in the United States.
+  - $id: gutenberg-1922-bilingual.pdf
+    $type: schema:DigitalDocument
+    source: https://www.gutenberg.org/files/5740/5740-pdf.pdf
+    dcterms:rights: Project Gutenberg identifies this 1922 edition as public domain in the United States.
+  - $id: max-planck-1921-german.pdf
+    $type: schema:DigitalDocument
+    source: https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content
+    dcterms:rights: A scan of the 1921 German original; the scan's reuse terms have not been established.
+  - $id: wittgenstein-project-english.html.txt
+    $type: schema:DigitalDocument
+    source: https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_(English)
+    dcterms:rights: The 1922 translation is public domain in the United States; webpage reuse terms have not been established.
+  - $id: wittgenstein-project-german.html.txt
+    $type: schema:DigitalDocument
+    source: https://www.wittgensteinproject.org/w/index.php/Logisch-philosophische_Abhandlung
+    dcterms:rights: The 1922 German text is public domain in the United States; webpage reuse terms have not been established.
+  - $id: iowa-map.html.txt
+    $type: schema:DigitalDocument
+    source: https://tractatus.lib.uiowa.edu/map/
+    dcterms:rights: Reuse terms for the map page have not been established.
+  - $id: iowa-map-bundle.js.txt
+    $type: schema:DigitalDocument
+    source: https://tractatus.lib.uiowa.edu/map/js/bundle.js
+    dcterms:rights: The bundle includes copyrighted translations; reuse terms have not been established.
+  - $id: wikisource-spanish.html.txt
+    $type: schema:DigitalDocument
+    source: https://es.wikisource.org/wiki/Tractatus_Logico-Philosophicus
+    license: https://creativecommons.org/licenses/by-sa/4.0/
+  - $id: wittgenstein-project-spanish.pdf
+    $type: schema:DigitalDocument
+    source: https://books.wittgensteinproject.org/pdf/spanish/Tratado%20l%C3%B3gico-filos%C3%B3fico.pdf
+    license: https://creativecommons.org/licenses/by-sa/4.0/
+  - $id: wittgenstein-project-italian.pdf
+    $type: schema:DigitalDocument
+    source: https://books.wittgensteinproject.org/pdf/italian/Tractatus%20logico-philosophicus%20%28italiano%29.pdf
+    license: https://creativecommons.org/licenses/by-sa/4.0/
+  - $id: wittgenstein-project-portuguese.pdf
+    $type: schema:DigitalDocument
+    source: https://books.wittgensteinproject.org/pdf/portuguese/Tractatus%20Logico-Philosophicus%20%28portugu%C3%AAs%29.pdf
+    license: https://creativecommons.org/licenses/by/4.0/
+  - $id: wittgenstein-project-hindi.html.txt
+    $type: schema:DigitalDocument
+    source: https://www.wittgensteinproject.org/w/index.php/%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%9F%E0%A4%B8_%E0%A4%B2%E0%A5%89%E0%A4%9C%E0%A4%BF%E0%A4%95%E0%A5%8B-%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B2%E0%A5%8B%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%95%E0%A4%B8
+    license: https://creativecommons.org/licenses/by-sa/4.0/
