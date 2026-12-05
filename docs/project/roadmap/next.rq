@@ -1,0 +1,19 @@
+PREFIX pm: <https://vocab.methodandstructure.com/process-model#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?task ?title WHERE {
+  ?task a pm:Task ; rdfs:label ?title .
+  FILTER NOT EXISTS {
+    ?task pm:status ?task_status .
+    FILTER(?task_status != <urn:roadmap:status:open>)
+  }
+  FILTER NOT EXISTS {
+    ?blocker <urn:tractatus:vocabulary:blocks> ?task .
+    FILTER NOT EXISTS { ?blocker pm:status <urn:roadmap:status:closed> }
+  }
+  FILTER NOT EXISTS {
+    ?blocker <urn:tractatus:vocabulary:blocks> ?task ; pm:status ?blocker_status .
+    FILTER(?blocker_status != <urn:roadmap:status:closed>)
+  }
+}
+ORDER BY ?task
