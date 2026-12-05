@@ -1,0 +1,14 @@
+PREFIX pm: <https://vocab.methodandstructure.com/process-model#>
+
+SELECT DISTINCT ?item ?issue WHERE {
+  {
+    ?item <urn:tractatus:vocabulary:blocks>+ ?item .
+    BIND("cycle" AS ?issue)
+  }
+  UNION {
+    ?item pm:status ?first_status, ?second_status .
+    FILTER(?first_status != ?second_status)
+    BIND("conflicting statuses" AS ?issue)
+  }
+}
+ORDER BY ?item ?issue
