@@ -1,10 +1,30 @@
 site_name: Tractatus Logico-Philosophicus
 theme:
   name: material
+  features:
+    - navigation.tabs
+    - navigation.indexes
+nav:
+  - Reading:
+      - index.md
+      - Sources: sources/index.md
+  - Project:
+      - project/index.md
+      - Roadmap: project/roadmap/index.md
+      - Decisions: project/decisions/index.md
 plugins:
   - search
   - macros:
       modules:
         - mkdocs_macros_sparqld
+markdown_extensions:
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 exclude_docs: |
   **/AGENTS.md
