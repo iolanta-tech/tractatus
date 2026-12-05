@@ -1,0 +1,14 @@
+"@context":
+  "@vocab": "urn:tractatus:"
+  schema: https://schema.org/
+  source:
+    "@id": http://purl.org/dc/terms/source
+    "@type": "@id"
+  sourceDownload:
+    "@type": "@id"
+  remark:
+    "@type": "@id"
+  text: schema:text
+"@type": http://www.w3.org/ns/json-ld#Context
+http://schema.org/contentUrl:
+  "@id": urn:tractatus:context:edition
