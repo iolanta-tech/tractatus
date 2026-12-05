@@ -6,7 +6,9 @@ dependencies = [
     "jeeves-shell>=2.3.4",
     "mkdocs-macros-sparqld>=0.3.2",
     "mkdocs-material>=9.8.2",
+    "PyYAML>=6",
     "sh>=2.4.0",
+    "typer>=0.29",
 ]
 
 [dependency-groups]
