@@ -852,7 +852,9 @@ dependencies = [
     { name = "jeeves-shell" },
     { name = "mkdocs-macros-sparqld" },
     { name = "mkdocs-material" },
+    { name = "pyyaml" },
     { name = "sh" },
+    { name = "typer" },
 ]
 
 [package.dev-dependencies]
@@ -865,7 +867,9 @@ requires-dist = [
     { name = "jeeves-shell", specifier = ">=2.3.4" },
     { name = "mkdocs-macros-sparqld", specifier = ">=0.3.2" },
     { name = "mkdocs-material", specifier = ">=9.8.2" },
+    { name = "pyyaml", specifier = ">=6" },
     { name = "sh", specifier = ">=2.4.0" },
+    { name = "typer", specifier = ">=0.29" },
 ]
 
 [package.metadata.requires-dev]
