@@ -6,4 +6,4 @@ hide:
 
 # :material-clipboard-text-outline: Decisions
 
-The project has yet to publish a decision record.
+- [Show parent remarks in the table of contents](show-parent-remarks.md)
