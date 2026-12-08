@@ -1,13 +1,15 @@
 ---
-hide:
-  - toc
 icon: material/book-open-page-variant
+hide:
+  - navigation
 ---
 
-# :material-book-open-page-variant: [Tractatus Logico-Philosophicus](https://www.gutenberg.org/ebooks/5740)
+# :material-book-open-page-variant: Tractatus Logico-Philosophicus
 
-[Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLogiPhil)
-explores how language represents the world & where the limits of meaningful
-speech lie. The book develops seven main propositions through numbered remarks.
+By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLogiPhil). Translated by David Pears & Brian McGuinness.
 
-[Find an edition or translation](sources/index.md).
+The text comes from the [University of Iowa Tractatus Map](https://tractatus.lib.uiowa.edu/).
+Where that text is unavailable, the page uses the 1922 Ogden–Ramsey translation.
+[Find other editions](sources/index.md).
+
+{{ english_translation() }}
