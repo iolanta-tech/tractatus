@@ -13,10 +13,27 @@ import yaml
 
 _DOCUMENTATION = Path(__file__).resolve().parents[1] / "docs"
 _GUTENBERG = "gutenberg-1922"
+_PEARS_MCGUINNESS = "pears-mcguinness"
+_IOWA_SOURCE = "iowa-map-bundle.js.txt"
+_IOWA_EXPORT = "e.exports={sections:["
 _SOURCE_NAME = "gutenberg-1922-bilingual.tex"
 _SOURCE_URL = "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex"
 _EDITION_IRI = f"urn:tractatus:edition:{_GUTENBERG}"
 _EDITION_CONTEXT = "urn:tractatus:context:edition"
+
+_JS_STRING = r"""(?:"(?:\\[\s\S]|[^"\\])*"|'(?:\\[\s\S]|[^'\\])*')"""
+_IOWA_FIELD = rf"\w+:(?:-?\d+|{_JS_STRING})"
+_IOWA_RECORD = re.compile(rf"\{{{_IOWA_FIELD}(?:,{_IOWA_FIELD})*\}}")
+_IOWA_STRING_FIELD = re.compile(rf"(\w+):({_JS_STRING})")
+_JS_ESCAPE = re.compile(r"\\(x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|.)", re.DOTALL)
+_JS_LITERAL_ESCAPES = {
+    "\\": "\\",
+    '"': '"',
+    "'": "'",
+    "n": "\n",
+    "r": "\r",
+    "t": "\t",
+}
 
 _PROPOSITION = re.compile(r"\\Proposition([EG])\{([1-7](?:\.[0-9]+)?)\}")
 _TOKEN = re.compile(r"\\[A-Za-z]+[ \t]*|\\[\s\S]|%[^\n]*\n?|[{}$]|[^\\%{}$]+")
@@ -354,6 +371,31 @@ def _edition_document(
     }
 
 
+def _write_editions(
+    directory: Path, edition: str, documents: dict[str, dict[str, Any]]
+) -> tuple[Path, ...]:
+    edition_directory = directory / "editions" / edition
+    edition_directory.mkdir(parents=True, exist_ok=True)
+    results = []
+    with TemporaryDirectory(dir=edition_directory) as temporary:
+        for language, document in documents.items():
+            result = edition_directory / f"{language}.yamlld"
+            output = yaml.dump(
+                document,
+                Dumper=_PassageDumper,
+                allow_unicode=True,
+                sort_keys=False,
+                width=100,
+            )
+            temporary_path = Path(temporary) / result.name
+            temporary_path.write_text(output, encoding="utf-8")
+            temporary_path.chmod(0o644)
+            results.append(result)
+        for result in results:
+            (Path(temporary) / result.name).replace(result)
+    return tuple(results)
+
+
 def _parse_gutenberg(directory: Path) -> tuple[Path, ...]:
     source_path = directory / "sources" / _SOURCE_NAME
     source = source_path.read_text(encoding="utf-8")
@@ -379,29 +421,78 @@ def _parse_gutenberg(directory: Path) -> tuple[Path, ...]:
     ):
         raise ValueError("Expected the 526 propositions from 1 to 7 in each language")
 
-    edition_directory = directory / "editions" / _GUTENBERG
-    edition_directory.mkdir(parents=True, exist_ok=True)
-    results = []
-    with TemporaryDirectory(dir=edition_directory) as temporary:
-        for language, passages in (("en", english), ("de", german)):
-            result = edition_directory / f"{language}.yamlld"
-            output = yaml.dump(
-                _edition_document(language, passages),
-                Dumper=_PassageDumper,
-                allow_unicode=True,
-                sort_keys=False,
-                width=100,
-            )
-            temporary_path = Path(temporary) / result.name
-            temporary_path.write_text(output, encoding="utf-8")
-            temporary_path.chmod(0o644)
-            results.append(result)
-        for result in results:
-            (Path(temporary) / result.name).replace(result)
-    return tuple(results)
+    return _write_editions(
+        directory,
+        _GUTENBERG,
+        {"en": _edition_document("en", english), "de": _edition_document("de", german)},
+    )
 
 
-_PARSERS = {_GUTENBERG: _parse_gutenberg}
+def _decode_js_string(literal: str) -> str:
+    def decode(match: re.Match[str]) -> str:
+        escape = match[1]
+        if escape in _JS_LITERAL_ESCAPES:
+            return _JS_LITERAL_ESCAPES[escape]
+        if len(escape) > 1:
+            return chr(int(escape[1:], 16))
+        raise ValueError(f"Unsupported JavaScript escape {match[0]!r} in Iowa text")
+
+    return _JS_ESCAPE.sub(decode, literal[1:-1])
+
+
+def _iowa_passages(bundle: str) -> dict[str, str]:
+    # The first sections export is the Tractatus. Later exports are related works.
+    _, _, export = bundle.partition(_IOWA_EXPORT)
+    section, closing, _ = export.partition("]}},function(e){")
+    records = _IOWA_RECORD.findall(section)
+    if not closing or ",".join(records) != section:
+        raise ValueError("Expected the Tractatus sections export in the Iowa bundle")
+
+    passages = {}
+    labels = set()
+    for record in records:
+        fields = dict(_IOWA_STRING_FIELD.findall(record))
+        number = _decode_js_string(fields.get("label", '""'))
+        if not re.fullmatch(r"[1-7](?:\.[0-9]+)?", number) or number in labels:
+            raise ValueError(f"Unexpected Iowa proposition {number!r}")
+        labels.add(number)
+        if "pmc" in fields:
+            text = _decode_js_string(fields["pmc"])
+            if text:
+                passages[number] = text
+    if not {"1", "2", "3", "4", "5", "6", "7"} <= passages.keys():
+        raise ValueError("Expected all seven primary Pears–McGuinness passages")
+    return passages
+
+
+def _parse_pears_mcguinness(directory: Path) -> tuple[Path, ...]:
+    bundle = (directory / "sources" / _IOWA_SOURCE).read_text(encoding="utf-8")
+    passages = _iowa_passages(bundle)
+    edition_iri = f"urn:tractatus:edition:{_PEARS_MCGUINNESS}"
+    document = {
+        "@context": [
+            _EDITION_CONTEXT,
+            {"text": {"@id": "schema:text", "@language": "en"}},
+        ],
+        "$id": edition_iri,
+        "$type": "Edition",
+        "schema:name": "Tractatus Logico-Philosophicus, Pears–McGuinness translation",
+        "source": f"sparqld:sources/{_IOWA_SOURCE}",
+        "passages": [
+            {
+                "$id": f"{edition_iri}:en:{number}",
+                "$type": "Passage",
+                "remark": f"urn:tractatus:remark:{number}",
+                "number": number,
+                "text": passages[number],
+            }
+            for number in sorted(passages)
+        ],
+    }
+    return _write_editions(directory, _PEARS_MCGUINNESS, {"en": document})
+
+
+_PARSERS = {_GUTENBERG: _parse_gutenberg, _PEARS_MCGUINNESS: _parse_pears_mcguinness}
 
 
 def parse(edition: Annotated[str | None, typer.Argument()] = None) -> None:
