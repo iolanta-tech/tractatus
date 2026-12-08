@@ -1,4 +1,4 @@
-"""Regression checks for the extracted Gutenberg edition."""
+"""Regression checks for extracted Tractatus editions."""
 
 import re
 import unittest
@@ -10,7 +10,12 @@ from tempfile import TemporaryDirectory
 
 import yaml
 
-from jeeves.parse import _parse_gutenberg, _passages
+from jeeves.parse import (
+    _iowa_passages,
+    _parse_gutenberg,
+    _parse_pears_mcguinness,
+    _passages,
+)
 
 
 class GutenbergParserTest(unittest.TestCase):
@@ -94,3 +99,46 @@ class GutenbergParserTest(unittest.TestCase):
             _passages(r"\PropositionE{1}{\unknown{body}}", "en", "E")
         with self.assertRaisesRegex(ValueError, r"Unexpected E proposition 1"):
             _passages(r"\PropositionE{1}{First}\PropositionE{1}{Second}", "en", "E")
+
+
+class IowaParserTest(unittest.TestCase):
+    def test_reproduces_pears_mcguinness_edition(self):
+        documentation = Path(__file__).resolve().parents[1] / "docs"
+        source = documentation / "sources" / "iowa-map-bundle.js.txt"
+        with TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            (directory / "sources").mkdir()
+            copyfile(source, directory / "sources" / source.name)
+            (result,) = _parse_pears_mcguinness(directory)
+            output = result.read_bytes()
+            self.assertEqual(
+                output,
+                (documentation / result.relative_to(directory)).read_bytes(),
+            )
+            self.assertEqual(S_IMODE(result.stat().st_mode), 0o644)
+
+        edition = yaml.safe_load(output)
+        self.assertEqual(edition["source"], f"sparqld:sources/{source.name}")
+        passages = {passage["number"]: passage for passage in edition["passages"]}
+        self.assertEqual(len(edition["passages"]), 525)
+        self.assertEqual(list(passages), sorted(passages))
+        self.assertNotIn("6.021", passages)
+        self.assertIn("<em>all</em>", passages["1.11"]["text"])
+        self.assertIn('data="../images/theeye.svg"', passages["5.6331"]["text"])
+        self.assertIn("<br />\n", passages["4.1273"]["text"])
+
+    def test_isolates_tractatus_export_and_allows_source_updates(self):
+        primary = [f'{{label:"{number}",pmc:"Text"}}' for number in range(1, 8)]
+        omitted = '{label:"6.021",ogd:"Separate translation"}'
+        recovered = r"""{label:"6.021",pmc:'\x3cem\x3eNumber\x3c/em\x3e\n2'}"""
+        next_export = (
+            ']}},function(e){e.exports={sections:[{label:"1",pmc:"Later work"}]}}'
+        )
+        missing_bundle = (
+            "e.exports={sections:[" + ",".join([*primary, omitted]) + next_export
+        )
+        self.assertNotIn("6.021", _iowa_passages(missing_bundle))
+        updated_bundle = missing_bundle.replace(omitted, recovered)
+        self.assertEqual(_iowa_passages(updated_bundle)["6.021"], "<em>Number</em>\n2")
+        with self.assertRaisesRegex(ValueError, "Unexpected Iowa proposition"):
+            _iowa_passages(updated_bundle.replace(recovered, primary[0]))
