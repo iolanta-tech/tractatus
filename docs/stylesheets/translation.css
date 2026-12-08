@@ -1,0 +1,43 @@
+.remark { margin: 1em 0; }
+.remark-number:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.remark .overlined { text-decoration: overline; }
+.remark .centered, .remark .centeredsqueeze { text-align: center; }
+.remark table { margin: 1em auto; border-collapse: collapse; }
+.remark td, .remark th { padding: 0.15em 0.5em; }
+
+.remark img { max-width: 100%; height: auto; }
+.remark .mathrel { padding: 0 0.25em; }
+.remark sup .mathrel { padding: 0; }
+.remark .mathop { padding-right: 0.15em; }
+.remark .quant { padding-right: 0.2em; }
+.remark .mathrm, .remark .mathrm var { font-style: normal; }
+.remark .smallvar { font-size: 80%; }
+.remark .largeop { font-size: 200%; }
+.remark .largeparen { font-size: 250%; vertical-align: middle; }
+.remark .symbol { font-family: 'DejaVu Sans', sans-serif; }
+.remark .lowered { vertical-align: -0.5ex; }
+.remark .nudgedown { vertical-align: -0.2ex; }
+.remark .righttight, .remark .centertight, .remark .lefttight { padding: 0; border: 0; vertical-align: top; }
+.remark .righttight { text-align: right; }
+.remark .centertight { text-align: center; }
+.remark .lefttight { text-align: left; }
+.remark table.alignedmath td { vertical-align: baseline; }
+.remark table.truthtable, .remark table.possibilities { display: inline-table; vertical-align: middle; }
+.remark .truthtable th { border-bottom: 3px double; text-align: center; font-weight: normal; }
+.remark .truthtable td { border-bottom: 1px solid; text-align: center; }
+.remark .truthtable .l, .remark .truthtable .m { border-right: 1px solid; }
+.remark .middleright, .remark .middlecenter, .remark .middleleft { vertical-align: middle; white-space: nowrap; }
+.remark .middleright { text-align: right; }
+.remark .middlecenter, .remark .summationtop, .remark .summationmiddle, .remark .summationbottom { text-align: center; }
+.remark .middleleft { text-align: left; }
+.remark .summationtop, .remark .summationmiddle, .remark .summationbottom { white-space: nowrap; padding: 0; }
+.remark .summationtop { vertical-align: bottom; }
+.remark .sfmiddle { vertical-align: middle; font-family: 'DejaVu Sans', sans-serif; }
+
+.md-typeset [data-remark] { scroll-margin-top: 3rem; }
+.edition-note { color: var(--md-default-fg-color--light); }
+
+table[data-adr-comparison] .chosen { background: #edf7ed; }
+table[data-adr-comparison] .not-selected { background: #fff8e1; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .chosen { background: #17291e; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .not-selected { background: #332b16; }
