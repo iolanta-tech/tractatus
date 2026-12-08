@@ -4,6 +4,7 @@ theme:
   features:
     - navigation.tabs
     - navigation.indexes
+    - toc.follow
 nav:
   - Reading:
       - index.md
@@ -15,9 +16,18 @@ nav:
 plugins:
   - search
   - macros:
+      module_name: docs_macros
+      on_error_fail: true
       modules:
         - mkdocs_macros_sparqld
+hooks:
+  - docs_macros.py
+extra_css:
+  - stylesheets/translation.css
 markdown_extensions:
+  - admonition
+  - md_in_html
+  - pymdownx.tasklist
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
