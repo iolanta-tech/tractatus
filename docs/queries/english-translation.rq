@@ -1,0 +1,30 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?remark ?number ?text ?edition ?noteNumber ?noteText WHERE {
+  {
+    GRAPH <sparqld:editions/pears-mcguinness/en.yamlld> {
+      <urn:tractatus:edition:pears-mcguinness> t:passages ?passage .
+      ?passage t:remark ?remark ; t:number ?number ; schema:text ?text .
+    }
+    FILTER(STRLEN(REPLACE(STR(?text), "\\s", "")) > 0)
+    BIND("pears-mcguinness" AS ?edition)
+  }
+  UNION
+  {
+    GRAPH <sparqld:editions/gutenberg-1922/en.yamlld> {
+      <urn:tractatus:edition:gutenberg-1922> t:passages ?passage .
+      ?passage t:remark ?remark ; t:number ?number ; schema:text ?text .
+      OPTIONAL { ?passage t:notes ?note . ?note t:noteNumber ?noteNumber ; schema:text ?noteText . }
+    }
+    FILTER NOT EXISTS {
+      GRAPH <sparqld:editions/pears-mcguinness/en.yamlld> {
+        <urn:tractatus:edition:pears-mcguinness> t:passages ?preferred .
+        ?preferred t:remark ?remark ; schema:text ?preferredText .
+        FILTER(STRLEN(REPLACE(STR(?preferredText), "\\s", "")) > 0)
+      }
+    }
+    BIND("ogden-ramsey" AS ?edition)
+  }
+}
+ORDER BY STR(?number)
