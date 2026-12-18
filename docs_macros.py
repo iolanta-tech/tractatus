@@ -66,7 +66,7 @@ def _reading_toc(labels):
 
     def token(number, level):
         return {
-            "id": f"remark-{number}",
+            "id": number,
             "name": labels[number],
             "level": level,
             "children": [
@@ -75,6 +75,15 @@ def _reading_toc(labels):
         }
 
     return get_toc([token(number, 2) for number in roots if children[number]])
+
+
+def _remark_level(number, numbers):
+    level = 0
+    while len(number) > 1:
+        number = number[:-1].rstrip('.')
+        if number in numbers:
+            level += 1
+    return level
 
 
 def on_page_content(html, *, page, **kwargs):
@@ -183,9 +192,11 @@ def define_env(env):
             parser.feed(text)
             labels[number] = parser.toc_label(number)
             remark_number = escape(number)
-            fragment = f"remark-{remark_number}"
+            level = _remark_level(number, grouped)
+            fragment = remark_number
             output.append(
-                f'<div class="remark" id="{fragment}" data-remark="{remark_number}">'
+                f'<div class="remark" id="{fragment}" data-remark="{remark_number}" data-level="{level}">'
+                f'<span class="remark-legacy-anchor" id="remark-{remark_number}"></span>'
                 f'<a class="remark-number" href="#{fragment}" aria-label="Remark {remark_number}">'
                 f'<b>{remark_number}</b></a> '
             )
