@@ -63,22 +63,28 @@ class ReadingQueryTest(unittest.TestCase):
             rendered = env.render()
             for number in rows:
                 self.assertIn(
-                    f'<div class="remark" id="remark-{number}" data-remark="{number}">'
-                    f'<a class="remark-number" href="#remark-{number}" aria-label="Remark {number}">'
+                    f'<div class="remark" id="{number}" data-remark="{number}" data-level="'
+                    , rendered,
+                )
+                self.assertIn(
+                    f'<a class="remark-number" href="#{number}" aria-label="Remark {number}">'
                     f'<b>{number}</b></a> ',
                     rendered,
                 )
+            for number, level in (("1", 0), ("2.01", 1), ("2.0201", 2), ("2.15121", 5)):
+                self.assertIn(f'data-remark="{number}" data-level="{level}"', rendered)
             self.assertIn('href="#fn:1-1"', rendered)
             self.assertIn('id="fn:1-1"', rendered)
-            passage = rendered.split('id="remark-4.31"', 1)[1].split('id="remark-4.4"', 1)[0]
+            self.assertIn('id="remark-2.014"', rendered)
+            passage = rendered.split('id="4.31"', 1)[1].split('id="4.4"', 1)[0]
             self.assertIn("<pre><code", passage)
             self.assertEqual(on_page_content(rendered, page=env.page), rendered)
-            self.assertEqual([item.id for item in env.page.toc], [f"remark-{number}" for number in "123456"])
+            self.assertEqual([item.id for item in env.page.toc], list("123456"))
             self.assertEqual(env.page.toc.items[0].title, "1 The world…")
             branch = env.page.toc.items
             for number in ("2", "2.1", "2.15", "2.151", "2.1512"):
-                anchor = next(item for item in branch if item.id == f"remark-{number}")
-                self.assertEqual(anchor.url, f"#remark-{number}")
+                anchor = next(item for item in branch if item.id == number)
+                self.assertEqual(anchor.url, f"#{number}")
                 branch = anchor.children
             self.assertEqual(branch, [])
 
