@@ -7,6 +7,7 @@ from urllib.request import Request, urlopen as _urlopen
 import sh
 
 _SOURCES = {
+    "klagge-wittgenstein-lectures-revisited.pdf": "https://www.nordicwittgensteinreview.com/article/download/3550/4197/9027",
     "gutenberg-1922-bilingual.tex": "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex",
     "gutenberg-1922-bilingual.pdf": "https://www.gutenberg.org/files/5740/5740-pdf.pdf",
     "max-planck-1921-german.pdf": "https://pure.mpg.de/rest/items/item_2407573_3/component/file_2563973/content",
