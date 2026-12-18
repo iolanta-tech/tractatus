@@ -1,4 +1,16 @@
 .remark { margin: 1em 0; }
+.remark-legacy-anchor { scroll-margin-top: 3rem; }
+.md-typeset .remark-number {
+  color: #20264b;
+  border-radius: 0.2em;
+  padding: 0.08em 0.25em;
+}
+.remark[data-level="0"] .remark-number { background-color: #f5cccc; }
+.remark[data-level="1"] .remark-number { background-color: #f6dcc4; }
+.remark[data-level="2"] .remark-number { background-color: #f1e9b9; }
+.remark[data-level="3"] .remark-number { background-color: #cae6d2; }
+.remark[data-level="4"] .remark-number { background-color: #cbd8f7; }
+.remark[data-level="5"] .remark-number { background-color: #d8cdf0; }
 .remark-number:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .remark .overlined { text-decoration: overline; }
 .remark .centered, .remark .centeredsqueeze { text-align: center; }
