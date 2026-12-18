@@ -10,6 +10,13 @@
 $id: sources.yamlld
 $type: schema:Dataset
 schema:hasPart:
+  - $id: klagge-wittgenstein-lectures-revisited.pdf
+    $type: schema:DigitalDocument
+    schema:name: The Wittgenstein Lectures, Revisited
+    schema:author: James C. Klagge
+    source: https://www.nordicwittgensteinreview.com/article/download/3550/4197/9027
+    license: https://creativecommons.org/licenses/by/4.0/
+    dcterms:rights: Copyright 2019 James C. Klagge. Nordic Wittgenstein Review 8 (1–2), pages 11–82. DOI 10.15845/nwr.v8i0.3550.
   - $id: gutenberg-1922-bilingual.tex
     $type: schema:DigitalDocument
     source: https://www.gutenberg.org/files/5740/5740-t/5740-t.tex
