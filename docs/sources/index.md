@@ -21,6 +21,13 @@ icon: material/bookshelf
 
 Copyright terms for the original & the 1922 English translation vary by jurisdiction.
 
+## Commentary
+
+- James C. Klagge, [*The Wittgenstein Lectures, Revisited*](https://doi.org/10.15845/nwr.v8i0.3550),
+  *Nordic Wittgenstein Review* 8 (1–2), 2019, pp. 11–82.
+  A survey of Wittgenstein’s lectures. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  [Saved PDF](klagge-wittgenstein-lectures-revisited.pdf).
+
 ## Translations
 
 - [Spanish by Alberto Buscató, revised by Santiago M. Olábarri Oriol (PDF)](https://books.wittgensteinproject.org/pdf/spanish/Tratado%20l%C3%B3gico-filos%C3%B3fico.pdf).
