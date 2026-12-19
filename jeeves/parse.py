@@ -3,12 +3,15 @@
 import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
+from functools import partial
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Annotated, Any
 
 import typer
 import yaml
+
+from jeeves import pdf_editions, web_editions
 
 
 _DOCUMENTATION = Path(__file__).resolve().parents[1] / "docs"
@@ -492,7 +495,63 @@ def _parse_pears_mcguinness(directory: Path) -> tuple[Path, ...]:
     return _write_editions(directory, _PEARS_MCGUINNESS, {"en": document})
 
 
-_PARSERS = {_GUTENBERG: _parse_gutenberg, _PEARS_MCGUINNESS: _parse_pears_mcguinness}
+_TRANSLATIONS = {
+    "spanish": ("es", "Buscató", "wittgenstein-project-spanish.pdf"),
+    "wikisource-spanish": ("es", "Wikisource", "wikisource-spanish.html.txt"),
+    "italian": ("it", "Lavazza", "wittgenstein-project-italian.pdf"),
+    "portuguese": ("pt", "Giannotti", "wittgenstein-project-portuguese.pdf"),
+    "hindi": ("hi", "Vohra", "wittgenstein-project-hindi.html.txt"),
+}
+
+
+def _parse_translation(slug: str, directory: Path) -> tuple[Path, ...]:
+    language, name, source = _TRANSLATIONS[slug]
+    path = directory / "sources" / source
+    tex = (directory / "sources" / _SOURCE_NAME).read_text(encoding="utf-8")
+    expected = [number for command, number in _PROPOSITION.findall(tex) if command == "E"]
+    pages = {}
+    missing = set()
+    if slug == "hindi":
+        passages = web_editions.hindi(path)
+    elif slug == "wikisource-spanish":
+        passages = web_editions.spanish(path)
+        missing = web_editions.SPANISH_MISSING
+    else:
+        passages, pages = pdf_editions.read_edition(path, slug, expected)
+    if set(passages) != set(expected) - missing or not all(passages.values()):
+        raise ValueError(f"Unexpected or empty propositions in {source}")
+    edition = f"urn:tractatus:edition:{slug}"
+    data = {
+        "@context": [
+            _EDITION_CONTEXT,
+            {"text": {"@id": "schema:text", "@language": language}},
+        ],
+        "$id": edition,
+        "$type": "Edition",
+        "schema:name": name,
+        "schema:encodingFormat": "text/plain",
+        "source": f"sparqld:sources/{source}",
+        "passages": [
+            {
+                "$id": f"{edition}:{language}:{number}",
+                "$type": "Passage",
+                "remark": f"urn:tractatus:remark:{number}",
+                "number": number,
+                **({"schema:pageStart": pages[number]} if pages and number in pages else {}),
+                "text": text,
+            }
+            for number, text in sorted(passages.items())
+            if text.strip()
+        ],
+    }
+    return _write_editions(directory, slug, {language: data})
+
+
+_PARSERS = {
+    _GUTENBERG: _parse_gutenberg,
+    _PEARS_MCGUINNESS: _parse_pears_mcguinness,
+    **{slug: partial(_parse_translation, slug) for slug in _TRANSLATIONS},
+}
 
 
 def parse(edition: Annotated[str | None, typer.Argument()] = None) -> None:
