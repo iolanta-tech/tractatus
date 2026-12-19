@@ -1,0 +1,69 @@
+"""Check the parallel edition passages and their note references."""
+
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from shutil import copyfile
+from types import SimpleNamespace
+import unittest
+
+from sparqld import Sparqld
+
+from docs_macros import PassageHTML
+from reader_editions import parallel_editions
+
+
+class ParallelEditionTest(unittest.TestCase):
+    def test_1922_passages_and_fallback_selection(self):
+        root = Path(__file__).resolve().parents[1]
+        store = Sparqld(root / "docs", patterns=("editions/**/*.yamlld",), watch=False)
+        env = SimpleNamespace(project_dir=root, sparqld=store)
+        editions, rendered = parallel_editions(
+            env,
+            PassageHTML,
+            {"1": "pears-mcguinness", "1.1": "ogden-ramsey", "2.21": "pears-mcguinness"},
+        )
+
+        self.assertEqual(set(rendered), {"1", "1.1", "2.21"})
+        self.assertIn('lang="de"', rendered["1"])
+        self.assertIn("जो कुछ है वही संसार है।", rendered["1"])
+        self.assertIn("O mundo é tudo o que ocorre.", rendered["1"])
+        self.assertIn("wittgenstein-project-italian.pdf#page=10", rendered["1"])
+        self.assertIn('data-edition="spanish"', rendered["1"])
+        self.assertIn('data-edition="wikisource-spanish"', rendered["1"])
+        self.assertIn('data-edition="wikisource-spanish" hidden>Unavailable', rendered["2.21"])
+        self.assertIn('lang="en"', rendered["1"])
+        self.assertIn("Die Welt ist alles, was der Fall ist.", rendered["1"])
+        self.assertIn("The world is everything that is the case.", rendered["1"])
+        for edition in ("german", "ogden-ramsey"):
+            note = f"{list(editions).index(edition)}-1-1"
+            self.assertIn(f'id="fn:{note}"', rendered["1"])
+            self.assertIn(f'href="#fn:{note}"', rendered["1"])
+        self.assertIn("Die Welt ist die Gesamtheit der Tatsachen", rendered["1.1"])
+        self.assertNotIn('lang="en"', rendered["1.1"])
+
+    def test_discovers_another_language_without_changing_the_menu(self):
+        root = Path(__file__).resolve().parents[1]
+        with TemporaryDirectory() as directory:
+            target = Path(directory)
+            copyfile(root / "docs/editions/context.yamlld", target / "context.yamlld")
+            (target / "sample.yamlld").write_text("""\
+"@context":
+- urn:tractatus:context:edition
+- text:
+    "@id": schema:text
+    "@language": ru
+$id: urn:tractatus:edition:sample
+$type: Edition
+schema:name: Test edition
+passages:
+- number: "1"
+  text: Пример
+""")
+            store = Sparqld(target, patterns=("**/*.yamlld",), watch=False)
+            env = SimpleNamespace(project_dir=root, sparqld=store)
+            editions, rendered = parallel_editions(
+                env, PassageHTML, {"1": "pears-mcguinness"}
+            )
+            self.assertIn("RU · Test edition", editions.values())
+            self.assertIn('lang="ru" hidden', rendered["1"])
+            self.assertIn("Пример", rendered["1"])
