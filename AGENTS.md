@@ -1,0 +1,19 @@
+# Reading the Tractatus
+
+Use the tractatus sparqld MCP server with the project’s `sparqld.toml`.
+Run the files in `docs/queries/` as read-only SPARQL.
+
+1. Start with `remark.rq`. Change the quoted number in VALUES to the requested
+   remark. Preserve zeros. Identify the language and edition from the passage
+   IRI. For missing Pears–McGuinness text, identify the Ogden–Ramsey fallback.
+2. Use `hierarchy.rq` for the numbered outline. Its result gives the closest
+   existing parent by prefix. Numbering alone does not imply logical entailment.
+3. Use `occurrences.rq` for word matches. To focus on a German term, insert
+   `VALUES ?term { <urn:tractatus:term:Tatsache> }` inside WHERE. Compare
+   the German and both translations. English “atomic fact” also matches
+   “fact”. For words outside the index, search the edition graphs directly.
+4. Cite the edition and remark number for each passage. Use the words of
+   the selected edition. Keep explanations and interpretations out of the
+   published text and graph.
+
+Keep personal reading history and private conversations out of the site.
