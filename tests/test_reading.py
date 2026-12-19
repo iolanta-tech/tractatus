@@ -53,6 +53,7 @@ class ReadingQueryTest(unittest.TestCase):
                 project_dir = root
                 sparqld = store
                 page = SimpleNamespace()
+                conf = SimpleNamespace(extra={})
 
                 def macro(self, function):
                     self.render = function
@@ -61,6 +62,12 @@ class ReadingQueryTest(unittest.TestCase):
             env = Environment()
             define_env(env)
             rendered = env.render()
+            self.assertEqual(
+                set(env.conf.extra["editions"]["English"]),
+                {"pears-mcguinness", "ogden-ramsey"},
+            )
+            self.assertNotIn('aria-label="Reading edition"', rendered)
+            self.assertNotIn('aria-label="Compare with"', rendered)
             for number in rows:
                 self.assertIn(
                     f'<div class="remark" id="{number}" data-remark="{number}" data-level="'
