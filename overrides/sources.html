@@ -1,0 +1,38 @@
+{% macro credit(key, title, file, saved, note="") -%}
+  {% set source = sources[file] %}
+  <div data-edition="{{ key }}"{% if key != "pears-mcguinness" %} hidden{% endif %}>
+    <strong><a href="{{ source.source }}">{{ title }}</a></strong>
+    <br><a href="sources/{{ file }}">{{ saved }}</a>
+    {% if source.license %}
+      · <a href="{{ source.license }}">{{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}</a>
+    {% endif %}
+    {{ caller() if caller is defined else "" }}
+    {% if note %}<br>{{ note }}{% endif %}
+  </div>
+{%- endmacro %}
+<div class="edition-metadata" aria-live="polite">
+  {% call credit("pears-mcguinness", "English · Pears–McGuinness", "iowa-map.html.txt", "Saved HTML") %}
+    · <a href="sources/iowa-map-bundle.js.txt">Data</a>
+    · University of Iowa Tractatus Map<br>Reuse terms unverified
+  {% endcall %}
+  {% for key, title, language in [
+    ("ogden-ramsey", "English · Ogden–Ramsey (1922)", "english"),
+    ("german", "Deutsch · Wittgenstein (1922)", "german")
+  ] %}
+    {% call credit(key, title, "gutenberg-1922-bilingual.pdf", "Saved PDF") %}
+      · <a href="sources/gutenberg-1922-bilingual.tex">TeX</a>
+      · <a href="sources/wittgenstein-project-{{ language }}.html.txt">Saved HTML</a>
+      {% if key == "german" %}· <a href="sources/max-planck-1921-german.pdf">1921 scan</a>{% endif %}
+      <br><a href="https://www.gutenberg.org/ebooks/5740">Project Gutenberg</a> · Public domain in the US (1922 text)
+    {% endcall %}
+  {% endfor %}
+  {{ credit("spanish", "Español · Alberto Buscató", "wittgenstein-project-spanish.pdf", "Saved PDF",
+            "Revised by Santiago M. Olábarri Oriol") }}
+  {{ credit("wikisource-spanish", "Español · Wikisource", "wikisource-spanish.html.txt", "Saved HTML",
+            "Seven propositions missing. 4.4.11 and 5.74321 appear as 4.411 and 5.47321.") }}
+  {{ credit("italian", "Italiano · Michele Lavazza", "wittgenstein-project-italian.pdf", "Saved PDF") }}
+  {{ credit("portuguese", "Português · José Arthur Giannotti", "wittgenstein-project-portuguese.pdf", "Saved PDF",
+            "Digital revisions by Davi Bulgarelli") }}
+  {{ credit("hindi", "हिन्दी · Ashok Vohra", "wittgenstein-project-hindi.html.txt", "Saved HTML",
+            "Web edition by Michele Lavazza. Proofreading supervised by Désirée Weber.") }}
+</div>
