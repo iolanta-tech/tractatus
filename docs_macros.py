@@ -2,12 +2,18 @@
 
 from datetime import date as date_type
 from html import escape
+from itertools import count
 from html.parser import HTMLParser
 from pathlib import Path
 import re
 
 import markdown
+import yaml
+from jinja2 import Template
 from mkdocs.structure.toc import get_toc
+
+from reader_editions import parallel_editions
+from concordance import Concordance, hierarchy
 
 
 _ADR_STATUS = {
@@ -53,16 +59,8 @@ def _adr_metadata(date, status, prerequisite=None):
 
 
 def _reading_toc(labels):
-    children = {number: [] for number in labels}
-    roots = []
-    for number in labels:
-        parent = number[:-1].rstrip(".")
-        while parent and parent not in children:
-            parent = parent[:-1].rstrip(".")
-        if parent:
-            children[parent].append(number)
-        else:
-            roots.append(number)
+    _, children = hierarchy(labels)
+    roots = children[""]
 
     def token(number, level):
         return {
@@ -159,10 +157,37 @@ class PassageHTML(HTMLParser):
         return number
 
 
+def _table_anchors(number, context):
+    """Material derives code anchors from the closest element with an ID."""
+    sequence = count(1)
+    return re.sub(
+        r"<pre>",
+        lambda _: f'<pre id="parallel-{number}-{next(sequence)}">',
+        context,
+    )
+
+
+def edition_groups(editions):
+    groups = {}
+    for key, label in editions.items():
+        language, name = label.split(" · ", 1)
+        groups.setdefault(language, {})[key] = name
+    return groups
+
+
 def define_env(env):
     @env.macro
     def adr_metadata(date, status, prerequisite=None):
         return _adr_metadata(date, status, prerequisite)
+
+    @env.macro
+    def edition_metadata():
+        catalog = Path(env.project_dir, "docs/sources/sources.yamlld")
+        sources = yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
+        template = Path(env.project_dir, "overrides/sources.html")
+        return Template(template.read_text(encoding="utf-8"), autoescape=True).render(
+            sources={item["$id"]: item for item in sources},
+        )
 
     @env.macro
     def english_translation():
@@ -174,7 +199,11 @@ def define_env(env):
         for row in rows:
             number = row["number"].value
             grouped.setdefault(number, []).append(row)
+        selected = {number: entries[0]["edition"].value for number, entries in grouped.items()}
+        editions, parallel = parallel_editions(env, PassageHTML, selected)
         labels = {}
+        env.conf.extra["editions"] = edition_groups(editions)
+        env.conf.extra["term_filters"] = Concordance(env).filters()
         output = []
         for number, entries in grouped.items():
             row = entries[0]
@@ -200,9 +229,12 @@ def define_env(env):
                 f'<a class="remark-number" href="#{fragment}" aria-label="Remark {remark_number}">'
                 f'<b>{remark_number}</b></a> '
             )
+            output.append(f'<div class="passage" data-edition="{edition}" lang="en">')
             if edition == "ogden-ramsey":
                 output.append('<small class="edition-note">Ogden–Ramsey translation</small> ')
             output.append("".join(parser.parts))
+            output.append("</div>")
+            output.append(_table_anchors(number, parallel.get(number, "")))
             output.append("</div>")
         env.page.reading_toc = _reading_toc(labels)
         return "\n".join(output)
