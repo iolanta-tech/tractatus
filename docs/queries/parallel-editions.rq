@@ -1,0 +1,21 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?number ?text ?edition ?language ?name ?format ?file ?page ?noteNumber ?noteText WHERE {
+  GRAPH ?graph {
+    ?source a t:Edition ; schema:name ?name ; t:passages ?passage .
+    ?passage t:number ?number ; schema:text ?text .
+    OPTIONAL { ?source schema:encodingFormat ?format ; <http://purl.org/dc/terms/source> ?file . }
+    OPTIONAL { ?passage schema:pageStart ?page . }
+    OPTIONAL { ?passage t:notes ?note . ?note t:noteNumber ?noteNumber ; schema:text ?noteText . }
+  }
+  FILTER(?graph != <sparqld:editions/pears-mcguinness/en.yamlld>)
+  FILTER(STRLEN(REPLACE(STR(?text), "\\s", "")) > 0)
+  BIND(LANG(?text) AS ?language)
+  BIND(IF(?source = <urn:tractatus:edition:gutenberg-1922> && ?language IN ("en", "de"),
+          IF(?language = "en", "ogden-ramsey", "german"),
+          IF(STRSTARTS(STR(?source), "urn:tractatus:edition:") && BOUND(?format),
+             STRAFTER(STR(?source), "urn:tractatus:edition:"),
+             CONCAT(STR(?source), "/", ?language))) AS ?edition)
+}
+ORDER BY ?number ?edition ?noteNumber
