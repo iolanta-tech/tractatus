@@ -1,0 +1,46 @@
+"@context":
+  "@vocab": "urn:tractatus:"
+  term: "urn:tractatus:term:"
+$id: urn:tractatus:concordance
+$type: Concordance
+terms:
+  - $id: term:Tatsache
+    $type: Term
+    german: [Tatsache, Tatsachen]
+    pears: [fact, facts]
+    ogden: [fact, facts]
+  - $id: term:Sachverhalt
+    $type: Term
+    german: [Sachverhalt, Sachverhalte, Sachverhalten, Sachverhaltes, Sachverhalts]
+    pears: [state of affairs, states of affairs]
+    ogden: [atomic fact, atomic facts]
+  - $id: term:Gegenstand
+    $type: Term
+    german: [Gegenstand, Gegenstandes, Gegenstände, Gegenständen]
+    pears: [object, objects]
+    ogden: [object, objects]
+  - $id: term:Welt
+    $type: Term
+    german: Welt
+    pears: [world, worlds]
+    ogden: [world, worlds]
+  - $id: term:Wirklichkeit
+    $type: Term
+    german: Wirklichkeit
+    pears: reality
+    ogden: reality
+  - $id: term:Elementarsatz
+    $type: Term
+    german: [Elementarsatz, Elementarsatze, Elementarsatzes, Elementarsätze, Elementarsätzen]
+    pears: [elementary proposition, elementary propositions]
+    ogden: [elementary proposition, elementary propositions]
+  - $id: term:Struktur
+    $type: Term
+    german: [Struktur, Strukturen]
+    pears: [structure, structures]
+    ogden: [structure, structures]
+  - $id: term:Form
+    $type: Term
+    german: [Form, Formen]
+    pears: [form, forms]
+    ogden: [form, forms]
