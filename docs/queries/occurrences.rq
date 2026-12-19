@@ -1,0 +1,17 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+SELECT DISTINCT ?term ?edition ?word ?number ?remark WHERE {
+  VALUES (?edition ?property) {
+    (<sparqld:editions/gutenberg-1922/de.yamlld> t:german)
+    (<sparqld:editions/gutenberg-1922/en.yamlld> t:ogden)
+    (<sparqld:editions/pears-mcguinness/en.yamlld> t:pears)
+  }
+  ?term a t:Term ; ?property ?word .
+  GRAPH ?edition {
+    ?passage t:remark ?remark ; t:number ?number ; schema:text ?text .
+  }
+  BIND(REPLACE(REPLACE(STR(?text), "<[^>]+>", ""), "\\s+", " ") AS ?plain)
+  FILTER(CONTAINS(LCASE(?plain), LCASE(?word)))
+  FILTER(REGEX(?plain, CONCAT("\\b", ?word, "\\b"), "i"))
+}
+ORDER BY ?term ?edition ?number
