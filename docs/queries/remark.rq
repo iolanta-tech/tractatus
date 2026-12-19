@@ -1,0 +1,11 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?remark ?number ?edition ?passage ?text WHERE {
+  VALUES ?number { "2" }
+  GRAPH ?graph {
+    ?edition t:passages ?passage .
+    ?passage t:remark ?remark ; t:number ?number ; schema:text ?text .
+  }
+}
+ORDER BY ?passage
