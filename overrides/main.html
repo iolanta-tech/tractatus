@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% macro edition_field(id, label, optional=false) %}
+  <label class="edition-field">
+    <span>{{ label }}</span>
+    <select id="{{ id }}" aria-label="{{ label }}">
+      {% if optional %}<option value="">None</option>{% endif %}
+      {% for language, editions in config.extra.editions.items() %}
+        {% set flag = {"English": "🇬🇧", "Deutsch": "🇩🇪", "Español": "🇪🇸", "Italiano": "🇮🇹", "Português": "🇧🇷", "हिन्दी": "🇮🇳"}.get(language, language) %}
+        {% for key, name in editions.items() %}
+          <option value="{{ key | e }}" aria-label="{{ language | e }} · {{ name | e }}">{{ flag | e }} {{ name | e }}</option>
+        {% endfor %}
+      {% endfor %}
+    </select>
+    <span class="md-icon" aria-hidden="true">{% include ".icons/material/menu-down.svg" %}</span>
+  </label>
+{% endmacro %}
+
+{% block hero %}
+  {% if page and page.file.src_uri == "index.md" %}
+    <section class="reader-controls" aria-label="Reading settings" hidden
+             data-terms='{{ config.extra.term_filters | tojson }}'>
+      <div class="md-grid">
+        {{ edition_field("reading-edition", "Reading edition") }}
+        <label class="edition-field term-filter">
+          <span>Term</span>
+          <select id="term-filter" aria-label="Term">
+            <option value="">All propositions</option>
+          </select>
+          <span class="md-icon" aria-hidden="true">{% include ".icons/material/menu-down.svg" %}</span>
+        </label>
+        {{ edition_field("comparison-edition", "Compare with", true) }}
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}
