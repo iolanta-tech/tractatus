@@ -1,20 +1,17 @@
 site_name: Tractatus Logico-Philosophicus
 theme:
   name: material
+  custom_dir: overrides
   features:
-    - navigation.tabs
     - navigation.indexes
     - toc.follow
 nav:
-  - Reading:
-      - index.md
-      - Sources: sources/index.md
+  - index.md
   - Project:
       - project/index.md
       - Roadmap: project/roadmap/index.md
       - Decisions: project/decisions/index.md
 plugins:
-  - search
   - macros:
       module_name: docs_macros
       on_error_fail: true
@@ -22,6 +19,8 @@ plugins:
         - mkdocs_macros_sparqld
 hooks:
   - docs_macros.py
+extra_javascript:
+  - javascripts/reader.js
 extra_css:
   - stylesheets/translation.css
 markdown_extensions:
