@@ -6,10 +6,19 @@ hide:
 
 # :material-book-open-page-variant: Tractatus Logico-Philosophicus
 
-By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLogiPhil). Translated by David Pears & Brian McGuinness.
+By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLogiPhil)
 
-The text comes from the [University of Iowa Tractatus Map](https://tractatus.lib.uiowa.edu/).
-Where that text is unavailable, the page uses the 1922 Ogden–Ramsey translation.
-[Find other editions](sources/index.md).
+{{ edition_metadata() }}
+
+<aside class="numbering-key" aria-label="Proposition levels">
+  <div class="numbering-example">
+    {% for number in ["2", "2.1", "2.15", "2.151", "2.1512", "2.15121"] %}
+    {% if not loop.first %}<span aria-hidden="true">→</span>{% endif %}
+    <b data-level="{{ loop.index0 }}">{{ number }}</b>
+    {% endfor %}
+  </div>
+  Each color marks a level. Each child comments on its parent.
+  <a href="sources/gutenberg-1922-bilingual.pdf#page=27">Wittgenstein’s note on numbering (PDF)</a>
+</aside>
 
 {{ english_translation() }}
