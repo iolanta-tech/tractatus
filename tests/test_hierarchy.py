@@ -55,8 +55,8 @@ class HierarchyQueryTest(unittest.TestCase):
         self.assertEqual(
             {(row["edition"].value, row["text"].language) for row in rows},
             {
-                ("urn:tractatus:edition:gutenberg-1922", "de"),
-                ("urn:tractatus:edition:gutenberg-1922", "en"),
+                ("urn:tractatus:edition:german", "de"),
+                ("urn:tractatus:edition:ogden-ramsey", "en"),
                 ("urn:tractatus:edition:pears-mcguinness", "en"),
                 ("urn:tractatus:edition:spanish", "es"),
                 ("urn:tractatus:edition:wikisource-spanish", "es"),
