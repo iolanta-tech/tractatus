@@ -26,7 +26,7 @@ Readers need to read the [Tractatus](/) continuously and open any numbered remar
 </thead>
 <tbody markdown="1">
   <tr markdown="span">
-    <th scope="row" class="chosen">[Material for MkDocs table of contents](https://squidfunk.github.io/mkdocs-material/setup/setting-up-navigation/#table-of-contents)</th>
+    <th scope="row" class="chosen">[:simple-materialformkdocs: Material for MkDocs table of contents](https://squidfunk.github.io/mkdocs-material/setup/setting-up-navigation/#table-of-contents)</th>
     <td class="chosen">:white_check_mark: Chosen</td>
   </tr>
   <tr markdown="span">
