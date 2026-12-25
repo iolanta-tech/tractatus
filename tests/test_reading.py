@@ -19,13 +19,14 @@ class ReadingQueryTest(unittest.TestCase):
         self.assertEqual(parser.toc_label("2"), "2 Überall café…")
         self.assertEqual(PassageHTML().toc_label("3"), "3")
 
-    def test_falls_back_for_any_missing_remark(self):
+    def test_preserves_gaps_in_the_reading_edition(self):
         root = Path(__file__).resolve().parents[1]
         docs = root / "docs"
         with TemporaryDirectory() as temporary:
             target = Path(temporary) / "editions"
             (target / "pears-mcguinness").mkdir(parents=True)
             (target / "gutenberg-1922").mkdir()
+            copyfile(docs / "editions/reader.yamlld", target / "reader.yamlld")
             copyfile(docs / "editions/context.yamlld", target / "context.yamlld")
             copyfile(
                 docs / "editions/gutenberg-1922/en.yamlld",
@@ -41,14 +42,10 @@ class ReadingQueryTest(unittest.TestCase):
             query = (docs / "queries/english-translation.rq").read_text()
             rows = {row["number"].value: row for row in store.query(query)}
             self.assertEqual(len(rows), 526)
-            self.assertEqual(rows["2.01"]["edition"].value, "ogden-ramsey")
-            self.assertEqual(rows["6.021"]["edition"].value, "ogden-ramsey")
-            self.assertEqual(rows["2.011"]["edition"].value, "ogden-ramsey")
-            self.assertEqual(rows["2.012"]["edition"].value, "pears-mcguinness")
-            self.assertIn("atomic fact", rows["2.01"]["text"].value)
-            self.assertEqual(rows["1"]["noteNumber"].value, "1")
-            self.assertIn("decimal figures", rows["1"]["noteText"].value)
-
+            for number in ("1", "2.01", "2.011", "4.31", "6.021"):
+                self.assertEqual(rows[number]["edition"].value, "pears-mcguinness")
+                self.assertIsNone(rows[number]["text"])
+            self.assertIn("state of affairs", rows["2.012"]["text"].value)
             class Environment:
                 project_dir = root
                 sparqld = store
@@ -80,14 +77,14 @@ class ReadingQueryTest(unittest.TestCase):
                 )
             for number, level in (("1", 0), ("2.01", 1), ("2.0201", 2), ("2.15121", 5)):
                 self.assertIn(f'data-remark="{number}" data-level="{level}"', rendered)
-            self.assertIn('href="#fn:1-1"', rendered)
-            self.assertIn('id="fn:1-1"', rendered)
+            self.assertIn('href="#fn:ogden-ramsey-1-1"', rendered)
+            self.assertIn('id="fn:ogden-ramsey-1-1"', rendered)
             self.assertIn('id="remark-2.014"', rendered)
             passage = rendered.split('id="4.31"', 1)[1].split('id="4.4"', 1)[0]
-            self.assertIn("<pre><code", passage)
+            self.assertIn("Unavailable in this edition", passage)
             self.assertEqual(on_page_content(rendered, page=env.page), rendered)
             self.assertEqual([item.id for item in env.page.toc], list("123456"))
-            self.assertEqual(env.page.toc.items[0].title, "1 The world…")
+            self.assertEqual(env.page.toc.items[0].title, "1")
             branch = env.page.toc.items
             for number in ("2", "2.1", "2.15", "2.151", "2.1512"):
                 anchor = next(item for item in branch if item.id == number)
