@@ -3,13 +3,15 @@
 - text:
     "@id": schema:text
     "@language": en
-$id: urn:tractatus:edition:gutenberg-1922
+$id: urn:tractatus:edition:ogden-ramsey
 $type: Edition
-schema:name: Tractatus Logico-Philosophicus (1922)
+schema:name: Ogden–Ramsey
+schema:inLanguage: en
+schema:encodingFormat: text/markdown
 source: sparqld:sources/gutenberg-1922-bilingual.tex
 sourceDownload: https://www.gutenberg.org/files/5740/5740-t/5740-t.tex
 passages:
-- $id: urn:tractatus:edition:gutenberg-1922:en:1
+- $id: urn:tractatus:edition:ogden-ramsey:en:1
   $type: Passage
   remark: urn:tractatus:remark:1
   number: "1"
@@ -21,14 +23,14 @@ passages:
     The propositions \textit{n}.1, \textit{n}.2, \textit{n}.3, etc., are comments on proposition No.\;\textit{n}; the propositions
     \textit{n}.\textit{m}1, \textit{n}.\textit{m}2, etc., are comments on the proposition No.\;\textit{n}.\textit{m}; and so on.}
   notes:
-  - $id: urn:tractatus:edition:gutenberg-1922:en:1:note:1
+  - $id: urn:tractatus:edition:ogden-ramsey:en:1:note:1
     $type: Note
     noteNumber: 1
     text: The decimal figures as numbers of the separate propositions indicate the logical importance
       of the propositions, the emphasis laid upon them in my exposition. The propositions *n*.1, *n*.2,
       *n*.3, etc., are comments on proposition No. *n*; the propositions *n*.*m*1, *n*.*m*2, etc., are
       comments on the proposition No. *n*.*m*; and so on.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.1
   $type: Passage
   remark: urn:tractatus:remark:1.1
   number: "1.1"
@@ -37,7 +39,7 @@ passages:
   sourceTeX: |-
     The world is the totality of facts, not of
     things.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.11
   $type: Passage
   remark: urn:tractatus:remark:1.11
   number: "1.11"
@@ -46,7 +48,7 @@ passages:
   sourceTeX: |-
     The world is determined by the facts, and by
     these being \emph{all} the facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.12
   $type: Passage
   remark: urn:tractatus:remark:1.12
   number: "1.12"
@@ -55,21 +57,21 @@ passages:
   sourceTeX: |-
     For the totality of facts determines both what is
     the case, and also all that is not the case.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.13
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.13
   $type: Passage
   remark: urn:tractatus:remark:1.13
   number: "1.13"
   locator: PropE:1.13
   text: The facts in logical space are the world.
   sourceTeX: The facts in logical space are the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.2
   $type: Passage
   remark: urn:tractatus:remark:1.2
   number: "1.2"
   locator: PropE:1.2
   text: The world divides into facts.
   sourceTeX: The world divides into facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:1.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:1.21
   $type: Passage
   remark: urn:tractatus:remark:1.21
   number: "1.21"
@@ -78,7 +80,7 @@ passages:
   sourceTeX: |-
     Any one can either be the case or not be the
     case, and everything else remain the same.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2
+- $id: urn:tractatus:edition:ogden-ramsey:en:2
   $type: Passage
   remark: urn:tractatus:remark:2
   number: "2"
@@ -87,7 +89,7 @@ passages:
   sourceTeX: |-
     What is the case, the fact, is the existence of
     atomic facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.01
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.01
   $type: Passage
   remark: urn:tractatus:remark:2.01
   number: "2.01"
@@ -96,7 +98,7 @@ passages:
   sourceTeX: |-
     An atomic fact is a combination of objects
     (entities, things).
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.011
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.011
   $type: Passage
   remark: urn:tractatus:remark:2.011
   number: "2.011"
@@ -105,7 +107,7 @@ passages:
   sourceTeX: |-
     It is essential to a thing that it can be a constituent
     part of an atomic fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.012
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.012
   $type: Passage
   remark: urn:tractatus:remark:2.012
   number: "2.012"
@@ -117,7 +119,7 @@ passages:
     occur in an atomic fact the possibility of that
     atomic fact must already be prejudged in the
     thing.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0121
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0121
   $type: Passage
   remark: urn:tractatus:remark:2.0121
   number: "2.0121"
@@ -152,7 +154,7 @@ passages:
     If I can think of an object in the context of an
     atomic fact, I cannot think of it apart from the
     \emph{possibility} of this context.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0122
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0122
   $type: Passage
   remark: urn:tractatus:remark:2.0122
   number: "2.0122"
@@ -167,7 +169,7 @@ passages:
     atomic fact, a form of dependence. (It is impossible
     for words to occur in two different ways,
     alone and in the proposition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0123
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0123
   $type: Passage
   remark: urn:tractatus:remark:2.0123
   number: "2.0123"
@@ -187,7 +189,7 @@ passages:
 
     A new possibility cannot subsequently be
     found.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.01231
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.01231
   $type: Passage
   remark: urn:tractatus:remark:2.01231
   number: "2.01231"
@@ -196,7 +198,7 @@ passages:
   sourceTeX: |-
     In order to know an object, I must know not
     its external but all its internal qualities.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0124
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0124
   $type: Passage
   remark: urn:tractatus:remark:2.0124
   number: "2.0124"
@@ -205,7 +207,7 @@ passages:
   sourceTeX: |-
     If all objects are given, then thereby are all
     \emph{possible} atomic facts also given.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.013
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.013
   $type: Passage
   remark: urn:tractatus:remark:2.013
   number: "2.013"
@@ -216,7 +218,7 @@ passages:
     Every thing is, as it were, in a space of possible
     atomic facts. I can think of this space as empty,
     but not of the thing without the space.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0131
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0131
   $type: Passage
   remark: urn:tractatus:remark:2.0131
   number: "2.0131"
@@ -235,7 +237,7 @@ passages:
     % -----File: 035.png---
     pitch, the object of the sense of touch \emph{a} hardness,
     etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.014
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.014
   $type: Passage
   remark: urn:tractatus:remark:2.014
   number: "2.014"
@@ -244,7 +246,7 @@ passages:
   sourceTeX: |-
     Objects contain the possibility of all states of
     affairs.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0141
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0141
   $type: Passage
   remark: urn:tractatus:remark:2.0141
   number: "2.0141"
@@ -253,14 +255,14 @@ passages:
   sourceTeX: |-
     The possibility of its occurrence in atomic facts
     is the form of the object.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.02
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.02
   $type: Passage
   remark: urn:tractatus:remark:2.02
   number: "2.02"
   locator: PropE:2.02
   text: The object is simple.
   sourceTeX: The object is simple.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0201
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0201
   $type: Passage
   remark: urn:tractatus:remark:2.0201
   number: "2.0201"
@@ -272,7 +274,7 @@ passages:
     into a statement about their constituent parts, and
     into those propositions which completely describe
     the complexes.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.021
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.021
   $type: Passage
   remark: urn:tractatus:remark:2.021
   number: "2.021"
@@ -281,7 +283,7 @@ passages:
   sourceTeX: |-
     Objects form the substance of the world.
     Therefore they cannot be compound.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0211
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0211
   $type: Passage
   remark: urn:tractatus:remark:2.0211
   number: "2.0211"
@@ -292,7 +294,7 @@ passages:
     If the world had no substance, then whether
     a proposition had sense would depend on whether
     another proposition was true.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0212
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0212
   $type: Passage
   remark: urn:tractatus:remark:2.0212
   number: "2.0212"
@@ -301,7 +303,7 @@ passages:
   sourceTeX: |-
     It would then be impossible to form a picture
     of the world (true or false).
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.022
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.022
   $type: Passage
   remark: urn:tractatus:remark:2.022
   number: "2.022"
@@ -312,14 +314,14 @@ passages:
     It is clear that however different from the real
     one an imagined world may be, it must have something---a
     form---in common with the real world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.023
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.023
   $type: Passage
   remark: urn:tractatus:remark:2.023
   number: "2.023"
   locator: PropE:2.023
   text: This fixed form consists of the objects.
   sourceTeX: This fixed form consists of the objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0231
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0231
   $type: Passage
   remark: urn:tractatus:remark:2.0231
   number: "2.0231"
@@ -331,14 +333,14 @@ passages:
     a form and not any material properties. For these
     are first presented by the propositions---first formed
     by the configuration of the objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0232
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0232
   $type: Passage
   remark: urn:tractatus:remark:2.0232
   number: "2.0232"
   locator: PropE:2.0232
   text: "Roughly speaking: objects are colourless."
   sourceTeX: "Roughly speaking: objects are colourless."
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0233
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0233
   $type: Passage
   remark: urn:tractatus:remark:2.0233
   number: "2.0233"
@@ -350,7 +352,7 @@ passages:
     from their external prop\-er\-ties---only differentiated
     from one another in that they are
     different.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.02331
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.02331
   $type: Passage
   remark: urn:tractatus:remark:2.02331
   number: "2.02331"
@@ -372,7 +374,7 @@ passages:
     For if a thing is not distinguished by anything,
     I cannot distinguish it---for otherwise it would be
     distinguished.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.024
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.024
   $type: Passage
   remark: urn:tractatus:remark:2.024
   number: "2.024"
@@ -381,14 +383,14 @@ passages:
   sourceTeX: |-
     Substance is what exists independently of what
     is the case.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.025
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.025
   $type: Passage
   remark: urn:tractatus:remark:2.025
   number: "2.025"
   locator: PropE:2.025
   text: It is form and content.
   sourceTeX: It is form and content.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0251
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0251
   $type: Passage
   remark: urn:tractatus:remark:2.0251
   number: "2.0251"
@@ -397,7 +399,7 @@ passages:
   sourceTeX: |-
     Space, time and colour (colouredness) are forms
     of objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.026
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.026
   $type: Passage
   remark: urn:tractatus:remark:2.026
   number: "2.026"
@@ -406,7 +408,7 @@ passages:
   sourceTeX: |-
     Only if there are objects can there be a fixed
     form of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.027
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.027
   $type: Passage
   remark: urn:tractatus:remark:2.027
   number: "2.027"
@@ -415,7 +417,7 @@ passages:
   sourceTeX: |-
     The fixed, the existent and the object are
     one.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0271
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0271
   $type: Passage
   remark: urn:tractatus:remark:2.0271
   number: "2.0271"
@@ -424,7 +426,7 @@ passages:
   sourceTeX: |-
     The object is the fixed, the existent; the configuration
     is the changing, the variable.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.0272
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.0272
   $type: Passage
   remark: urn:tractatus:remark:2.0272
   number: "2.0272"
@@ -433,7 +435,7 @@ passages:
   sourceTeX: |-
     The configuration of the objects forms the
     atomic fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.03
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.03
   $type: Passage
   remark: urn:tractatus:remark:2.03
   number: "2.03"
@@ -442,7 +444,7 @@ passages:
   sourceTeX: |-
     In the atomic fact objects hang one in another,
     like the members of a chain.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.031
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.031
   $type: Passage
   remark: urn:tractatus:remark:2.031
   number: "2.031"
@@ -451,7 +453,7 @@ passages:
   sourceTeX: |-
     In the atomic fact the objects are combined in
     a definite way.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.032
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.032
   $type: Passage
   remark: urn:tractatus:remark:2.032
   number: "2.032"
@@ -461,14 +463,14 @@ passages:
     The way in which objects hang together in
     the atomic fact is the structure of the atomic
     fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.033
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.033
   $type: Passage
   remark: urn:tractatus:remark:2.033
   number: "2.033"
   locator: PropE:2.033
   text: The form is the possibility of the structure.
   sourceTeX: The form is the possibility of the structure.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.034
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.034
   $type: Passage
   remark: urn:tractatus:remark:2.034
   number: "2.034"
@@ -477,7 +479,7 @@ passages:
   sourceTeX: |-
     The structure of the fact consists of the structures
     of the atomic facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.04
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.04
   $type: Passage
   remark: urn:tractatus:remark:2.04
   number: "2.04"
@@ -486,7 +488,7 @@ passages:
   sourceTeX: |-
     The totality of existent atomic facts is the
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.05
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.05
   $type: Passage
   remark: urn:tractatus:remark:2.05
   number: "2.05"
@@ -495,7 +497,7 @@ passages:
   sourceTeX: |-
     The totality of existent atomic facts also determines
     which atom\-ic facts do not exist.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.06
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.06
   $type: Passage
   remark: urn:tractatus:remark:2.06
   number: "2.06"
@@ -511,14 +513,14 @@ passages:
     (The existence of atomic facts we also call
     a positive fact, their non-existence a negative
     fact.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.061
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.061
   $type: Passage
   remark: urn:tractatus:remark:2.061
   number: "2.061"
   locator: PropE:2.061
   text: Atomic facts are independent of one another.
   sourceTeX: Atomic facts are independent of one another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.062
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.062
   $type: Passage
   remark: urn:tractatus:remark:2.062
   number: "2.062"
@@ -529,21 +531,21 @@ passages:
     From the existence or non-existence of an
     atomic fact we cannot infer the existence or non-existence
     of another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.063
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.063
   $type: Passage
   remark: urn:tractatus:remark:2.063
   number: "2.063"
   locator: PropE:2.063
   text: The total reality is the world.
   sourceTeX: The total reality is the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1
   $type: Passage
   remark: urn:tractatus:remark:2.1
   number: "2.1"
   locator: PropE:2.1
   text: We make to ourselves pictures of facts.
   sourceTeX: We make to ourselves pictures of facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.11
   $type: Passage
   remark: urn:tractatus:remark:2.11
   number: "2.11"
@@ -553,14 +555,14 @@ passages:
     The picture presents the facts in logical space,
     the existence and non-ex\-is\-tence of atomic
     facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.12
   $type: Passage
   remark: urn:tractatus:remark:2.12
   number: "2.12"
   locator: PropE:2.12
   text: The picture is a model of reality.
   sourceTeX: The picture is a model of reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.13
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.13
   $type: Passage
   remark: urn:tractatus:remark:2.13
   number: "2.13"
@@ -569,7 +571,7 @@ passages:
   sourceTeX: |-
     To the objects correspond in the picture the
     elements of the picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.131
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.131
   $type: Passage
   remark: urn:tractatus:remark:2.131
   number: "2.131"
@@ -578,7 +580,7 @@ passages:
   sourceTeX: |-
     The elements of the picture stand, in the picture,
     for the objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.14
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.14
   $type: Passage
   remark: urn:tractatus:remark:2.14
   number: "2.14"
@@ -588,14 +590,14 @@ passages:
   sourceTeX: |-
     The picture consists in the fact that its elements
     are combined with one another in a definite way.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.141
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.141
   $type: Passage
   remark: urn:tractatus:remark:2.141
   number: "2.141"
   locator: PropE:2.141
   text: The picture is a fact.
   sourceTeX: The picture is a fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.15
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.15
   $type: Passage
   remark: urn:tractatus:remark:2.15
   number: "2.15"
@@ -613,7 +615,7 @@ passages:
     This connexion of the elements of the picture is
     called its structure, and the possibility of this structure
     is called the form of representation of the picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.151
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.151
   $type: Passage
   remark: urn:tractatus:remark:2.151
   number: "2.151"
@@ -624,7 +626,7 @@ passages:
     The form of representation is the possibility that
     the things are combined with one another as are
     the elements of the picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1511
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1511
   $type: Passage
   remark: urn:tractatus:remark:2.1511
   number: "2.1511"
@@ -633,14 +635,14 @@ passages:
   sourceTeX: |-
     Thus the picture is linked with reality; it reaches
     up to it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1512
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1512
   $type: Passage
   remark: urn:tractatus:remark:2.1512
   number: "2.1512"
   locator: PropE:2.1512
   text: It is like a scale applied to reality.
   sourceTeX: It is like a scale applied to reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.15121
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.15121
   $type: Passage
   remark: urn:tractatus:remark:2.15121
   number: "2.15121"
@@ -649,7 +651,7 @@ passages:
   sourceTeX: |-
     Only the outermost points of the dividing lines
     \emph{touch} the object to be measured.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1513
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1513
   $type: Passage
   remark: urn:tractatus:remark:2.1513
   number: "2.1513"
@@ -660,7 +662,7 @@ passages:
     According to this view the representing relation
     which makes it a picture, also belongs to the
     picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1514
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1514
   $type: Passage
   remark: urn:tractatus:remark:2.1514
   number: "2.1514"
@@ -671,7 +673,7 @@ passages:
     The representing relation consists of the co-ordinations
     of the elements of the picture and the
     things.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.1515
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.1515
   $type: Passage
   remark: urn:tractatus:remark:2.1515
   number: "2.1515"
@@ -683,7 +685,7 @@ passages:
     % -----File: 041.png---
     its elements with which the picture touches
     reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.16
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.16
   $type: Passage
   remark: urn:tractatus:remark:2.16
   number: "2.16"
@@ -692,7 +694,7 @@ passages:
   sourceTeX: |-
     In order to be a picture a fact must have something
     in common with what it pictures.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.161
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.161
   $type: Passage
   remark: urn:tractatus:remark:2.161
   number: "2.161"
@@ -703,7 +705,7 @@ passages:
     In the picture and the pictured there must be
     something identical in order that the one can be a
     picture of the other at all.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.17
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.17
   $type: Passage
   remark: urn:tractatus:remark:2.17
   number: "2.17"
@@ -714,7 +716,7 @@ passages:
     What the picture must have in common with
     reality in order to be able to represent it after its
     manner---rightly or falsely---is its form of representation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.171
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.171
   $type: Passage
   remark: urn:tractatus:remark:2.171
   number: "2.171"
@@ -729,7 +731,7 @@ passages:
 
     The spatial picture, everything spatial, the
     coloured, everything coloured, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.172
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.172
   $type: Passage
   remark: urn:tractatus:remark:2.172
   number: "2.172"
@@ -738,7 +740,7 @@ passages:
   sourceTeX: |-
     The picture, however, cannot represent its form
     of representation; it shows it forth.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.173
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.173
   $type: Passage
   remark: urn:tractatus:remark:2.173
   number: "2.173"
@@ -750,7 +752,7 @@ passages:
     (its standpoint is its form of representation), therefore
     the picture represents its object rightly or
     falsely.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.174
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.174
   $type: Passage
   remark: urn:tractatus:remark:2.174
   number: "2.174"
@@ -759,7 +761,7 @@ passages:
   sourceTeX: |-
     But the picture cannot place itself outside of its
     form of representation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.18
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.18
   $type: Passage
   remark: urn:tractatus:remark:2.18
   number: "2.18"
@@ -771,7 +773,7 @@ passages:
     have in common with reality in order to be able to
     represent it at all---rightly or falsely---is the logical
     form, that is, the form of reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.181
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.181
   $type: Passage
   remark: urn:tractatus:remark:2.181
   number: "2.181"
@@ -780,7 +782,7 @@ passages:
   sourceTeX: |-
     If the form of representation is the logical form,
     then the picture is called a logical picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.182
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.182
   $type: Passage
   remark: urn:tractatus:remark:2.182
   number: "2.182"
@@ -790,14 +792,14 @@ passages:
   sourceTeX: |-
     Every picture is \emph{also} a logical picture. (On the
     other hand, for example, not every picture is spatial.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.19
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.19
   $type: Passage
   remark: urn:tractatus:remark:2.19
   number: "2.19"
   locator: PropE:2.19
   text: The logical picture can depict the world.
   sourceTeX: The logical picture can depict the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.2
   $type: Passage
   remark: urn:tractatus:remark:2.2
   number: "2.2"
@@ -806,7 +808,7 @@ passages:
   sourceTeX: |-
     The picture has the logical form of representation
     in common with what it pictures.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.201
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.201
   $type: Passage
   remark: urn:tractatus:remark:2.201
   number: "2.201"
@@ -817,7 +819,7 @@ passages:
     The picture depicts reality by representing a
     possibility of the existence and non-existence of
     atomic facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.202
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.202
   $type: Passage
   remark: urn:tractatus:remark:2.202
   number: "2.202"
@@ -826,7 +828,7 @@ passages:
   sourceTeX: |-
     The picture represents a possible state of affairs
     in logical space.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.203
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.203
   $type: Passage
   remark: urn:tractatus:remark:2.203
   number: "2.203"
@@ -835,7 +837,7 @@ passages:
   sourceTeX: |-
     The picture contains the possibility of the state
     of affairs which it represents.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.21
   $type: Passage
   remark: urn:tractatus:remark:2.21
   number: "2.21"
@@ -844,7 +846,7 @@ passages:
   sourceTeX: |-
     The picture agrees with reality or not; it is
     right or wrong, true or false.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.22
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.22
   $type: Passage
   remark: urn:tractatus:remark:2.22
   number: "2.22"
@@ -855,14 +857,14 @@ passages:
     The picture represents what it represents, independently
     of its truth or falsehood, through the
     form of representation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.221
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.221
   $type: Passage
   remark: urn:tractatus:remark:2.221
   number: "2.221"
   locator: PropE:2.221
   text: What the picture represents is its sense.
   sourceTeX: What the picture represents is its sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.222
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.222
   $type: Passage
   remark: urn:tractatus:remark:2.222
   number: "2.222"
@@ -871,7 +873,7 @@ passages:
   sourceTeX: |-
     In the agreement or disagreement of its sense
     with reality, its truth or falsity consists.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.223
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.223
   $type: Passage
   remark: urn:tractatus:remark:2.223
   number: "2.223"
@@ -880,7 +882,7 @@ passages:
   sourceTeX: |-
     In order to discover whether the picture is true
     or false we must compare it with reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.224
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.224
   $type: Passage
   remark: urn:tractatus:remark:2.224
   number: "2.224"
@@ -889,14 +891,14 @@ passages:
   sourceTeX: |-
     It cannot be discovered from the picture alone
     whether it is true or false.
-- $id: urn:tractatus:edition:gutenberg-1922:en:2.225
+- $id: urn:tractatus:edition:ogden-ramsey:en:2.225
   $type: Passage
   remark: urn:tractatus:remark:2.225
   number: "2.225"
   locator: PropE:2.225
   text: There is no picture which is a priori true.
   sourceTeX: There is no picture which is a priori true.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3
+- $id: urn:tractatus:edition:ogden-ramsey:en:3
   $type: Passage
   remark: urn:tractatus:remark:3
   number: "3"
@@ -905,7 +907,7 @@ passages:
   sourceTeX: |-
     The logical picture of the facts is the
     thought.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.001
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.001
   $type: Passage
   remark: urn:tractatus:remark:3.001
   number: "3.001"
@@ -914,7 +916,7 @@ passages:
   sourceTeX: |-
     ``An atomic fact is thinkable''---means: we can
     imagine it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.01
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.01
   $type: Passage
   remark: urn:tractatus:remark:3.01
   number: "3.01"
@@ -923,7 +925,7 @@ passages:
   sourceTeX: |-
     The totality of true thoughts is a picture of the
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.02
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.02
   $type: Passage
   remark: urn:tractatus:remark:3.02
   number: "3.02"
@@ -936,7 +938,7 @@ passages:
     \enlargethispage{3pt} % enlarge to make the last line fit
 
     What is thinkable is also possible.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.03
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.03
   $type: Passage
   remark: urn:tractatus:remark:3.03
   number: "3.03"
@@ -945,7 +947,7 @@ passages:
   sourceTeX: |-
     We cannot think anything unlogical, for otherwise
     we should have to think unlogically.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.031
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.031
   $type: Passage
   remark: urn:tractatus:remark:3.031
   number: "3.031"
@@ -957,7 +959,7 @@ passages:
     except what was contrary to the laws of logic.
     The truth is, we could not \emph{say} of an ``unlogical''
     world how it would look.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.032
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.032
   $type: Passage
   remark: urn:tractatus:remark:3.032
   number: "3.032"
@@ -973,7 +975,7 @@ passages:
     % -----File: 045.png---
     the co-ordinates of a point which does not
     exist.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.0321
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.0321
   $type: Passage
   remark: urn:tractatus:remark:3.0321
   number: "3.0321"
@@ -984,7 +986,7 @@ passages:
     We could present spatially an atomic fact which
     contradicted the laws of physics, but not one which
     contradicted the laws of geometry.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.04
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.04
   $type: Passage
   remark: urn:tractatus:remark:3.04
   number: "3.04"
@@ -993,7 +995,7 @@ passages:
   sourceTeX: |-
     An a priori true thought would be one whose
     possibility guaranteed its truth.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.05
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.05
   $type: Passage
   remark: urn:tractatus:remark:3.05
   number: "3.05"
@@ -1004,7 +1006,7 @@ passages:
     We could only know a priori that a thought
     is true if its truth was to be recognized from
     the thought itself (without an object of comparison).
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.1
   $type: Passage
   remark: urn:tractatus:remark:3.1
   number: "3.1"
@@ -1013,7 +1015,7 @@ passages:
   sourceTeX: |-
     In the proposition the thought is expressed
     perceptibly through the senses.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.11
   $type: Passage
   remark: urn:tractatus:remark:3.11
   number: "3.11"
@@ -1029,7 +1031,7 @@ passages:
 
     The method of projection is the thinking of
     the sense of the proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.12
   $type: Passage
   remark: urn:tractatus:remark:3.12
   number: "3.12"
@@ -1041,7 +1043,7 @@ passages:
     I call the propositional sign. And the proposition
     is the propositional sign in its projective
     relation to the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.13
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.13
   $type: Passage
   remark: urn:tractatus:remark:3.13
   number: "3.13"
@@ -1072,7 +1074,7 @@ passages:
     In the proposition the form of its sense is
     \enlargethispage{15pt} % enlarge to make last line fit
     contained, but not its content.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.14
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.14
   $type: Passage
   remark: urn:tractatus:remark:3.14
   number: "3.14"
@@ -1087,7 +1089,7 @@ passages:
     definite way.
 
     The propositional sign is a fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.141
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.141
   $type: Passage
   remark: urn:tractatus:remark:3.141
   number: "3.141"
@@ -1103,7 +1105,7 @@ passages:
     tones).
 
     The proposition is articulate.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.142
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.142
   $type: Passage
   remark: urn:tractatus:remark:3.142
   number: "3.142"
@@ -1112,7 +1114,7 @@ passages:
   sourceTeX: |-
     Only facts can express a sense, a class of names
     cannot.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.143
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.143
   $type: Passage
   remark: urn:tractatus:remark:3.143
   number: "3.143"
@@ -1131,7 +1133,7 @@ passages:
     different from a word. Thus it was possible for
     Frege to call the proposition a compounded
     name.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.1431
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.1431
   $type: Passage
   remark: urn:tractatus:remark:3.1431
   number: "3.1431"
@@ -1148,7 +1150,7 @@ passages:
 
     The mutual spatial position of these things then
     expresses the sense of the proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.1432
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.1432
   $type: Passage
   remark: urn:tractatus:remark:3.1432
   number: "3.1432"
@@ -1160,7 +1162,7 @@ passages:
     says `$a$ stands in relation $R$ to $b$'{}''; but we must
     say, ``\emph{That} `$a$' stands in a certain relation to `$b$'
     says \emph{that $aRb$}''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.144
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.144
   $type: Passage
   remark: urn:tractatus:remark:3.144
   number: "3.144"
@@ -1175,7 +1177,7 @@ passages:
 
     (Names resemble points; propositions resemble
     arrows, they have sense.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.2
   $type: Passage
   remark: urn:tractatus:remark:3.2
   number: "3.2"
@@ -1186,7 +1188,7 @@ passages:
     In propositions thoughts can be so expressed
     that to the objects of the thoughts correspond the
     elements of the propositional sign.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.201
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.201
   $type: Passage
   remark: urn:tractatus:remark:3.201
   number: "3.201"
@@ -1195,7 +1197,7 @@ passages:
   sourceTeX: |-
     These elements I call ``simple signs'' and the
     proposition ``completely analysed''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.202
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.202
   $type: Passage
   remark: urn:tractatus:remark:3.202
   number: "3.202"
@@ -1204,7 +1206,7 @@ passages:
   sourceTeX: |-
     The simple signs employed in propositions are
     called names.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.203
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.203
   $type: Passage
   remark: urn:tractatus:remark:3.203
   number: "3.203"
@@ -1213,7 +1215,7 @@ passages:
   sourceTeX: |-
     The name means the object. The object is its
     meaning. (``$A$'' is the same sign as ``$A$''.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.21
   $type: Passage
   remark: urn:tractatus:remark:3.21
   number: "3.21"
@@ -1226,14 +1228,14 @@ passages:
     propositional sign corresponds the configuration
     \enlargethispage{12pt} % enlarge to make the last word fit
     of the objects in the state of affairs.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.22
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.22
   $type: Passage
   remark: urn:tractatus:remark:3.22
   number: "3.22"
   locator: PropE:3.22
   text: In the proposition the name represents the object.
   sourceTeX: In the proposition the name represents the object.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.221
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.221
   $type: Passage
   remark: urn:tractatus:remark:3.221
   number: "3.221"
@@ -1245,7 +1247,7 @@ passages:
     I can only speak \emph{of} them. I cannot \emph{assert them}.
     A proposition can only say \emph{how} a thing is, not
     \emph{what} it is.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.23
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.23
   $type: Passage
   remark: urn:tractatus:remark:3.23
   number: "3.23"
@@ -1256,7 +1258,7 @@ passages:
     The postulate of the possibility of the simple
     signs is the postulate of the determinateness of
     the sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.24
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.24
   $type: Passage
   remark: urn:tractatus:remark:3.24
   number: "3.24"
@@ -1288,7 +1290,7 @@ passages:
 
     The combination of the symbols of a complex
     in a simple symbol can be expressed by a definition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.25
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.25
   $type: Passage
   remark: urn:tractatus:remark:3.25
   number: "3.25"
@@ -1297,7 +1299,7 @@ passages:
   sourceTeX: |-
     There is one and only one complete analysis of
     the proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.251
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.251
   $type: Passage
   remark: urn:tractatus:remark:3.251
   number: "3.251"
@@ -1308,7 +1310,7 @@ passages:
     The proposition expresses what it expresses in
     a definite and clearly specifiable way: the proposition
     is articulate.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.26
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.26
   $type: Passage
   remark: urn:tractatus:remark:3.26
   number: "3.26"
@@ -1317,7 +1319,7 @@ passages:
   sourceTeX: |-
     The name cannot be analysed further by any
     definition. It is a primitive sign.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.261
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.261
   $type: Passage
   remark: urn:tractatus:remark:3.261
   number: "3.261"
@@ -1337,7 +1339,7 @@ passages:
     same way. Names \emph{cannot} be taken to pieces by
     definition (nor any sign which alone and independently
     has a meaning).
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.262
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.262
   $type: Passage
   remark: urn:tractatus:remark:3.262
   number: "3.262"
@@ -1348,7 +1350,7 @@ passages:
     What does not get expressed in the sign is
     shown by its application. What the signs conceal,
     their application declares.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.263
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.263
   $type: Passage
   remark: urn:tractatus:remark:3.263
   number: "3.263"
@@ -1362,7 +1364,7 @@ passages:
     which contain the primitive signs. They
     can, therefore, only be understood when the
     meanings of these signs are already known.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.3
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.3
   $type: Passage
   remark: urn:tractatus:remark:3.3
   number: "3.3"
@@ -1371,7 +1373,7 @@ passages:
   sourceTeX: |-
     Only the proposition has sense; only in the
     context of a proposition has a name meaning.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.31
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.31
   $type: Passage
   remark: urn:tractatus:remark:3.31
   number: "3.31"
@@ -1396,7 +1398,7 @@ passages:
 
     An expression characterizes a form and a
     content.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.311
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.311
   $type: Passage
   remark: urn:tractatus:remark:3.311
   number: "3.311"
@@ -1407,7 +1409,7 @@ passages:
     An expression presupposes the forms of all
     propositions in which it can occur. It is the
     common characteristic mark of a class of propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.312
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.312
   $type: Passage
   remark: urn:tractatus:remark:3.312
   number: "3.312"
@@ -1422,7 +1424,7 @@ passages:
 
     And in this form the expression is \emph{constant} and
     everything else \emph{variable}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.313
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.313
   $type: Passage
   remark: urn:tractatus:remark:3.313
   number: "3.313"
@@ -1442,7 +1444,7 @@ passages:
     constants, the expression a proposition.)
 
     I call such a variable a ``propositional variable''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.314
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.314
   $type: Passage
   remark: urn:tractatus:remark:3.314
   number: "3.314"
@@ -1456,7 +1458,7 @@ passages:
     % -----File: 053.png---
 
     (Including the variable name.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.315
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.315
   $type: Passage
   remark: urn:tractatus:remark:3.315
   number: "3.315"
@@ -1480,7 +1482,7 @@ passages:
     any agreement; it depends only on the nature of
     the proposition. It corresponds to a logical form,
     to a logical prototype.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.316
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.316
   $type: Passage
   remark: urn:tractatus:remark:3.316
   number: "3.316"
@@ -1494,7 +1496,7 @@ passages:
     assume is determined.
 
     The determination of the values \emph{is} the variable.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.317
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.317
   $type: Passage
   remark: urn:tractatus:remark:3.317
   number: "3.317"
@@ -1526,7 +1528,7 @@ passages:
 
     The way in which we describe the propositions
     is not essential.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.318
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.318
   $type: Passage
   remark: urn:tractatus:remark:3.318
   number: "3.318"
@@ -1537,7 +1539,7 @@ passages:
     I conceive the proposition---like Frege and
     Russell---as a function of the expressions contained
     in it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.32
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.32
   $type: Passage
   remark: urn:tractatus:remark:3.32
   number: "3.32"
@@ -1546,7 +1548,7 @@ passages:
   sourceTeX: |-
     The sign is the part of the symbol perceptible
     by the senses.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.321
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.321
   $type: Passage
   remark: urn:tractatus:remark:3.321
   number: "3.321"
@@ -1557,7 +1559,7 @@ passages:
     Two different symbols can therefore have the
     sign (the written sign or the sound sign) in
     common---they then signify in different ways.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.322
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.322
   $type: Passage
   remark: urn:tractatus:remark:3.322
   number: "3.322"
@@ -1573,7 +1575,7 @@ passages:
     equally well choose two different signs and
     where then would be what was common in the
     symbolization.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.323
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.323
   $type: Passage
   remark: urn:tractatus:remark:3.323
   number: "3.323"
@@ -1603,7 +1605,7 @@ passages:
     the first word is a proper name and the last an
     adjective---these words have not merely different
     meanings but they are \emph{different symbols}.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.324
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.324
   $type: Passage
   remark: urn:tractatus:remark:3.324
   number: "3.324"
@@ -1613,7 +1615,7 @@ passages:
     Thus there easily arise the most fundamental
     confusions (of which the whole of philosophy is
     full).
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.325
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.325
   $type: Passage
   remark: urn:tractatus:remark:3.325
   number: "3.325"
@@ -1634,7 +1636,7 @@ passages:
     (The logical symbolism of Frege and Russell
     is such a language, which, however, does still not
     exclude all errors.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.326
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.326
   $type: Passage
   remark: urn:tractatus:remark:3.326
   number: "3.326"
@@ -1643,7 +1645,7 @@ passages:
   sourceTeX: |-
     In order to recognize the symbol in the sign
     we must consider the significant use.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.327
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.327
   $type: Passage
   remark: urn:tractatus:remark:3.327
   number: "3.327"
@@ -1652,7 +1654,7 @@ passages:
   sourceTeX: |-
     The sign determines a logical form only together
     with its logical syntactic application.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.328
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.328
   $type: Passage
   remark: urn:tractatus:remark:3.328
   number: "3.328"
@@ -1667,7 +1669,7 @@ passages:
 
     (If everything in the symbolism works as
     though a sign had meaning, then it has meaning.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.33
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.33
   $type: Passage
   remark: urn:tractatus:remark:3.33
   number: "3.33"
@@ -1681,7 +1683,7 @@ passages:
     established without mention being thereby made
     of the \emph{meaning} of a sign; it ought to presuppose
     \emph{only} the description of the expressions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.331
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.331
   $type: Passage
   remark: urn:tractatus:remark:3.331
   number: "3.331"
@@ -1694,7 +1696,7 @@ passages:
     shown by the fact that in drawing up his symbolic
     rules he has to speak of the meaning of
     the signs.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.332
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.332
   $type: Passage
   remark: urn:tractatus:remark:3.332
   number: "3.332"
@@ -1705,7 +1707,7 @@ passages:
     No proposition can say anything about itself,
     because the propositional sign cannot be contained
     in itself (that is the ``whole theory of types'').
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.333
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.333
   $type: Passage
   remark: urn:tractatus:remark:3.333
   number: "3.333"
@@ -1738,7 +1740,7 @@ passages:
     write ``$(\exists\phi) : F(\phi u) \DotOp \phi u = Fu$''.
 
     Herewith Russell's paradox vanishes.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.334
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.334
   $type: Passage
   remark: urn:tractatus:remark:3.334
   number: "3.334"
@@ -1748,7 +1750,7 @@ passages:
     The rules of logical syntax must follow of themselves,
     if we only know how every single sign
     signifies.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.34
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.34
   $type: Passage
   remark: urn:tractatus:remark:3.34
   number: "3.34"
@@ -1765,7 +1767,7 @@ passages:
     particular way of producing the propositional sign.
     Essential are those which alone enable the proposition
     to express its sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.341
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.341
   $type: Passage
   remark: urn:tractatus:remark:3.341
   number: "3.341"
@@ -1782,7 +1784,7 @@ passages:
     And in the same way in general the essential in
     a symbol is that which all symbols which can
     fulfil the same purpose have in common.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.3411
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.3411
   $type: Passage
   remark: urn:tractatus:remark:3.3411
   number: "3.3411"
@@ -1794,7 +1796,7 @@ passages:
     which all symbols, which signify an object, have
     in common. It would then follow, step by step,
     that no sort of composition was essential for a name.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.342
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.342
   $type: Passage
   remark: urn:tractatus:remark:3.342
   number: "3.342"
@@ -1808,7 +1810,7 @@ passages:
     \emph{if} we have determined anything arbitrarily, then
     something else \emph{must} be the case. (This results
     from the \emph{essence} of the notation.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.3421
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.3421
   $type: Passage
   remark: urn:tractatus:remark:3.3421
   number: "3.3421"
@@ -1825,7 +1827,7 @@ passages:
     thing proves over and over again to be unimportant,
     but the possibility of every single thing reveals
     something about the nature of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.343
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.343
   $type: Passage
   remark: urn:tractatus:remark:3.343
   number: "3.343"
@@ -1838,7 +1840,7 @@ passages:
     must be translatable into every other according
     to such rules. It is \emph{this} which all have in
     common.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.344
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.344
   $type: Passage
   remark: urn:tractatus:remark:3.344
   number: "3.344"
@@ -1851,7 +1853,7 @@ passages:
     % -----File: 061.png---
     be replaced according to the rules of logical
     syntax.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.3441
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.3441
   $type: Passage
   remark: urn:tractatus:remark:3.3441
   number: "3.3441"
@@ -1869,7 +1871,7 @@ passages:
 
     (Herewith is indicated the way in which a special
     possible notation can give us general information.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.3442
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.3442
   $type: Passage
   remark: urn:tractatus:remark:3.3442
   number: "3.3442"
@@ -1881,7 +1883,7 @@ passages:
     resolved in the analysis, in such a way that its
     resolution would be different in every propositional
     structure.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.4
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.4
   $type: Passage
   remark: urn:tractatus:remark:3.4
   number: "3.4"
@@ -1893,7 +1895,7 @@ passages:
     space: the existence of this logical place is guaranteed
     by the existence of the constituent parts alone,
     by the existence of the significant proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.41
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.41
   $type: Passage
   remark: urn:tractatus:remark:3.41
   number: "3.41"
@@ -1902,7 +1904,7 @@ passages:
   sourceTeX: |-
     The propositional sign and the logical co-ordinates:
     that is the logical place.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.411
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.411
   $type: Passage
   remark: urn:tractatus:remark:3.411
   number: "3.411"
@@ -1911,7 +1913,7 @@ passages:
   sourceTeX: |-
     The geometrical and the logical place agree in
     that each is the possibility of an existence.
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.42
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.42
   $type: Passage
   remark: urn:tractatus:remark:3.42
   number: "3.42"
@@ -1934,7 +1936,7 @@ passages:
     (The logical scaffolding round the picture determines
     the logical space. The proposition reaches
     through the whole logical space.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:3.5
+- $id: urn:tractatus:edition:ogden-ramsey:en:3.5
   $type: Passage
   remark: urn:tractatus:remark:3.5
   number: "3.5"
@@ -1943,21 +1945,21 @@ passages:
   sourceTeX: |-
     The applied, thought, propositional sign is the
     thought.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4
+- $id: urn:tractatus:edition:ogden-ramsey:en:4
   $type: Passage
   remark: urn:tractatus:remark:4
   number: "4"
   locator: PropE:4
   text: The thought is the significant proposition.
   sourceTeX: The thought is the significant proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.001
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.001
   $type: Passage
   remark: urn:tractatus:remark:4.001
   number: "4.001"
   locator: PropE:4.001
   text: The totality of propositions is the language.
   sourceTeX: The totality of propositions is the language.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.002
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.002
   $type: Passage
   remark: urn:tractatus:remark:4.002
   number: "4.002"
@@ -1995,7 +1997,7 @@ passages:
 
     The silent adjustments to understand colloquial
     language are enormously complicated.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.003
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.003
   $type: Passage
   remark: urn:tractatus:remark:4.003
   number: "4.003"
@@ -2021,7 +2023,7 @@ passages:
 
     And so it is not to be wondered at that the
     deepest problems are really \emph{no} problems.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0031
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0031
   $type: Passage
   remark: urn:tractatus:remark:4.0031
   number: "4.0031"
@@ -2033,7 +2035,7 @@ passages:
     not at all in Mauthner's sense). Russell's merit is
     to have shown that the apparent logical form of the
     proposition need not be its real form.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.01
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.01
   $type: Passage
   remark: urn:tractatus:remark:4.01
   number: "4.01"
@@ -2047,7 +2049,7 @@ passages:
 
     The proposition is a model of the reality as we
     think it is.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.011
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.011
   $type: Passage
   remark: urn:tractatus:remark:4.011
   number: "4.011"
@@ -2068,7 +2070,7 @@ passages:
     language. And yet these symbolisms prove to be
     pictures---even in the ordinary sense of the word---of
     what they represent.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.012
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.012
   $type: Passage
   remark: urn:tractatus:remark:4.012
   number: "4.012"
@@ -2079,7 +2081,7 @@ passages:
     It is obvious that we perceive a proposition
     of the form $aRb$ as a picture. Here the sign is
     obviously a likeness of the signified.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.013
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.013
   $type: Passage
   remark: urn:tractatus:remark:4.013
   number: "4.013"
@@ -2096,7 +2098,7 @@ passages:
 
     For these irregularities also picture what they
     are to express; only in another way.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.014
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.014
   $type: Passage
   remark: urn:tractatus:remark:4.014
   number: "4.014"
@@ -2115,7 +2117,7 @@ passages:
     (Like the two youths, their two horses and their
     lilies in the story. They are all in a certain sense
     one.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0141
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0141
   $type: Passage
   remark: urn:tractatus:remark:4.0141
   number: "4.0141"
@@ -2139,7 +2141,7 @@ passages:
     the symphony into the language of the musical
     score. It is the rule of translation of this language
     into the language of the gramophone record.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.015
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.015
   $type: Passage
   remark: urn:tractatus:remark:4.015
   number: "4.015"
@@ -2150,7 +2152,7 @@ passages:
     % -----File: 067.png---
     imagery of our language, rests on the logic of
     representation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.016
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.016
   $type: Passage
   remark: urn:tractatus:remark:4.016
   number: "4.016"
@@ -2166,7 +2168,7 @@ passages:
 
     And from it came the alphabet without the
     essence of the representation being lost.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.02
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.02
   $type: Passage
   remark: urn:tractatus:remark:4.02
   number: "4.02"
@@ -2177,7 +2179,7 @@ passages:
     This we see from the fact that we understand
     the sense of the propositional sign, without having
     had it explained to us.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.021
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.021
   $type: Passage
   remark: urn:tractatus:remark:4.021
   number: "4.021"
@@ -2190,7 +2192,7 @@ passages:
     the state of affairs presented by it, if I understand
     the proposition. And I understand the proposition,
     without its sense having been explained to me.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.022
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.022
   $type: Passage
   remark: urn:tractatus:remark:4.022
   number: "4.022"
@@ -2204,7 +2206,7 @@ passages:
 
     The proposition \emph{shows} how things stand, \emph{if} it is
     true. And it \emph{says}, that they do so stand.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.023
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.023
   $type: Passage
   remark: urn:tractatus:remark:4.023
   number: "4.023"
@@ -2238,7 +2240,7 @@ passages:
     can actually see in the proposition all the logical
     features possessed by reality if it is true. One can
     \emph{draw conclusions} from a false proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.024
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.024
   $type: Passage
   remark: urn:tractatus:remark:4.024
   number: "4.024"
@@ -2258,7 +2260,7 @@ passages:
 
     One understands it if one understands its
     constituent parts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.025
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.025
   $type: Passage
   remark: urn:tractatus:remark:4.025
   number: "4.025"
@@ -2278,7 +2280,7 @@ passages:
     (And the dictionary does not only translate
     substantives but also adverbs and conjunctions,
     etc., and it treats them all alike.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.026
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.026
   $type: Passage
   remark: urn:tractatus:remark:4.026
   number: "4.026"
@@ -2293,7 +2295,7 @@ passages:
     them.
 
     By means of propositions we explain ourselves.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.027
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.027
   $type: Passage
   remark: urn:tractatus:remark:4.027
   number: "4.027"
@@ -2302,7 +2304,7 @@ passages:
   sourceTeX: |-
     It is essential to propositions, that they can
     communicate a \emph{new} sense to us.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.03
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.03
   $type: Passage
   remark: urn:tractatus:remark:4.03
   number: "4.03"
@@ -2328,7 +2330,7 @@ passages:
 
     The proposition only asserts something, in so
     far as it is a picture.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.031
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.031
   $type: Passage
   remark: urn:tractatus:remark:4.031
   number: "4.031"
@@ -2344,7 +2346,7 @@ passages:
     One can say, instead of, This proposition has
     such and such a sense, This proposition represents
     such and such a state of affairs.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0311
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0311
   $type: Passage
   remark: urn:tractatus:remark:4.0311
   number: "4.0311"
@@ -2356,7 +2358,7 @@ passages:
     for another thing, and they are connected together.
     And so the whole, like a living picture, presents
     the atomic fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0312
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0312
   $type: Passage
   remark: urn:tractatus:remark:4.0312
   number: "4.0312"
@@ -2372,7 +2374,7 @@ passages:
     My fundamental thought is that the ``logical
     constants'' do not represent. That the \emph{logic} of the
     facts cannot be represented.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.032
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.032
   $type: Passage
   remark: urn:tractatus:remark:4.032
   number: "4.032"
@@ -2389,7 +2391,7 @@ passages:
     for its stem gives a different sense with another
     termination, or its termination with another
     stem.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.04
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.04
   $type: Passage
   remark: urn:tractatus:remark:4.04
   number: "4.04"
@@ -2406,7 +2408,7 @@ passages:
     They must both possess the same logical
     (mathematical) multiplicity (cf. Hertz's Mechanics,
     on Dynamic Models).
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.041
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.041
   $type: Passage
   remark: urn:tractatus:remark:4.041
   number: "4.041"
@@ -2417,7 +2419,7 @@ passages:
     This mathematical multiplicity naturally cannot
     in its turn be represented. One cannot get outside
     it in the representation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0411
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0411
   $type: Passage
   remark: urn:tractatus:remark:4.0411
   number: "4.0411"
@@ -2444,7 +2446,7 @@ passages:
     All these ways of symbolizing are inadequate
     because they have not the necessary mathematical
     multiplicity.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0412
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0412
   $type: Passage
   remark: urn:tractatus:remark:4.0412
   number: "4.0412"
@@ -2456,14 +2458,14 @@ passages:
     the seeing of spatial relations through ``spatial
     spectacles'' does not do, because it cannot explain
     the multiplicity of these relations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.05
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.05
   $type: Passage
   remark: urn:tractatus:remark:4.05
   number: "4.05"
   locator: PropE:4.05
   text: Reality is compared with the proposition.
   sourceTeX: Reality is compared with the proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.06
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.06
   $type: Passage
   remark: urn:tractatus:remark:4.06
   number: "4.06"
@@ -2472,7 +2474,7 @@ passages:
   sourceTeX: |-
     Propositions can be true or false only by being
     pictures of the reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.061
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.061
   $type: Passage
   remark: urn:tractatus:remark:4.061
   number: "4.061"
@@ -2492,7 +2494,7 @@ passages:
     One could then, for example, say that ``$p$''
     signifies in the true way what ``$\Not{p}$'' signifies in
     the false way, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.062
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.062
   $type: Passage
   remark: urn:tractatus:remark:4.062
   number: "4.062"
@@ -2510,7 +2512,7 @@ passages:
     by ``$p$'' we mean $\Not{p}$, and what we mean is the
     case, then ``$p$'' in the new conception is true
     and not false.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0621
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0621
   $type: Passage
   remark: urn:tractatus:remark:4.0621
   number: "4.0621"
@@ -2533,7 +2535,7 @@ passages:
     The propositions ``$p$'' and ``$\Not{p}$'' have opposite
     senses, but to them corresponds one and
     the same reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.063
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.063
   $type: Passage
   remark: urn:tractatus:remark:4.063
   number: "4.063"
@@ -2573,7 +2575,7 @@ passages:
     of the proposition is not ``is true'' or ``is false''---as
     Frege thought---but that which ``is true'' must
     already contain the verb.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.064
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.064
   $type: Passage
   remark: urn:tractatus:remark:4.064
   number: "4.064"
@@ -2585,7 +2587,7 @@ passages:
     assertion cannot give it a sense, for what it asserts
     is the sense itself. And the same holds of
     denial, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.0641
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.0641
   $type: Passage
   remark: urn:tractatus:remark:4.0641
   number: "4.0641"
@@ -2615,7 +2617,7 @@ passages:
     shows that what is denied is already a proposition
     and not merely the preliminary to a
     proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1
   $type: Passage
   remark: urn:tractatus:remark:4.1
   number: "4.1"
@@ -2624,7 +2626,7 @@ passages:
   sourceTeX: |-
     A proposition presents the existence and non-existence
     of atomic facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.11
   $type: Passage
   remark: urn:tractatus:remark:4.11
   number: "4.11"
@@ -2635,7 +2637,7 @@ passages:
     The totality of true propositions is the total
     natural science (or the totality of the natural
     sciences).
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.111
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.111
   $type: Passage
   remark: urn:tractatus:remark:4.111
   number: "4.111"
@@ -2652,7 +2654,7 @@ passages:
     % -----File: 077.png---
     which stands above or below, but not beside the
     natural sciences.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.112
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.112
   $type: Passage
   remark: urn:tractatus:remark:4.112
   number: "4.112"
@@ -2684,7 +2686,7 @@ passages:
     Philosophy should make clear and delimit
     sharply the thoughts which otherwise are, as it
     were, opaque and blurred.}
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1121
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1121
   $type: Passage
   remark: urn:tractatus:remark:4.1121
   number: "4.1121"
@@ -2708,7 +2710,7 @@ passages:
     Only they got entangled for the most part in unessential
     psychological investigations, and there
     is an analogous danger for my method.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1122
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1122
   $type: Passage
   remark: urn:tractatus:remark:4.1122
   number: "4.1122"
@@ -2719,7 +2721,7 @@ passages:
     The Darwinian theory has no more to do with
     philosophy than has any other hypothesis of natural
     science.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.113
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.113
   $type: Passage
   remark: urn:tractatus:remark:4.113
   number: "4.113"
@@ -2728,7 +2730,7 @@ passages:
   sourceTeX: |-
     Philosophy limits the disputable sphere of natural
     science.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.114
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.114
   $type: Passage
   remark: urn:tractatus:remark:4.114
   number: "4.114"
@@ -2744,7 +2746,7 @@ passages:
     {\stretchyspace
     It should limit the unthinkable from within
     through the thinkable.}
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.115
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.115
   $type: Passage
   remark: urn:tractatus:remark:4.115
   number: "4.115"
@@ -2753,7 +2755,7 @@ passages:
   sourceTeX: |-
     It will mean the unspeakable by clearly displaying
     the speakable.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.116
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.116
   $type: Passage
   remark: urn:tractatus:remark:4.116
   number: "4.116"
@@ -2765,7 +2767,7 @@ passages:
     % -----File: 079.png---
     thought clearly. Everything that can be said can
     be said clearly.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.12
   $type: Passage
   remark: urn:tractatus:remark:4.12
   number: "4.12"
@@ -2784,7 +2786,7 @@ passages:
     should have to be able to put ourselves with the
     propositions outside logic, that is outside the
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.121
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.121
   $type: Passage
   remark: urn:tractatus:remark:4.121
   number: "4.121"
@@ -2812,7 +2814,7 @@ passages:
     The propositions \emph{show} the logical form of reality.
 
     They exhibit it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1211
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1211
   $type: Passage
   remark: urn:tractatus:remark:4.1211
   number: "4.1211"
@@ -2829,14 +2831,14 @@ passages:
     If two propositions contradict one another, this
     is shown by their structure; similarly if one follows
     from another, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1212
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1212
   $type: Passage
   remark: urn:tractatus:remark:4.1212
   number: "4.1212"
   locator: PropE:4.1212
   text: What *can* be shown *cannot* be said.
   sourceTeX: What \emph{can} be shown \emph{cannot} be said.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1213
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1213
   $type: Passage
   remark: urn:tractatus:remark:4.1213
   number: "4.1213"
@@ -2847,7 +2849,7 @@ passages:
     Now we understand our feeling that we are in
     possession of the right logical conception, if only
     all is right in our symbolism.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.122
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.122
   $type: Passage
   remark: urn:tractatus:remark:4.122
   number: "4.122"
@@ -2882,7 +2884,7 @@ passages:
     but it shows itself in the propositions, which
     present the atomic facts and treat of the objects in
     question.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1221
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1221
   $type: Passage
   remark: urn:tractatus:remark:4.1221
   number: "4.1221"
@@ -2893,7 +2895,7 @@ passages:
     An internal property of a fact we also call a
     feature of this fact. (In the sense in which we
     speak of facial features.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.123
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.123
   $type: Passage
   remark: urn:tractatus:remark:4.123
   number: "4.123"
@@ -2916,7 +2918,7 @@ passages:
     (Here to the shifting use of the words ``property''
     and ``relation'' there corresponds the shifting use
     of the word ``object''.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.124
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.124
   $type: Passage
   remark: urn:tractatus:remark:4.124
   number: "4.124"
@@ -2935,7 +2937,7 @@ passages:
     It would be as senseless to ascribe a formal
     property to a proposition as to deny it the formal
     property.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1241
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1241
   $type: Passage
   remark: urn:tractatus:remark:4.1241
   number: "4.1241"
@@ -2947,7 +2949,7 @@ passages:
     by saying that one has this property but the other
     that: for this assumes that there is a sense in asserting
     either property of either form.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.125
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.125
   $type: Passage
   remark: urn:tractatus:remark:4.125
   number: "4.125"
@@ -2960,7 +2962,7 @@ passages:
     possible states of affairs expresses itself in language
     by an internal relation between the propositions
     presenting them.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1251
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1251
   $type: Passage
   remark: urn:tractatus:remark:4.1251
   number: "4.1251"
@@ -2969,7 +2971,7 @@ passages:
   sourceTeX: |-
     Here the disputed question ``whether all relations
     are internal or external'' disappears.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1252
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1252
   $type: Passage
   remark: urn:tractatus:remark:4.1252
   number: "4.1252"
@@ -3006,7 +3008,7 @@ passages:
 
     (If $b$ stands in one of these relations to $a$, I call
     $b$ a successor of $a$.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.126
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.126
   $type: Passage
   remark: urn:tractatus:remark:4.126
   number: "4.126"
@@ -3060,7 +3062,7 @@ passages:
     The expression of the formal concept is therefore
     a propositional variable in which only this
     characteristic feature is constant.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.127
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.127
   $type: Passage
   remark: urn:tractatus:remark:4.127
   number: "4.127"
@@ -3071,7 +3073,7 @@ passages:
     The propositional variable signifies the formal
     concept, and its values signify the objects which
     fall under this concept.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1271
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1271
   $type: Passage
   remark: urn:tractatus:remark:4.1271
   number: "4.1271"
@@ -3088,7 +3090,7 @@ passages:
     which all its values possess, and which can
     be conceived as a formal property of these
     values.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1272
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1272
   $type: Passage
   remark: urn:tractatus:remark:4.1272
   number: "4.1272"
@@ -3147,7 +3149,7 @@ passages:
     % -----File: 087.png---
     as it would be to say: 2 + 2 is at 3 o'clock equal
     to 4.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.12721
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.12721
   $type: Passage
   remark: urn:tractatus:remark:4.12721
   number: "4.12721"
@@ -3165,7 +3167,7 @@ passages:
     (as Russell does) the concept of function
     and also special functions as primitive ideas; or
     the concept of number and definite numbers.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1273
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1273
   $type: Passage
   remark: urn:tractatus:remark:4.1273
   number: "4.1273"
@@ -3192,7 +3194,7 @@ passages:
     formal series by giving its first term and the
     general form of the operation, which generates
     the following term out of the preceding proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.1274
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.1274
   $type: Passage
   remark: urn:tractatus:remark:4.1274
   number: "4.1274"
@@ -3208,7 +3210,7 @@ passages:
 
     (For example, one cannot ask: ``Are there
     unanalysable sub\-ject-pre\-di\-cate propositions?'')
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.128
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.128
   $type: Passage
   remark: urn:tractatus:remark:4.128
   number: "4.128"
@@ -3223,7 +3225,7 @@ passages:
     Therefore there are in logic no pre-eminent
     numbers, and therefore there is no philosophical
     monism or dualism, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.2
   $type: Passage
   remark: urn:tractatus:remark:4.2
   number: "4.2"
@@ -3236,7 +3238,7 @@ passages:
     % -----File: 089.png---
     existence and non-existence of the atomic
     facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.21
   $type: Passage
   remark: urn:tractatus:remark:4.21
   number: "4.21"
@@ -3245,7 +3247,7 @@ passages:
   sourceTeX: |-
     The simplest proposition, the elementary proposition,
     asserts the existence of an atomic fact.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.211
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.211
   $type: Passage
   remark: urn:tractatus:remark:4.211
   number: "4.211"
@@ -3255,7 +3257,7 @@ passages:
     It is a sign of an elementary proposition,
     that no elementary proposition can contradict
     it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.22
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.22
   $type: Passage
   remark: urn:tractatus:remark:4.22
   number: "4.22"
@@ -3264,7 +3266,7 @@ passages:
   sourceTeX: |-
     The elementary proposition consists of names.
     It is a connexion, a concatenation, of names.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.221
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.221
   $type: Passage
   remark: urn:tractatus:remark:4.221
   number: "4.221"
@@ -3280,7 +3282,7 @@ passages:
 
     The question arises here, how the propositional
     connexion comes to be.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.2211
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.2211
   $type: Passage
   remark: urn:tractatus:remark:4.2211
   number: "4.2211"
@@ -3295,7 +3297,7 @@ passages:
     composed of an infinite number of objects,
     even then there must be objects and atomic
     facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.23
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.23
   $type: Passage
   remark: urn:tractatus:remark:4.23
   number: "4.23"
@@ -3304,7 +3306,7 @@ passages:
   sourceTeX: |-
     The name occurs in the proposition only in
     the context of the elementary proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.24
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.24
   $type: Passage
   remark: urn:tractatus:remark:4.24
   number: "4.24"
@@ -3323,7 +3325,7 @@ passages:
     of the names, in the form ``$fx$'', ``$\phi(x,y)$'', etc.
 
     Or I indicate it by the letters $p$, $q$, $r$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.241
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.241
   $type: Passage
   remark: urn:tractatus:remark:4.241
   number: "4.241"
@@ -3348,7 +3350,7 @@ passages:
     % -----File: 091.png---
     Russell) in the form ``$a = b$ Def.''. A
     definition is a symbolic rule.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.242
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.242
   $type: Passage
   remark: urn:tractatus:remark:4.242
   number: "4.242"
@@ -3359,7 +3361,7 @@ passages:
     Expressions of the form ``$a = b$'' are therefore only
     expedients in presentation: They assert nothing
     about the meaning of the signs ``$a$'' and ``$b$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.243
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.243
   $type: Passage
   remark: urn:tractatus:remark:4.243
   number: "4.243"
@@ -3387,7 +3389,7 @@ passages:
     deduced from these are neither elementary propositions
     nor otherwise significant signs. (This
     will be shown later.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.25
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.25
   $type: Passage
   remark: urn:tractatus:remark:4.25
   number: "4.25"
@@ -3398,7 +3400,7 @@ passages:
     If the elementary proposition is true, the atomic
     fact exists; if it is false the atomic fact does not
     exist.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.26
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.26
   $type: Passage
   remark: urn:tractatus:remark:4.26
   number: "4.26"
@@ -3412,7 +3414,7 @@ passages:
     world is completely described by the specification
     of all elementary propositions plus the specification,
     which of them are true and which false.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.27
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.27
   $type: Passage
   remark: urn:tractatus:remark:4.27
   number: "4.27"
@@ -3427,7 +3429,7 @@ passages:
 
     It is possible for all combinations of atomic
     facts to exist, and the others not to exist.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.28
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.28
   $type: Passage
   remark: urn:tractatus:remark:4.28
   number: "4.28"
@@ -3438,7 +3440,7 @@ passages:
     To these combinations correspond the same
     number of possibilities of the truth---and falsehood---of
     $n$ elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.3
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.3
   $type: Passage
   remark: urn:tractatus:remark:4.3
   number: "4.3"
@@ -3449,7 +3451,7 @@ passages:
     The truth-possibilities of the elementary propositions
     mean the possibilities of the existence
     and non-existence of the atomic facts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.31
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.31
   $type: Passage
   remark: urn:tractatus:remark:4.31
   number: "4.31"
@@ -3537,7 +3539,7 @@ passages:
     \hline
     \end{tabular}
     \end{center}
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.4
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.4
   $type: Passage
   remark: urn:tractatus:remark:4.4
   number: "4.4"
@@ -3548,7 +3550,7 @@ passages:
     A proposition is the expression of agreement
     and disagreement with the truth-pos\-si\-bil\-i\-ties of
     the elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.41
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.41
   $type: Passage
   remark: urn:tractatus:remark:4.41
   number: "4.41"
@@ -3559,7 +3561,7 @@ passages:
     The truth-possibilities of the elementary propositions
     are the conditions of the truth and
     falsehood of the propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.411
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.411
   $type: Passage
   remark: urn:tractatus:remark:4.411
   number: "4.411"
@@ -3574,7 +3576,7 @@ passages:
     kinds of propositions. Indeed the comprehension
     of the general propositions depends \emph{palpably} on
     that of the elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.42
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.42
   $type: Passage
   remark: urn:tractatus:remark:4.42
   number: "4.42"
@@ -3587,7 +3589,7 @@ passages:
     of a proposition with the truth-possibilities
     of $n$ elementary propositions there
     are $\sum\limits_{\kappa = 0}^{K_n}\binom{K_n}{\kappa} = L_{n}$ possibilities.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.43
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.43
   $type: Passage
   remark: urn:tractatus:remark:4.43
   number: "4.43"
@@ -3603,7 +3605,7 @@ passages:
     schema the mark ``T'' (true).
 
     Absence of this mark means disagreement.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.431
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.431
   $type: Passage
   remark: urn:tractatus:remark:4.431
   number: "4.431"
@@ -3629,7 +3631,7 @@ passages:
     ``the false'' were real objects and the arguments
     in $\Not{p}$, etc., then the sense of $\Not{p}$ would by no
     means be determined by Frege's determination.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.44
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.44
   $type: Passage
   remark: urn:tractatus:remark:4.44
   number: "4.44"
@@ -3640,7 +3642,7 @@ passages:
     The sign which arises from the co-ordination of
     that mark ``T'' with the truth-pos\-si\-bil\-i\-ties is a
     propositional sign.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.441
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.441
   $type: Passage
   remark: urn:tractatus:remark:4.441
   number: "4.441"
@@ -3659,7 +3661,7 @@ passages:
     Something analogous holds of course for all
     signs, which express the same as the schemata of
     ``T'' and ``F''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.442
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.442
   $type: Passage
   remark: urn:tractatus:remark:4.442
   number: "4.442"
@@ -3725,7 +3727,7 @@ passages:
     (The number of places in the left-hand bracket
     is determined by the number of terms in the right-hand
     bracket.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.45
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.45
   $type: Passage
   remark: urn:tractatus:remark:4.45
   number: "4.45"
@@ -3741,7 +3743,7 @@ passages:
     The groups of truth-conditions which belong to
     the truth-pos\-si\-bil\-i\-ties of a number of elementary
     propositions can be ordered in a series.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.46
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.46
   $type: Passage
   remark: urn:tractatus:remark:4.46
   number: "4.46"
@@ -3768,7 +3770,7 @@ passages:
 
     In the first case we call the proposition a
     tautology, in the second case a contradiction.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.461
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.461
   $type: Passage
   remark: urn:tractatus:remark:4.461
   number: "4.461"
@@ -3800,7 +3802,7 @@ passages:
 
     (I know, \exempliGratia\ nothing about the weather, when
     I know that it rains or does not rain.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.4611
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.4611
   $type: Passage
   remark: urn:tractatus:remark:4.4611
   number: "4.4611"
@@ -3812,7 +3814,7 @@ passages:
     senseless; they are part of the symbolism, in the
     same way that ``0'' is part of the symbolism of
     Arithmetic.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.462
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.462
   $type: Passage
   remark: urn:tractatus:remark:4.462
   number: "4.462"
@@ -3831,7 +3833,7 @@ passages:
     with the world\AllowBreak---the presenting re\-la\-tions---cancel
     one another, so that it stands in no presenting
     relation to reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.463
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.463
   $type: Passage
   remark: urn:tractatus:remark:4.463
   number: "4.463"
@@ -3857,7 +3859,7 @@ passages:
     space and leaves no point to reality. Neither of
     them, therefore, can in any way determine
     reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.464
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.464
   $type: Passage
   remark: urn:tractatus:remark:4.464
   number: "4.464"
@@ -3871,7 +3873,7 @@ passages:
     possible, impossible: here we have an indication
     of that gradation which we need in the theory of
     probability.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.465
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.465
   $type: Passage
   remark: urn:tractatus:remark:4.465
   number: "4.465"
@@ -3886,7 +3888,7 @@ passages:
     that product is identical with the proposition.
     For the essence of the symbol cannot be altered
     without altering its sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.466
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.466
   $type: Passage
   remark: urn:tractatus:remark:4.466
   number: "4.466"
@@ -3916,7 +3918,7 @@ passages:
     Tautology and contradiction are the limiting
     cases of the combinations of symbols, namely their
     dissolution.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.4661
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.4661
   $type: Passage
   remark: urn:tractatus:remark:4.4661
   number: "4.4661"
@@ -3929,7 +3931,7 @@ passages:
     stand in relations to one another, but these
     relations are meaningless, unessential to the
     \emph{symbol}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.5
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.5
   $type: Passage
   remark: urn:tractatus:remark:4.5
   number: "4.5"
@@ -3961,7 +3963,7 @@ passages:
     % -----File: 103.png---
     The general form of proposition is: Such and
     such is the case.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.51
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.51
   $type: Passage
   remark: urn:tractatus:remark:4.51
   number: "4.51"
@@ -3973,7 +3975,7 @@ passages:
     me: then we can simply ask: what propositions I
     can build out of them. And these are \emph{all} propositions
     and \emph{so} are they limited.
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.52
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.52
   $type: Passage
   remark: urn:tractatus:remark:4.52
   number: "4.52"
@@ -3988,14 +3990,14 @@ passages:
     them all}). (So, in some sense, one could say, that
     \emph{all} propositions are generalizations of the elementary
     propositions.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:4.53
+- $id: urn:tractatus:edition:ogden-ramsey:en:4.53
   $type: Passage
   remark: urn:tractatus:remark:4.53
   number: "4.53"
   locator: PropE:4.53
   text: The general propositional form is a variable.
   sourceTeX: The general propositional form is a variable.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5
+- $id: urn:tractatus:edition:ogden-ramsey:en:5
   $type: Passage
   remark: urn:tractatus:remark:5
   number: "5"
@@ -4010,7 +4012,7 @@ passages:
 
     (An elementary proposition is a truth-function
     of itself.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.01
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.01
   $type: Passage
   remark: urn:tractatus:remark:5.01
   number: "5.01"
@@ -4019,7 +4021,7 @@ passages:
   sourceTeX: |-
     The elementary propositions are the truth-arguments
     of propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.02
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.02
   $type: Passage
   remark: urn:tractatus:remark:5.02
   number: "5.02"
@@ -4056,7 +4058,7 @@ passages:
     of the meaning of propositions and functions. For
     Frege the propositions of logic were names and
     their arguments the indices of these names.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1
   $type: Passage
   remark: urn:tractatus:remark:5.1
   number: "5.1"
@@ -4070,7 +4072,7 @@ passages:
     series.
 
     That is the foundation of the theory of probability.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.101
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.101
   $type: Passage
   remark: urn:tractatus:remark:5.101
   number: "5.101"
@@ -4127,7 +4129,7 @@ passages:
 
     Those truth-possibilities of its truth-arguments,
     which verify the proposition, I shall call its \emph{truth-grounds}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.11
   $type: Passage
   remark: urn:tractatus:remark:5.11
   number: "5.11"
@@ -4140,7 +4142,7 @@ passages:
     of some one proposition, we say that the truth of
     this proposition follows from the truth of those
     propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.12
   $type: Passage
   remark: urn:tractatus:remark:5.12
   number: "5.12"
@@ -4152,7 +4154,7 @@ passages:
     from that of a proposition $q$, if all the truth-grounds
     of the second are truth-grounds of the
     first.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.121
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.121
   $type: Passage
   remark: urn:tractatus:remark:5.121
   number: "5.121"
@@ -4161,7 +4163,7 @@ passages:
   sourceTeX: |-
     The truth-grounds of $q$ are contained in those
     of $p$; $p$ follows from $q$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.122
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.122
   $type: Passage
   remark: urn:tractatus:remark:5.122
   number: "5.122"
@@ -4170,7 +4172,7 @@ passages:
   sourceTeX: |-
     If $p$ follows from $q$, the sense of ``$p$'' is contained
     in that of ``$q$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.123
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.123
   $type: Passage
   remark: urn:tractatus:remark:5.123
   number: "5.123"
@@ -4185,7 +4187,7 @@ passages:
     true. And similarly he could not create a world
     in which the proposition ``$p$'' is true without
     creating all its objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.124
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.124
   $type: Passage
   remark: urn:tractatus:remark:5.124
   number: "5.124"
@@ -4194,7 +4196,7 @@ passages:
   sourceTeX: |-
     A proposition asserts every proposition which
     follows from it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1241
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1241
   $type: Passage
   remark: urn:tractatus:remark:5.1241
   number: "5.1241"
@@ -4216,7 +4218,7 @@ passages:
 
     Every proposition which contradicts another,
     denies it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.13
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.13
   $type: Passage
   remark: urn:tractatus:remark:5.13
   number: "5.13"
@@ -4227,7 +4229,7 @@ passages:
     That the truth of one proposition follows from
     the truth of other propositions, we perceive from
     the structure of the propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.131
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.131
   $type: Passage
   remark: urn:tractatus:remark:5.131
   number: "5.131"
@@ -4245,7 +4247,7 @@ passages:
     in a proposition; for these relations are internal,
     and exist as soon as, and by the very fact that,
     the propositions exist.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1311
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1311
   $type: Passage
   remark: urn:tractatus:remark:5.1311
   number: "5.1311"
@@ -4270,7 +4272,7 @@ passages:
     (The fact that we can infer $fa$ from $(x) \DotOp fx$ shows
     that generality is present also in the symbol
     ``$(x) \DotOp fx$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.132
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.132
   $type: Passage
   remark: urn:tractatus:remark:5.132
   number: "5.132"
@@ -4295,14 +4297,14 @@ passages:
     Laws of inference, which---as in Frege and
     Russell---are to justify the conclusions, are senseless
     and would be superfluous.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.133
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.133
   $type: Passage
   remark: urn:tractatus:remark:5.133
   number: "5.133"
   locator: PropE:5.133
   text: All inference takes place a priori.
   sourceTeX: All inference takes place a priori.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.134
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.134
   $type: Passage
   remark: urn:tractatus:remark:5.134
   number: "5.134"
@@ -4311,7 +4313,7 @@ passages:
   sourceTeX: |-
     From an elementary proposition no other can
     be inferred.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.135
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.135
   $type: Passage
   remark: urn:tractatus:remark:5.135
   number: "5.135"
@@ -4322,7 +4324,7 @@ passages:
     In no way can an inference be made from the
     existence of one state of affairs to the existence of
     another entirely different from it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.136
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.136
   $type: Passage
   remark: urn:tractatus:remark:5.136
   number: "5.136"
@@ -4331,7 +4333,7 @@ passages:
   sourceTeX: |-
     There is no causal nexus which justifies such
     an inference.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1361
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1361
   $type: Passage
   remark: urn:tractatus:remark:5.1361
   number: "5.1361"
@@ -4346,7 +4348,7 @@ passages:
 
     Superstition is the belief in the causal
     nexus.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1362
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1362
   $type: Passage
   remark: urn:tractatus:remark:5.1362
   number: "5.1362"
@@ -4365,7 +4367,7 @@ passages:
 
     (``A knows that $p$ is the case'' is senseless if $p$
     is a tautology.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1363
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1363
   $type: Passage
   remark: urn:tractatus:remark:5.1363
   number: "5.1363"
@@ -4376,7 +4378,7 @@ passages:
     If from the fact that a proposition is obvious
     to us it does not \emph{follow} that it is true, then obviousness
     is no justification for our belief in its truth.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.14
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.14
   $type: Passage
   remark: urn:tractatus:remark:5.14
   number: "5.14"
@@ -4387,7 +4389,7 @@ passages:
     If a proposition follows from another, then the
     latter says more than the former, the former less
     than the latter.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.141
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.141
   $type: Passage
   remark: urn:tractatus:remark:5.141
   number: "5.141"
@@ -4396,7 +4398,7 @@ passages:
   sourceTeX: |-
     If $p$ follows from $q$ and $q$ from $p$ then they are
     one and the same proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.142
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.142
   $type: Passage
   remark: urn:tractatus:remark:5.142
   number: "5.142"
@@ -4405,7 +4407,7 @@ passages:
   sourceTeX: |-
     A tautology follows from all propositions: it
     says nothing.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.143
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.143
   $type: Passage
   remark: urn:tractatus:remark:5.143
   number: "5.143"
@@ -4428,7 +4430,7 @@ passages:
 
     Contradiction is the external limit of the propositions,
     tautology their substanceless centre.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.15
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.15
   $type: Passage
   remark: urn:tractatus:remark:5.15
   number: "5.15"
@@ -4444,7 +4446,7 @@ passages:
     same time truth-grounds of ``$r$'', then we call the
     ratio $T_{rs} : T_{r}$ the measure of the \emph{probability} which
     the proposition ``$r$'' gives to the proposition ``$s$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.151
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.151
   $type: Passage
   remark: urn:tractatus:remark:5.151
   number: "5.151"
@@ -4461,7 +4463,7 @@ passages:
     as ``T'''s of the proposition $r$; then the proposition
     $r$ gives to the proposition $s$ the probability
     $T_{rs} : T_{r}$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.1511
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.1511
   $type: Passage
   remark: urn:tractatus:remark:5.1511
   number: "5.1511"
@@ -4470,7 +4472,7 @@ passages:
   sourceTeX: |-
     There is no special object peculiar to probability
     propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.152
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.152
   $type: Passage
   remark: urn:tractatus:remark:5.152
   number: "5.152"
@@ -4495,7 +4497,7 @@ passages:
     of probability.
 
     (Application to tautology and contradiction.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.153
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.153
   $type: Passage
   remark: urn:tractatus:remark:5.153
   number: "5.153"
@@ -4507,7 +4509,7 @@ passages:
     % -----File: 113.png---
     improbable. An event occurs or does not occur,
     there is no middle course.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.154
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.154
   $type: Passage
   remark: urn:tractatus:remark:5.154
   number: "5.154"
@@ -4545,7 +4547,7 @@ passages:
     the occurrence of the two events is independent
     of the circumstances with which I have no closer
     acquaintance.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.155
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.155
   $type: Passage
   remark: urn:tractatus:remark:5.155
   number: "5.155"
@@ -4557,7 +4559,7 @@ passages:
     circumstances---with which I am not further acquainted---give
     to the occurrence of a definite event
     such and such a degree of probability.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.156
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.156
   $type: Passage
   remark: urn:tractatus:remark:5.156
   number: "5.156"
@@ -4587,7 +4589,7 @@ passages:
 
     The probability proposition is, as it were, an
     extract from other propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.2
   $type: Passage
   remark: urn:tractatus:remark:5.2
   number: "5.2"
@@ -4596,7 +4598,7 @@ passages:
   sourceTeX: |-
     The structures of propositions stand to one
     another in internal relations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.21
   $type: Passage
   remark: urn:tractatus:remark:5.21
   number: "5.21"
@@ -4609,7 +4611,7 @@ passages:
     as the result of an operation which produces
     it from other propositions (the bases of the
     operation).
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.22
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.22
   $type: Passage
   remark: urn:tractatus:remark:5.22
   number: "5.22"
@@ -4619,7 +4621,7 @@ passages:
     The operation is the expression of a relation
     between the structures of its result and its
     bases.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.23
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.23
   $type: Passage
   remark: urn:tractatus:remark:5.23
   number: "5.23"
@@ -4628,7 +4630,7 @@ passages:
   sourceTeX: |-
     The operation is that which must happen to a
     proposition in order to make another out of it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.231
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.231
   $type: Passage
   remark: urn:tractatus:remark:5.231
   number: "5.231"
@@ -4639,7 +4641,7 @@ passages:
     And that will naturally depend on their formal
     properties, on the internal similarity of their
     forms.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.232
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.232
   $type: Passage
   remark: urn:tractatus:remark:5.232
   number: "5.232"
@@ -4650,7 +4652,7 @@ passages:
     The internal relation which orders a series is
     equivalent to the operation by which one term
     arises from another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.233
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.233
   $type: Passage
   remark: urn:tractatus:remark:5.233
   number: "5.233"
@@ -4662,7 +4664,7 @@ passages:
     is where a proposition arises from another in a
     logically significant way; \idEst\ where the logical
     construction of the proposition begins.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.234
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.234
   $type: Passage
   remark: urn:tractatus:remark:5.234
   number: "5.234"
@@ -4674,7 +4676,7 @@ passages:
     are results of operations which have the elementary
     propositions as bases. (I call these
     operations, truth-operations.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.2341
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.2341
   $type: Passage
   remark: urn:tractatus:remark:5.2341
   number: "5.2341"
@@ -4693,7 +4695,7 @@ passages:
     etc.\ etc., are operations.
 
     (Denial reverses the sense of a proposition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.24
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.24
   $type: Passage
   remark: urn:tractatus:remark:5.24
   number: "5.24"
@@ -4713,7 +4715,7 @@ passages:
 
     (And that which is common to the bases, and
     the result of an operation, is the bases themselves.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.241
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.241
   $type: Passage
   remark: urn:tractatus:remark:5.241
   number: "5.241"
@@ -4722,7 +4724,7 @@ passages:
   sourceTeX: |-
     The operation does not characterize a form but
     only the difference between forms.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.242
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.242
   $type: Passage
   remark: urn:tractatus:remark:5.242
   number: "5.242"
@@ -4737,7 +4739,7 @@ passages:
     ``$r$'', etc., are variables which give general expression
     \enlargethispage{10pt} % enlarge to make last line fit
     to certain formal relations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.25
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.25
   $type: Passage
   remark: urn:tractatus:remark:5.25
   number: "5.25"
@@ -4758,7 +4760,7 @@ passages:
 
     (Operation and function must not be confused
     with one another.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.251
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.251
   $type: Passage
   remark: urn:tractatus:remark:5.251
   number: "5.251"
@@ -4768,7 +4770,7 @@ passages:
     A function cannot be its own argument, but
     the result of an operation can be its own
     basis.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.252
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.252
   $type: Passage
   remark: urn:tractatus:remark:5.252
   number: "5.252"
@@ -4783,7 +4785,7 @@ passages:
     (Russell and Whitehead have not admitted
     the possibility of this progress but have made use
     of it all the same.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.2521
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.2521
   $type: Passage
   remark: urn:tractatus:remark:5.2521
   number: "5.2521"
@@ -4801,7 +4803,7 @@ passages:
     In a similar sense I speak of the successive
     application of \emph{several} operations to a number of
     propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.2522
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.2522
   $type: Passage
   remark: urn:tractatus:remark:5.2522
   number: "5.2522"
@@ -4819,7 +4821,7 @@ passages:
     term $x$ of the series, and the third the form
     of that term of the series which immediately
     follows $x$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.2523
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.2523
   $type: Passage
   remark: urn:tractatus:remark:5.2523
   number: "5.2523"
@@ -4830,7 +4832,7 @@ passages:
     The concept of the successive application of
     an operation is equivalent to the concept ``and
     so on''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.253
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.253
   $type: Passage
   remark: urn:tractatus:remark:5.253
   number: "5.253"
@@ -4839,7 +4841,7 @@ passages:
   sourceTeX: |-
     One operation can reverse the effect of another.
     Operations can cancel one another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.254
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.254
   $type: Passage
   remark: urn:tractatus:remark:5.254
   number: "5.254"
@@ -4849,7 +4851,7 @@ passages:
   sourceTeX: |-
     Operations can vanish (\exempliGratia\ denial in ``$\Not{\Not{p}}$''\DPtypo{.}{,}
     $\Not{\Not{p}} = p$).
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.3
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.3
   $type: Passage
   remark: urn:tractatus:remark:5.3
   number: "5.3"
@@ -4883,7 +4885,7 @@ passages:
 
     Every proposition is the result of truth-operations
     on elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.31
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.31
   $type: Passage
   remark: urn:tractatus:remark:5.31
   number: "5.31"
@@ -4900,7 +4902,7 @@ passages:
     sign in No.~\DPtypo{\PropERef{4.42}}{\PropERef{4.442}} expresses one truth-function of
     elementary propositions even when ``$p$'' and
     ``$q$'' are truth-functions of elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.32
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.32
   $type: Passage
   remark: urn:tractatus:remark:5.32
   number: "5.32"
@@ -4912,7 +4914,7 @@ passages:
     % -----File: 121.png---
     application of a finite number of truth-operations
     to elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4
   $type: Passage
   remark: urn:tractatus:remark:5.4
   number: "5.4"
@@ -4923,7 +4925,7 @@ passages:
     Here it becomes clear that there are no such
     things as ``logical objects'' or ``logical constants''
     (in the sense of Frege and Russell).
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.41
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.41
   $type: Passage
   remark: urn:tractatus:remark:5.41
   number: "5.41"
@@ -4934,7 +4936,7 @@ passages:
     For all those results of truth-operations on truth-functions
     are identical, which are one and the same
     truth-function of elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.42
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.42
   $type: Passage
   remark: urn:tractatus:remark:5.42
   number: "5.42"
@@ -4959,7 +4961,7 @@ passages:
     by which we define ``$\lor$'' with the help of ``$\Not{}$'', and
     that this ``$\lor$'' is the same as the first, and
     so on.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.43
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.43
   $type: Passage
   remark: urn:tractatus:remark:5.43
   number: "5.43"
@@ -4978,7 +4980,7 @@ passages:
 
     But all propositions of logic say the same thing.
     That is, nothing.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.44
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.44
   $type: Passage
   remark: urn:tractatus:remark:5.44
   number: "5.44"
@@ -5012,7 +5014,7 @@ passages:
     ``$\Not{\Not{p}}$'' would have to say something other than
     ``$p$''. For the one proposition would then treat
     of $\Not{}$, the other would not.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.441
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.441
   $type: Passage
   remark: urn:tractatus:remark:5.441
   number: "5.441"
@@ -5025,7 +5027,7 @@ passages:
     constants also occurs if ``$\Not{(\exists x) \DotOp \Not{fx}}$'' says the
     same as ``$(x) \DotOp fx$'', or ``$(\exists x) \DotOp fx \DotOp x = a$'' the same
     as ``$fa$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.442
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.442
   $type: Passage
   remark: urn:tractatus:remark:5.442
   number: "5.442"
@@ -5036,7 +5038,7 @@ passages:
     If a proposition is given to us then the results
     of all truth-operations which have it as their basis
     are given \emph{with} it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.45
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.45
   $type: Passage
   remark: urn:tractatus:remark:5.45
   number: "5.45"
@@ -5050,7 +5052,7 @@ passages:
     another and justify their existence. The construction
     of logic \emph{out of} its primitive signs must become
     clear.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.451
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.451
   $type: Passage
   remark: urn:tractatus:remark:5.451
   number: "5.451"
@@ -5079,7 +5081,7 @@ passages:
     Arithmetik'') has said about the introduction of
     signs by definitions holds, mutatis mutandis, for
     the introduction of primitive signs also.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.452
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.452
   $type: Passage
   remark: urn:tractatus:remark:5.452
   number: "5.452"
@@ -5108,7 +5110,7 @@ passages:
     ask: Where is this expedient \emph{always} to be
     used? Its position in logic must be made
     clear.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.453
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.453
   $type: Passage
   remark: urn:tractatus:remark:5.453
   number: "5.453"
@@ -5127,7 +5129,7 @@ passages:
     no numbers in logic.
 
     There are no pre-eminent numbers.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.454
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.454
   $type: Passage
   remark: urn:tractatus:remark:5.454
   number: "5.454"
@@ -5142,7 +5144,7 @@ passages:
 
     In logic there cannot be a more general and a
     more special.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4541
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4541
   $type: Passage
   remark: urn:tractatus:remark:5.4541
   number: "5.4541"
@@ -5164,7 +5166,7 @@ passages:
 
     A sphere in which the proposition, simplex
     sigillum veri, is valid.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.46
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.46
   $type: Passage
   remark: urn:tractatus:remark:5.46
   number: "5.46"
@@ -5186,7 +5188,7 @@ passages:
     primitive signs are not ``$p \lor q$'', ``$(\exists x) \DotOp fx$'', etc.,
     % -----File: 127.png---
     but the most general form of their combinations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.461
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.461
   $type: Passage
   remark: urn:tractatus:remark:5.461
   number: "5.461"
@@ -5204,14 +5206,14 @@ passages:
     signs shows that these are not the real
     primitive signs; and nobody of course would
     believe that the brackets have meaning by themselves.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4611
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4611
   $type: Passage
   remark: urn:tractatus:remark:5.4611
   number: "5.4611"
   locator: PropE:5.4611
   text: Logical operation signs are punctuations.
   sourceTeX: Logical operation signs are punctuations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.47
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.47
   $type: Passage
   remark: urn:tractatus:remark:5.47
   number: "5.47"
@@ -5244,7 +5246,7 @@ passages:
     have in common with one another.
 
     That however is the general form of proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.471
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.471
   $type: Passage
   remark: urn:tractatus:remark:5.471
   number: "5.471"
@@ -5253,7 +5255,7 @@ passages:
   sourceTeX: |-
     The general form of proposition is the essence
     of proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4711
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4711
   $type: Passage
   remark: urn:tractatus:remark:5.4711
   number: "5.4711"
@@ -5264,7 +5266,7 @@ passages:
     To give the essence of proposition means to
     give the essence of all description, therefore the
     essence of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.472
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.472
   $type: Passage
   remark: urn:tractatus:remark:5.472
   number: "5.472"
@@ -5275,7 +5277,7 @@ passages:
     The description of the most general propositional
     form is the description of the one and only
     general primitive sign in logic.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.473
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.473
   $type: Passage
   remark: urn:tractatus:remark:5.473
   number: "5.473"
@@ -5300,7 +5302,7 @@ passages:
 
     In a certain sense we cannot make mistakes in
     logic.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4731
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4731
   $type: Passage
   remark: urn:tractatus:remark:5.4731
   number: "5.4731"
@@ -5314,14 +5316,14 @@ passages:
     itself preventing every logical mistake. That
     logic is a priori consists in the fact that we \emph{cannot}
     think illogically.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4732
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4732
   $type: Passage
   remark: urn:tractatus:remark:5.4732
   number: "5.4732"
   locator: PropE:5.4732
   text: We cannot give a sign the wrong sense.
   sourceTeX: We cannot give a sign the wrong sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.47321
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.47321
   $type: Passage
   remark: urn:tractatus:remark:5.47321
   number: "5.47321"
@@ -5339,7 +5341,7 @@ passages:
     Signs which serve \emph{one} purpose are logically
     equivalent, signs which serve \emph{no} purpose are
     logically meaningless.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.4733
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.4733
   $type: Passage
   remark: urn:tractatus:remark:5.4733
   number: "5.4733"
@@ -5369,7 +5371,7 @@ passages:
     the symbol is in the two cases entirely
     different; the two symbols have the sign in
     common with one another only by accident.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.474
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.474
   $type: Passage
   remark: urn:tractatus:remark:5.474
   number: "5.474"
@@ -5378,7 +5380,7 @@ passages:
   sourceTeX: |-
     The number of necessary fundamental operations
     depends \emph{only} on our notation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.475
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.475
   $type: Passage
   remark: urn:tractatus:remark:5.475
   number: "5.475"
@@ -5389,7 +5391,7 @@ passages:
     It is only a question of constructing a system
     of signs of a definite number of di\-men\-sions---of
     a definite mathematical multiplicity.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.476
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.476
   $type: Passage
   remark: urn:tractatus:remark:5.476
   number: "5.476"
@@ -5400,7 +5402,7 @@ passages:
     It is clear that we are not concerned here with
     a \emph{number of primitive ideas} which must be signified
     but with the expression of a rule.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5
   $type: Passage
   remark: urn:tractatus:remark:5.5
   number: "5.5"
@@ -5417,7 +5419,7 @@ passages:
     This operation denies all the propositions in
     the right-hand bracket and I call it the negation
     of these propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.501
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.501
   $type: Passage
   remark: urn:tractatus:remark:5.501
   number: "5.501"
@@ -5465,7 +5467,7 @@ passages:
     % -----File: 133.png---
     terms of the expression in brackets are all the
     terms of a formal series.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.502
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.502
   $type: Passage
   remark: urn:tractatus:remark:5.502
   number: "5.502"
@@ -5480,7 +5482,7 @@ passages:
 
     $N(\overline{\xi})$ is the negation of all the values of the
     propositional variable $\xi$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.503
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.503
   $type: Passage
   remark: urn:tractatus:remark:5.503
   number: "5.503"
@@ -5492,7 +5494,7 @@ passages:
     can be constructed by means of this operation
     and how propositions are not to be constructed by
     means of it, this must be capable of exact expression.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.51
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.51
   $type: Passage
   remark: urn:tractatus:remark:5.51
   number: "5.51"
@@ -5504,7 +5506,7 @@ passages:
     If $\xi$ has only one value, then $N(\overline{\xi}) = \Not{p}$ (not $p$),
     if it has two values then $N(\overline{\xi}) = \Not{p} \DotOp \Not{q}$ (neither
     $p$ nor $q$).
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.511
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.511
   $type: Passage
   remark: urn:tractatus:remark:5.511
   number: "5.511"
@@ -5516,7 +5518,7 @@ passages:
     the world use such special catches and manipulations?
     Only because all these are connected into
     an infinitely fine network, to the great mirror.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.512
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.512
   $type: Passage
   remark: urn:tractatus:remark:5.512
   number: "5.512"
@@ -5541,7 +5543,7 @@ passages:
     ``$\Not{p}$'', ``$\Not{\Not{\Not{p}}}$'', ``${\Not{p}} \lor {\Not{p}}$'', ``$\Not{p} \DotOp \Not{p}$'',
     etc.\ etc.\ (to infinity) are constructed. And this
     which is common to them all mirrors denial.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.513
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.513
   $type: Passage
   remark: urn:tractatus:remark:5.513
   number: "5.513"
@@ -5567,7 +5569,7 @@ passages:
     Thus even in Russell's notation it is evident
     that ``${q : p} \lor {\Not{p}}$'' says the same as ``$q$''; that
     ``$p \lor {\Not{p}}$'' says nothing.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.514
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.514
   $type: Passage
   remark: urn:tractatus:remark:5.514
   number: "5.514"
@@ -5585,7 +5587,7 @@ passages:
     $p$ or $q$ are constructed, and so on. These rules
     are equivalent to the symbols and in them their
     sense is mirrored.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.515
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.515
   $type: Passage
   remark: urn:tractatus:remark:5.515
   number: "5.515"
@@ -5606,7 +5608,7 @@ passages:
     same sense as ``$p$'' have no sense. If, however,
     ``$p \lor p$'' has no sense, then also ``$p \lor q$'' can have
     no sense.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5151
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5151
   $type: Passage
   remark: urn:tractatus:remark:5.5151
   number: "5.5151"
@@ -5631,7 +5633,7 @@ passages:
 
     The positive \emph{proposition} must presuppose the
     existence of the negative \emph{proposition} and conversely.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.52
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.52
   $type: Passage
   remark: urn:tractatus:remark:5.52
   number: "5.52"
@@ -5641,7 +5643,7 @@ passages:
   sourceTeX: |-
     If the values of $\xi$ are the total values of a function
     $fx$ for all values of $x$, then $N(\overline{\xi}) = \Not{(\exists x) \DotOp fx}$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.521
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.521
   $type: Passage
   remark: urn:tractatus:remark:5.521
   number: "5.521"
@@ -5659,7 +5661,7 @@ passages:
     sum. Then it would be difficult to understand
     the propositions ``$(\exists x) \DotOp fx$'' and ``$(x) \DotOp fx$'' in which
     both ideas lie concealed.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.522
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.522
   $type: Passage
   remark: urn:tractatus:remark:5.522
   number: "5.522"
@@ -5671,14 +5673,14 @@ passages:
     generality'' is firstly, that it refers to a logical
     prototype, and secondly, that it makes constants
     prominent.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.523
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.523
   $type: Passage
   remark: urn:tractatus:remark:5.523
   number: "5.523"
   locator: PropE:5.523
   text: The generality symbol occurs as an argument.
   sourceTeX: The generality symbol occurs as an argument.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.524
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.524
   $type: Passage
   remark: urn:tractatus:remark:5.524
   number: "5.524"
@@ -5694,7 +5696,7 @@ passages:
     If the elementary propositions are given, then
     therewith \emph{all} elementary propositions are also
     given.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.525
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.525
   $type: Passage
   remark: urn:tractatus:remark:5.525
   number: "5.525"
@@ -5718,7 +5720,7 @@ passages:
 
     That precedent to which one would always
     appeal, must be present in the symbol itself.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.526
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.526
   $type: Passage
   remark: urn:tractatus:remark:5.526
   number: "5.526"
@@ -5737,7 +5739,7 @@ passages:
     of expression we need simply say after an expression
     ``there is one and only one $x$, which $\fourdots$'':
     and this $x$ is $a$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5261
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5261
   $type: Passage
   remark: urn:tractatus:remark:5.5261
   number: "5.5261"
@@ -5757,7 +5759,7 @@ passages:
 
     A characteristic of a composite symbol: it has
     something in common with \emph{other} symbols.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5262
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5262
   $type: Passage
   remark: urn:tractatus:remark:5.5262
   number: "5.5262"
@@ -5777,7 +5779,7 @@ passages:
     (If an elementary proposition is true, then, at
     any rate, there is one \emph{more} elementary proposition
     true.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.53
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.53
   $type: Passage
   remark: urn:tractatus:remark:5.53
   number: "5.53"
@@ -5789,7 +5791,7 @@ passages:
     the sign and not by means of a sign of identity.
     Difference of the objects by difference of the
     signs.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5301
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5301
   $type: Passage
   remark: urn:tractatus:remark:5.5301
   number: "5.5301"
@@ -5810,7 +5812,7 @@ passages:
     One could of course say that in fact \emph{only}
     $a$ has this relation to $a$, but in order to express
     this we should need the sign of identity itself.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5302
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5302
   $type: Passage
   remark: urn:tractatus:remark:5.5302
   number: "5.5302"
@@ -5823,7 +5825,7 @@ passages:
     have all their properties in common. (Even if
     this proposition is never true, it is nevertheless
     \emph{significant}.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5303
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5303
   $type: Passage
   remark: urn:tractatus:remark:5.5303
   number: "5.5303"
@@ -5835,7 +5837,7 @@ passages:
     they are identical is nonsense, and to say of \emph{one}
     thing that it is identical with itself is to say
     nothing.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.531
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.531
   $type: Passage
   remark: urn:tractatus:remark:5.531
   number: "5.531"
@@ -5846,7 +5848,7 @@ passages:
     I write therefore not ``$f(a,b) \DotOp a = b$'', but ``$f(a,a)$''
     (or ``$f(b,b)$''). And not ``$f(a,b) \DotOp \Not{a} = b$'', but
     ``$f(a,b)$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.532
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.532
   $type: Passage
   remark: urn:tractatus:remark:5.532
   number: "5.532"
@@ -5864,7 +5866,7 @@ passages:
 
     (Therefore instead of Russell's ``$(\exists x,y) \DotOp f(x,y)$'':
     ``$(\exists x,y) \DotOp f(x,y) \DotOp \lor \DotOp (\exists x) \DotOp f(x,x)$''.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5321
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5321
   $type: Passage
   remark: urn:tractatus:remark:5.5321
   number: "5.5321"
@@ -5879,7 +5881,7 @@ passages:
 
     And the proposition ``\emph{only} one $x$ satisfies $f()$''
     reads: ``$(\exists x) \DotOp fx : \Not{(\exists x,y) \DotOp fx \DotOp fy}$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.533
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.533
   $type: Passage
   remark: urn:tractatus:remark:5.533
   number: "5.533"
@@ -5888,7 +5890,7 @@ passages:
   sourceTeX: |-
     The identity sign is therefore not an essential
     constituent of logical notation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.534
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.534
   $type: Passage
   remark: urn:tractatus:remark:5.534
   number: "5.534"
@@ -5901,7 +5903,7 @@ passages:
     ``$a = a$'', ``$a = b \DotOp b = c \DotOp \Implies a = c$'', ``$(x) \DotOp x = x$'', ``$(\exists x) \DotOp
     x = a$'', etc.\ cannot be written in a correct logical
     notation at all.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.535
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.535
   $type: Passage
   remark: urn:tractatus:remark:5.535
   number: "5.535"
@@ -5923,7 +5925,7 @@ passages:
     would be expressed in language by the fact that
     there is an infinite number of names with different
     meanings.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5351
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5351
   $type: Passage
   remark: urn:tractatus:remark:5.5351
   number: "5.5351"
@@ -5955,7 +5957,7 @@ passages:
     the wrong arguments no better and no worse
     than the senseless hypothesis attached for this
     purpose.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5352
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5352
   $type: Passage
   remark: urn:tractatus:remark:5.5352
   number: "5.5352"
@@ -5969,7 +5971,7 @@ passages:
     were a proposition---would it not be true if indeed
     ``There were things'', but these were not identical
     with themselves?
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.54
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.54
   $type: Passage
   remark: urn:tractatus:remark:5.54
   number: "5.54"
@@ -5978,7 +5980,7 @@ passages:
   sourceTeX: |-
     In the general propositional form, propositions
     occur in a proposition only as bases of the truth-operations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.541
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.541
   $type: Passage
   remark: urn:tractatus:remark:5.541
   number: "5.541"
@@ -6006,7 +6008,7 @@ passages:
     (And in modern \DPtypo{epistomology}{epistemology} (Russell, Moore,
     etc.) those propositions have been conceived in
     this way.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.542
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.542
   $type: Passage
   remark: urn:tractatus:remark:5.542
   number: "5.542"
@@ -6020,7 +6022,7 @@ passages:
     $p$'': and here we have no co-ordination of a fact
     and an object, but a co-ordination of facts by
     means of a co-ordination of their objects.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5421
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5421
   $type: Passage
   remark: urn:tractatus:remark:5.5421
   number: "5.5421"
@@ -6036,7 +6038,7 @@ passages:
 
     A composite soul would not be a soul any
     longer.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5422
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5422
   $type: Passage
   remark: urn:tractatus:remark:5.5422
   number: "5.5422"
@@ -6048,7 +6050,7 @@ passages:
     proposition ``A judges $p$'' must show that it is
     impossible to judge a nonsense. (Russell's theory
     does not satisfy this condition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5423
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5423
   $type: Passage
   remark: urn:tractatus:remark:5.5423
   number: "5.5423"
@@ -6079,7 +6081,7 @@ passages:
     vice versa.)
   illustrations:
   - images/cube.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.55
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.55
   $type: Passage
   remark: urn:tractatus:remark:5.55
   number: "5.55"
@@ -6096,7 +6098,7 @@ passages:
     Since we cannot give the number of names with
     different meanings, we cannot give the composition
     of the elementary proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.551
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.551
   $type: Passage
   remark: urn:tractatus:remark:5.551
   number: "5.551"
@@ -6114,7 +6116,7 @@ passages:
     to answer such a problem by looking at the world,
     this shows that we are on a fundamentally wrong
     track.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.552
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.552
   $type: Passage
   remark: urn:tractatus:remark:5.552
   number: "5.552"
@@ -6134,7 +6136,7 @@ passages:
     is \emph{so}.
 
     It is before the How, not before the What.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5521
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5521
   $type: Passage
   remark: urn:tractatus:remark:5.5521
   number: "5.5521"
@@ -6147,7 +6149,7 @@ passages:
     were a logic, even if there were no world,
     how then could there be a logic, since there is a
     world?
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.553
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.553
   $type: Passage
   remark: urn:tractatus:remark:5.553
   number: "5.553"
@@ -6163,7 +6165,7 @@ passages:
     this be decided---by experience?
 
     (There is no pre-eminent number.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.554
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.554
   $type: Passage
   remark: urn:tractatus:remark:5.554
   number: "5.554"
@@ -6172,7 +6174,7 @@ passages:
   sourceTeX: |-
     The enumeration of any special forms would
     be entirely arbitrary.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5541
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5541
   $type: Passage
   remark: urn:tractatus:remark:5.5541
   number: "5.5541"
@@ -6184,7 +6186,7 @@ passages:
     for example, I can get into a situation in which
     I need to symbolize with a sign of a 27-termed
     relation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5542
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5542
   $type: Passage
   remark: urn:tractatus:remark:5.5542
   number: "5.5542"
@@ -6200,7 +6202,7 @@ passages:
 
     Has the question sense: what must \emph{be} in order
     that something can be the case?
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.555
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.555
   $type: Passage
   remark: urn:tractatus:remark:5.555
   number: "5.555"
@@ -6225,7 +6227,7 @@ passages:
     have to deal with forms in logic which I can
     invent: but I must have to deal with that which
     makes it possible for me to invent them.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.556
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.556
   $type: Passage
   remark: urn:tractatus:remark:5.556
   number: "5.556"
@@ -6236,7 +6238,7 @@ passages:
     There cannot be a hierarchy of the forms of the
     elementary propositions. Only that which we
     ourselves construct can we foresee.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5561
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5561
   $type: Passage
   remark: urn:tractatus:remark:5.5561
   number: "5.5561"
@@ -6251,7 +6253,7 @@ passages:
 
     The hierarchies are and must be independent
     of reality.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5562
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5562
   $type: Passage
   remark: urn:tractatus:remark:5.5562
   number: "5.5562"
@@ -6263,7 +6265,7 @@ passages:
     there must be elementary propositions, then this
     must be known by everyone who understands the
     propositions in their unanalysed form.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5563
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5563
   $type: Passage
   remark: urn:tractatus:remark:5.5563
   number: "5.5563"
@@ -6281,7 +6283,7 @@ passages:
 
     (Our problems are not abstract but perhaps the
     most concrete that there are.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.557
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.557
   $type: Passage
   remark: urn:tractatus:remark:5.557
   number: "5.557"
@@ -6310,7 +6312,7 @@ passages:
 
     Therefore logic and its application may not
     overlap one another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.5571
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.5571
   $type: Passage
   remark: urn:tractatus:remark:5.5571
   number: "5.5571"
@@ -6321,7 +6323,7 @@ passages:
     If I cannot give elementary propositions a
     priori then it must lead to obvious nonsense to
     try to give them.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.6
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.6
   $type: Passage
   remark: urn:tractatus:remark:5.6
   number: "5.6"
@@ -6330,7 +6332,7 @@ passages:
   sourceTeX: |-
     \emph{The limits of my language} mean the limits of my
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.61
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.61
   $type: Passage
   remark: urn:tractatus:remark:5.61
   number: "5.61"
@@ -6359,7 +6361,7 @@ passages:
     What we cannot think, that we cannot think:
     we cannot therefore \emph{say} what we cannot
     think.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.62
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.62
   $type: Passage
   remark: urn:tractatus:remark:5.62
   number: "5.62"
@@ -6381,21 +6383,21 @@ passages:
     fact that the limits of the language (the language
     which only I understand) mean the limits of \emph{my}
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.621
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.621
   $type: Passage
   remark: urn:tractatus:remark:5.621
   number: "5.621"
   locator: PropE:5.621
   text: The world and life are one.
   sourceTeX: The world and life are one.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.63
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.63
   $type: Passage
   remark: urn:tractatus:remark:5.63
   number: "5.63"
   locator: PropE:5.63
   text: I am my world. (The microcosm.)
   sourceTeX: I am my world. (The microcosm.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.631
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.631
   $type: Passage
   remark: urn:tractatus:remark:5.631
   number: "5.631"
@@ -6416,7 +6418,7 @@ passages:
     an important sense there is no subject: that is to
     say, of it alone in this book mention could \emph{not} be
     made.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.632
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.632
   $type: Passage
   remark: urn:tractatus:remark:5.632
   number: "5.632"
@@ -6425,7 +6427,7 @@ passages:
   sourceTeX: |-
     The subject does not belong to the world but
     it is a limit of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.633
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.633
   $type: Passage
   remark: urn:tractatus:remark:5.633
   number: "5.633"
@@ -6446,7 +6448,7 @@ passages:
 
     And from nothing \emph{in the field of sight} can it be
     concluded that it is seen from an eye.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.6331
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.6331
   $type: Passage
   remark: urn:tractatus:remark:5.6331
   number: "5.6331"
@@ -6460,7 +6462,7 @@ passages:
     \Illustration{sight-en}
   illustrations:
   - images/sight-en.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.634
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.634
   $type: Passage
   remark: urn:tractatus:remark:5.634
   number: "5.634"
@@ -6483,7 +6485,7 @@ passages:
     otherwise.
 
     There is no order of things a priori.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.64
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.64
   $type: Passage
   remark: urn:tractatus:remark:5.64
   number: "5.64"
@@ -6495,7 +6497,7 @@ passages:
     coincides with pure realism. The I in solipsism
     shrinks to an extensionless point and there remains
     the reality co-ordinated with it.
-- $id: urn:tractatus:edition:gutenberg-1922:en:5.641
+- $id: urn:tractatus:edition:ogden-ramsey:en:5.641
   $type: Passage
   remark: urn:tractatus:remark:5.641
   number: "5.641"
@@ -6517,7 +6519,7 @@ passages:
     human body or the human soul of which psychology
     treats, but the metaphysical subject, the
     limit---not a part of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6
+- $id: urn:tractatus:edition:ogden-ramsey:en:6
   $type: Passage
   remark: urn:tractatus:remark:6
   number: "6"
@@ -6531,7 +6533,7 @@ passages:
     $[\overline{p}, \overline{\xi}, N(\overline{\xi})]$.
 
     This is the general form of proposition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.001
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.001
   $type: Passage
   remark: urn:tractatus:remark:6.001
   number: "6.001"
@@ -6542,7 +6544,7 @@ passages:
     This says nothing else than that every proposition
     is the result of successive applications
     of the operation $N'(\overline{\xi})$ to the elementary propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.002
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.002
   $type: Passage
   remark: urn:tractatus:remark:6.002
   number: "6.002"
@@ -6556,7 +6558,7 @@ passages:
     we are also given the general form of the way in
     which by an operation out of one proposition
     another can be created.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.01
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.01
   $type: Passage
   remark: urn:tractatus:remark:6.01
   number: "6.01"
@@ -6571,7 +6573,7 @@ passages:
 
     This is the most general form of transition from
     one proposition to another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.02
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.02
   $type: Passage
   remark: urn:tractatus:remark:6.02
   number: "6.02"
@@ -6633,14 +6635,14 @@ passages:
     \text{and so on.}
     \end{array}
     \]
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.021
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.021
   $type: Passage
   remark: urn:tractatus:remark:6.021
   number: "6.021"
   locator: PropE:6.021
   text: A number is the exponent of an operation.
   sourceTeX: A number is the exponent of an operation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.022
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.022
   $type: Passage
   remark: urn:tractatus:remark:6.022
   number: "6.022"
@@ -6660,7 +6662,7 @@ passages:
 
     And the concept of equality of numbers is the
     general form of all special equalities of numbers.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.03
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.03
   $type: Passage
   remark: urn:tractatus:remark:6.03
   number: "6.03"
@@ -6669,7 +6671,7 @@ passages:
   sourceTeX: |-
     The general form of the cardinal number is:
     $[0, \xi, \xi + 1]$.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.031
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.031
   $type: Passage
   remark: urn:tractatus:remark:6.031
   number: "6.031"
@@ -6685,14 +6687,14 @@ passages:
     This is connected with the fact that the generality
     which we need in mathematics is not the
     \emph{accidental} one.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1
   $type: Passage
   remark: urn:tractatus:remark:6.1
   number: "6.1"
   locator: PropE:6.1
   text: The propositions of logic are tautologies.
   sourceTeX: The propositions of logic are tautologies.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.11
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.11
   $type: Passage
   remark: urn:tractatus:remark:6.11
   number: "6.11"
@@ -6701,7 +6703,7 @@ passages:
   sourceTeX: |-
     The propositions of logic therefore say nothing.
     (They are the analytical propositions.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.111
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.111
   $type: Passage
   remark: urn:tractatus:remark:6.111
   number: "6.111"
@@ -6727,7 +6729,7 @@ passages:
     quite the character of a proposition of natural
     science and this is a certain symptom of its being
     falsely understood.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.112
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.112
   $type: Passage
   remark: urn:tractatus:remark:6.112
   number: "6.112"
@@ -6737,7 +6739,7 @@ passages:
     The correct explanation of logical propositions
     must give them a peculiar position among all
     propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.113
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.113
   $type: Passage
   remark: urn:tractatus:remark:6.113
   number: "6.113"
@@ -6754,7 +6756,7 @@ passages:
     one of the most important facts that the truth or
     falsehood of non-logical propositions can \emph{not} be
     recognized from the propositions alone.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.12
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.12
   $type: Passage
   remark: urn:tractatus:remark:6.12
   number: "6.12"
@@ -6780,7 +6782,7 @@ passages:
     they give a tautology when \emph{so} connected shows
     therefore that they possess these properties of
     structure.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1201
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1201
   $type: Passage
   remark: urn:tractatus:remark:6.1201
   number: "6.1201"
@@ -6801,7 +6803,7 @@ passages:
     % -----File: 159.png---
     That ``$(x) \DotOp fx : \Implies : fa$'' is a tautology shows that
     $fa$ follows from $(x) \DotOp fx$, etc.\ etc.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1202
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1202
   $type: Passage
   remark: urn:tractatus:remark:6.1202
   number: "6.1202"
@@ -6810,7 +6812,7 @@ passages:
   sourceTeX: |-
     It is clear that we could have used for this
     purpose contradictions instead of tautologies.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1203
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1203
   $type: Passage
   remark: urn:tractatus:remark:6.1203
   number: "6.1203"
@@ -6876,7 +6878,7 @@ passages:
   - images/brackets03-en.pdf
   - images/brackets04-en.pdf
   - images/brackets05-en.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.121
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.121
   $type: Passage
   remark: urn:tractatus:remark:6.121
   number: "6.121"
@@ -6895,7 +6897,7 @@ passages:
     equilibrium with one another, and the state of
     equilibrium then shows how these propositions
     must be logically constructed.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.122
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.122
   $type: Passage
   remark: urn:tractatus:remark:6.122
   number: "6.122"
@@ -6907,7 +6909,7 @@ passages:
     logical propositions, for we can recognize in an
     adequate notation the formal properties of the propositions
     by mere inspection.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1221
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1221
   $type: Passage
   remark: urn:tractatus:remark:6.1221
   number: "6.1221"
@@ -6925,7 +6927,7 @@ passages:
     these two propositions themselves, but we can also
     show it by combining them to ``$p \Implies q \DotOp p : \Implies : q$'' and
     then showing that this is a tautology.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1222
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1222
   $type: Passage
   remark: urn:tractatus:remark:6.1222
   number: "6.1222"
@@ -6941,7 +6943,7 @@ passages:
     contradicted by any possible experience, but it
     must also be incapable of being established by any
     such.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1223
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1223
   $type: Passage
   remark: urn:tractatus:remark:6.1223
   number: "6.1223"
@@ -6953,7 +6955,7 @@ passages:
     ``logical truths'' must be ``\emph{postulated}'' by us. We
     can in fact postulate them in so far as we can
     postulate an adequate notation.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1224
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1224
   $type: Passage
   remark: urn:tractatus:remark:6.1224
   number: "6.1224"
@@ -6962,7 +6964,7 @@ passages:
   sourceTeX: |-
     It also becomes clear why logic has been called
     the theory of forms and of inference.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.123
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.123
   $type: Passage
   remark: urn:tractatus:remark:6.123
   number: "6.123"
@@ -6978,7 +6980,7 @@ passages:
     (There is not, as Russell supposed, for every
     ``type'' a special law of contradiction; but one is
     sufficient, since it is not applied to itself.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1231
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1231
   $type: Passage
   remark: urn:tractatus:remark:6.1231
   number: "6.1231"
@@ -6995,7 +6997,7 @@ passages:
     for all things. An ungeneralized proposition can
     be tautologous just as well as a generalized
     one.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1232
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1232
   $type: Passage
   remark: urn:tractatus:remark:6.1232
   number: "6.1232"
@@ -7013,7 +7015,7 @@ passages:
     logical propositions, and this explains our feeling
     that, if true, they can only be true by a happy
     chance.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1233
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1233
   $type: Passage
   remark: urn:tractatus:remark:6.1233
   number: "6.1233"
@@ -7025,7 +7027,7 @@ passages:
     reducibility is not valid. But it is clear that logic
     has nothing to do with the question whether our
     world is really of this kind or not.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.124
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.124
   $type: Passage
   remark: urn:tractatus:remark:6.124
   number: "6.124"
@@ -7057,7 +7059,7 @@ passages:
     asserts. That is to say, if we know the logical
     syntax of any sign language, then all the propositions
     of logic are already given.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.125
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.125
   $type: Passage
   remark: urn:tractatus:remark:6.125
   number: "6.125"
@@ -7068,14 +7070,14 @@ passages:
     It is possible, even in the old logic, to give
     at the outset a description of all ``true'' logical
     propositions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1251
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1251
   $type: Passage
   remark: urn:tractatus:remark:6.1251
   number: "6.1251"
   locator: PropE:6.1251
   text: Hence there can *never* be surprises in logic.
   sourceTeX: Hence there can \emph{never} be surprises in logic.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.126
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.126
   $type: Passage
   remark: urn:tractatus:remark:6.126
   number: "6.126"
@@ -7109,7 +7111,7 @@ passages:
     logic. Because the propositions, from which the
     proof starts, must show without proof that they
     are tautologies.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1261
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1261
   $type: Passage
   remark: urn:tractatus:remark:6.1261
   number: "6.1261"
@@ -7118,7 +7120,7 @@ passages:
   sourceTeX: |-
     In logic process and result are equivalent.
     (Therefore no surprises.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1262
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1262
   $type: Passage
   remark: urn:tractatus:remark:6.1262
   number: "6.1262"
@@ -7129,7 +7131,7 @@ passages:
     Proof in logic is only a mechanical expedient
     to facilitate the recognition of tautology, where
     it is complicated.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1263
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1263
   $type: Passage
   remark: urn:tractatus:remark:6.1263
   number: "6.1263"
@@ -7144,7 +7146,7 @@ passages:
     beginning that the logical proof of a significant
     proposition and the proof \emph{in} logic must be two
     quite different things.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1264
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1264
   $type: Passage
   remark: urn:tractatus:remark:6.1264
   number: "6.1264"
@@ -7162,7 +7164,7 @@ passages:
     Every proposition of logic is a modus ponens
     presented in signs. (And the modus ponens can
     not be expressed by a proposition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1265
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1265
   $type: Passage
   remark: urn:tractatus:remark:6.1265
   number: "6.1265"
@@ -7171,7 +7173,7 @@ passages:
   sourceTeX: |-
     Logic can always be conceived to be such that
     every proposition is its own proof.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.127
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.127
   $type: Passage
   remark: urn:tractatus:remark:6.127
   number: "6.127"
@@ -7187,7 +7189,7 @@ passages:
 
     Every tautology itself shows that it is a
     tautology.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.1271
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.1271
   $type: Passage
   remark: urn:tractatus:remark:6.1271
   number: "6.1271"
@@ -7209,7 +7211,7 @@ passages:
     thinker as Frege should have appealed to the
     degree of self-evidence as the criterion of a
     logical proposition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.13
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.13
   $type: Passage
   remark: urn:tractatus:remark:6.13
   number: "6.13"
@@ -7223,7 +7225,7 @@ passages:
     world.
 
     Logic is transcendental.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2
   $type: Passage
   remark: urn:tractatus:remark:6.2
   number: "6.2"
@@ -7237,14 +7239,14 @@ passages:
 
     The propositions of mathematics are equations,
     and therefore pseudo-prop\-o\-si\-tions.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.21
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.21
   $type: Passage
   remark: urn:tractatus:remark:6.21
   number: "6.21"
   locator: PropE:6.21
   text: Mathematical propositions express no thoughts.
   sourceTeX: Mathematical propositions express no thoughts.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.211
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.211
   $type: Passage
   remark: urn:tractatus:remark:6.211
   number: "6.211"
@@ -7263,7 +7265,7 @@ passages:
     (In philosophy the question ``Why do we really
     use that word, that proposition?'' constantly leads
     to valuable results.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.22
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.22
   $type: Passage
   remark: urn:tractatus:remark:6.22
   number: "6.22"
@@ -7274,7 +7276,7 @@ passages:
     The logic of the world which the propositions
     of logic show in tautologies, mathematics shows
     in equations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.23
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.23
   $type: Passage
   remark: urn:tractatus:remark:6.23
   number: "6.23"
@@ -7293,7 +7295,7 @@ passages:
     It characterizes the logical form of two expressions,
     that they can be substituted for one
     another.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.231
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.231
   $type: Passage
   remark: urn:tractatus:remark:6.231
   number: "6.231"
@@ -7308,7 +7310,7 @@ passages:
 
     It is a property of ``$1 + 1 + 1 + 1$'' that it can be
     conceived as ``$(1 + 1) + (1 + 1)$''.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.232
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.232
   $type: Passage
   remark: urn:tractatus:remark:6.232
   number: "6.232"
@@ -7326,7 +7328,7 @@ passages:
     which are connected by the sign of
     equality, have the same meaning: for this can be
     perceived from the two expressions themselves.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2321
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2321
   $type: Passage
   remark: urn:tractatus:remark:6.2321
   number: "6.2321"
@@ -7339,7 +7341,7 @@ passages:
     correctness can be seen without our having to
     compare what they express with the facts as regards
     correctness.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2322
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2322
   $type: Passage
   remark: urn:tractatus:remark:6.2322
   number: "6.2322"
@@ -7354,7 +7356,7 @@ passages:
     their meaning, and if I know their meaning, I
     know whether they mean the same or something
     different.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2323
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2323
   $type: Passage
   remark: urn:tractatus:remark:6.2323
   number: "6.2323"
@@ -7366,7 +7368,7 @@ passages:
     from which I consider the two expressions, that
     is to say the standpoint of their equality of
     meaning.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.233
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.233
   $type: Passage
   remark: urn:tractatus:remark:6.233
   number: "6.233"
@@ -7378,7 +7380,7 @@ passages:
     the solution of mathematical problems it must be
     answered that language itself here supplies the
     necessary intuition.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2331
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2331
   $type: Passage
   remark: urn:tractatus:remark:6.2331
   number: "6.2331"
@@ -7392,14 +7394,14 @@ passages:
     this intuition.
 
     Calculation is not an experiment.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.234
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.234
   $type: Passage
   remark: urn:tractatus:remark:6.234
   number: "6.234"
   locator: PropE:6.234
   text: Mathematics is a method of logic.
   sourceTeX: Mathematics is a method of logic.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.2341
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.2341
   $type: Passage
   remark: urn:tractatus:remark:6.2341
   number: "6.2341"
@@ -7411,7 +7413,7 @@ passages:
     with equations. On this method depends the
     fact that every proposition of mathematics must
     be self-intelligible.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.24
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.24
   $type: Passage
   remark: urn:tractatus:remark:6.24
   number: "6.24"
@@ -7430,7 +7432,7 @@ passages:
     of equations to new equations, replacing expressions
     by others in accordance with the
     equations.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.241
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.241
   $type: Passage
   remark: urn:tractatus:remark:6.241
   number: "6.241"
@@ -7454,7 +7456,7 @@ passages:
     = (\Omega'\Omega)'(\Omega'\Omega)'x = \Omega'\Omega'\Omega'\Omega'x = \Omega^{1 + 1 + 1 + 1}{}'x = \Omega^{4}{}'x.
     \end{split}
     \end{gather*}
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3
   $type: Passage
   remark: urn:tractatus:remark:6.3
   number: "6.3"
@@ -7464,7 +7466,7 @@ passages:
     Logical research means the investigation of \emph{all
     \enlargethispage{2pt} % enlarge to make the last line fit
     regularity}. And outside logic all is accident.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.31
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.31
   $type: Passage
   remark: urn:tractatus:remark:6.31
   number: "6.31"
@@ -7476,7 +7478,7 @@ passages:
     case be a logical law, for it is obviously a significant
     proposition.---And therefore it cannot be
     a law a priori either.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.32
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.32
   $type: Passage
   remark: urn:tractatus:remark:6.32
   number: "6.32"
@@ -7487,11 +7489,11 @@ passages:
     of a law.\footnote{\IdEst\ not the form of one particular law, but of any law of a certain
     sort (B.\;R.).}
   notes:
-  - $id: urn:tractatus:edition:gutenberg-1922:en:6.32:note:1
+  - $id: urn:tractatus:edition:ogden-ramsey:en:6.32:note:1
     $type: Note
     noteNumber: 1
     text: "*I.e.* not the form of one particular law, but of any law of a certain sort (B. R.)."
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.321
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.321
   $type: Passage
   remark: urn:tractatus:remark:6.321
   number: "6.321"
@@ -7504,7 +7506,7 @@ passages:
     such as that of least action, so in physics
     there are causal laws, laws of the causality
     form.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3211
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3211
   $type: Passage
   remark: urn:tractatus:remark:6.3211
   number: "6.3211"
@@ -7517,7 +7519,7 @@ passages:
     exactly how it ran. (Here, as always, the a
     priori certain proves to be something purely
     logical.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.33
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.33
   $type: Passage
   remark: urn:tractatus:remark:6.33
   number: "6.33"
@@ -7528,7 +7530,7 @@ passages:
     We do not \emph{believe} a priori in a law of conservation,
     but we \emph{know} a priori the possibility of
     a logical form.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.34
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.34
   $type: Passage
   remark: urn:tractatus:remark:6.34
   number: "6.34"
@@ -7542,7 +7544,7 @@ passages:
     expenditure in nature, etc.\ etc., all these are
     a priori intuitions of possible forms of the propositions
     of science.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.341
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.341
   $type: Passage
   remark: urn:tractatus:remark:6.341
   number: "6.341"
@@ -7586,7 +7588,7 @@ passages:
     able to write down any arbitrary number, so
     with the system of mechanics one must be able
     to write down any arbitrary physical proposition.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.342
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.342
   $type: Passage
   remark: urn:tractatus:remark:6.342
   number: "6.342"
@@ -7616,7 +7618,7 @@ passages:
     too, that it can be described more simply by one
     system of mechanics than by another says something
     about the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.343
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.343
   $type: Passage
   remark: urn:tractatus:remark:6.343
   number: "6.343"
@@ -7627,7 +7629,7 @@ passages:
     Mechanics is an attempt to construct according
     to a single plan all \emph{true} propositions which we
     need for the description of the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3431
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3431
   $type: Passage
   remark: urn:tractatus:remark:6.3431
   number: "6.3431"
@@ -7637,7 +7639,7 @@ passages:
     Through the whole apparatus of logic the
     physical laws still speak of the objects of the
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3432
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3432
   $type: Passage
   remark: urn:tractatus:remark:6.3432
   number: "6.3432"
@@ -7651,7 +7653,7 @@ passages:
     There is, for example, never any mention of
     \emph{particular} material points in it, but always only
     of \emph{some points or other}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.35
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.35
   $type: Passage
   remark: urn:tractatus:remark:6.35
   number: "6.35"
@@ -7670,7 +7672,7 @@ passages:
     Laws, like the law of causation, etc., treat
     of the network and not of what the network
     described.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.36
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.36
   $type: Passage
   remark: urn:tractatus:remark:6.36
   number: "6.36"
@@ -7685,7 +7687,7 @@ passages:
 
     But that can clearly not be said: it shows
     itself.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.361
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.361
   $type: Passage
   remark: urn:tractatus:remark:6.361
   number: "6.361"
@@ -7694,7 +7696,7 @@ passages:
   sourceTeX: |-
     In the terminology of Hertz we might say:
     Only \emph{uniform} connexions are \emph{thinkable}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3611
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3611
   $type: Passage
   remark: urn:tractatus:remark:6.3611
   number: "6.3611"
@@ -7725,7 +7727,7 @@ passages:
     such an asymmetry, we can regard this as the
     \emph{cause} of the occurrence of the one and of the non-occurrence
     of the other.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.36111
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.36111
   $type: Passage
   remark: urn:tractatus:remark:6.36111
   number: "6.36111"
@@ -7753,7 +7755,7 @@ passages:
     space.
   illustrations:
   - images/space.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.362
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.362
   $type: Passage
   remark: urn:tractatus:remark:6.362
   number: "6.362"
@@ -7763,7 +7765,7 @@ passages:
     What can be described can happen too, and
     what is excluded by the law of causality cannot be
     described.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.363
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.363
   $type: Passage
   remark: urn:tractatus:remark:6.363
   number: "6.363"
@@ -7775,7 +7777,7 @@ passages:
     % -----File: 181.png---
     assuming the \emph{simplest} law that can be made to
     harmonize with our experience.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3631
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3631
   $type: Passage
   remark: urn:tractatus:remark:6.3631
   number: "6.3631"
@@ -7791,7 +7793,7 @@ passages:
     It is clear that there are no grounds for believing
     that the simplest course of events will really
     happen.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.36311
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.36311
   $type: Passage
   remark: urn:tractatus:remark:6.36311
   number: "6.36311"
@@ -7802,7 +7804,7 @@ passages:
     That the sun will rise to-morrow, is an hypothesis;
     and that means that we do not \emph{know} whether
     it will rise.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.37
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.37
   $type: Passage
   remark: urn:tractatus:remark:6.37
   number: "6.37"
@@ -7813,7 +7815,7 @@ passages:
     A necessity for one thing to happen because
     another has happened does not exist. There is
     only \emph{logical} necessity.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.371
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.371
   $type: Passage
   remark: urn:tractatus:remark:6.371
   number: "6.371"
@@ -7825,7 +7827,7 @@ passages:
     the world lies the illusion that the so-called
     laws of nature are the explanations of natural
     phenomena.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.372
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.372
   $type: Passage
   remark: urn:tractatus:remark:6.372
   number: "6.372"
@@ -7844,14 +7846,14 @@ passages:
     one clear conclusion, whereas in the modern
     system it should appear as though \emph{everything} were
     explained.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.373
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.373
   $type: Passage
   remark: urn:tractatus:remark:6.373
   number: "6.373"
   locator: PropE:6.373
   text: The world is independent of my will.
   sourceTeX: The world is independent of my will.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.374
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.374
   $type: Passage
   remark: urn:tractatus:remark:6.374
   number: "6.374"
@@ -7866,7 +7868,7 @@ passages:
     and world, which would guarantee this, and the
     assumed physical connexion itself we could not
     again will.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.375
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.375
   $type: Passage
   remark: urn:tractatus:remark:6.375
   number: "6.375"
@@ -7875,7 +7877,7 @@ passages:
   sourceTeX: |-
     As there is only a \emph{logical} necessity, so there is
     only a \emph{logical} impossibility.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.3751
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.3751
   $type: Passage
   remark: urn:tractatus:remark:6.3751
   number: "6.3751"
@@ -7903,14 +7905,14 @@ passages:
     nor a contradiction. The assertion that a point
     in the visual field has two different colours at the
     same time, is a contradiction.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.4
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.4
   $type: Passage
   remark: urn:tractatus:remark:6.4
   number: "6.4"
   locator: PropE:6.4
   text: All propositions are of equal value.
   sourceTeX: All propositions are of equal value.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.41
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.41
   $type: Passage
   remark: urn:tractatus:remark:6.41
   number: "6.41"
@@ -7938,7 +7940,7 @@ passages:
     the world, for otherwise this would again be accidental.
 
     It must lie outside the world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.42
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.42
   $type: Passage
   remark: urn:tractatus:remark:6.42
   number: "6.42"
@@ -7951,7 +7953,7 @@ passages:
     Hence also there can be no ethical propositions.
 
     Propositions cannot express anything higher.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.421
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.421
   $type: Passage
   remark: urn:tractatus:remark:6.421
   number: "6.421"
@@ -7968,7 +7970,7 @@ passages:
     Ethics are transcendental.
 
     (Ethics and æsthetics are one.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.422
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.422
   $type: Passage
   remark: urn:tractatus:remark:6.422
   number: "6.422"
@@ -7994,7 +7996,7 @@ passages:
     (And this is clear also that the reward must be
     something acceptable, and the punishment something
     unacceptable.)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.423
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.423
   $type: Passage
   remark: urn:tractatus:remark:6.423
   number: "6.423"
@@ -8009,7 +8011,7 @@ passages:
 
     And the will as a phenomenon is only of interest
     to psychology.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.43
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.43
   $type: Passage
   remark: urn:tractatus:remark:6.43
   number: "6.43"
@@ -8032,7 +8034,7 @@ passages:
 
     The world of the happy is quite another than
     that of the unhappy.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.431
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.431
   $type: Passage
   remark: urn:tractatus:remark:6.431
   number: "6.431"
@@ -8041,7 +8043,7 @@ passages:
   sourceTeX: |-
     As in death, too, the world does not change,
     but ceases.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.4311
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.4311
   $type: Passage
   remark: urn:tractatus:remark:6.4311
   number: "6.4311"
@@ -8062,7 +8064,7 @@ passages:
 
     Our life is endless in the way that our visual
     field is without limit.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.4312
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.4312
   $type: Passage
   remark: urn:tractatus:remark:6.4312
   number: "6.4312"
@@ -8088,7 +8090,7 @@ passages:
     {\stretchyspace
     (It is not problems of natural science which have
     to be solved.)}
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.432
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.432
   $type: Passage
   remark: urn:tractatus:remark:6.432
   number: "6.432"
@@ -8099,7 +8101,7 @@ passages:
     \emph{How} the world is, is completely indifferent for
     what is higher. God does not reveal himself \emph{in} the
     world.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.4321
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.4321
   $type: Passage
   remark: urn:tractatus:remark:6.4321
   number: "6.4321"
@@ -8108,7 +8110,7 @@ passages:
   sourceTeX: |-
     The facts all belong only to the task and not to
     its performance.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.44
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.44
   $type: Passage
   remark: urn:tractatus:remark:6.44
   number: "6.44"
@@ -8117,7 +8119,7 @@ passages:
   sourceTeX: |-
     Not \emph{how} the world is, is the mystical, but \emph{that}
     it is.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.45
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.45
   $type: Passage
   remark: urn:tractatus:remark:6.45
   number: "6.45"
@@ -8132,7 +8134,7 @@ passages:
 
     The feeling of the world as a limited whole is
     the mystical feeling.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.5
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.5
   $type: Passage
   remark: urn:tractatus:remark:6.5
   number: "6.5"
@@ -8151,7 +8153,7 @@ passages:
 
     If a question can be put at all, then it \emph{can} also
     be answered.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.51
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.51
   $type: Passage
   remark: urn:tractatus:remark:6.51
   number: "6.51"
@@ -8168,7 +8170,7 @@ passages:
     For doubt can only exist where there is a
     question; a question only where there is an answer,
     and this only where something \emph{can} be \emph{said}.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.52
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.52
   $type: Passage
   remark: urn:tractatus:remark:6.52
   number: "6.52"
@@ -8181,7 +8183,7 @@ passages:
     still not been touched at all. Of course there is
     then no question left, and just this is the
     answer.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.521
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.521
   $type: Passage
   remark: urn:tractatus:remark:6.521
   number: "6.521"
@@ -8198,7 +8200,7 @@ passages:
     after long doubting the sense of life became
     clear, could not then say wherein this sense
     consisted?)
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.522
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.522
   $type: Passage
   remark: urn:tractatus:remark:6.522
   number: "6.522"
@@ -8207,7 +8209,7 @@ passages:
   sourceTeX: |-
     There is indeed the inexpressible. This \emph{shows}
     itself; it is the mystical.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.53
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.53
   $type: Passage
   remark: urn:tractatus:remark:6.53
   number: "6.53"
@@ -8231,7 +8233,7 @@ passages:
     to the other---he would not have the feeling that
     we were teaching him philosophy---but it would be
     the only strictly correct method.
-- $id: urn:tractatus:edition:gutenberg-1922:en:6.54
+- $id: urn:tractatus:edition:ogden-ramsey:en:6.54
   $type: Passage
   remark: urn:tractatus:remark:6.54
   number: "6.54"
@@ -8249,7 +8251,7 @@ passages:
 
     He must surmount these propositions; then he
     sees the world rightly.
-- $id: urn:tractatus:edition:gutenberg-1922:en:7
+- $id: urn:tractatus:edition:ogden-ramsey:en:7
   $type: Passage
   remark: urn:tractatus:remark:7
   number: "7"
