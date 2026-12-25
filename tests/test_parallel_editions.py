@@ -30,6 +30,15 @@ class ParallelEditionTest(unittest.TestCase):
         reading, comparisons = blocks["6.241"]
         self.assertEqual(reading.count('class="equation"'), 4)
         self.assertEqual(comparisons.count('class="equation"'), 18)
+        for edition in editions:
+            passage = proof.split(f'data-edition="{edition}"', 1)[1].split("</div>", 1)[0]
+            self.assertIn("<math ", passage, edition)
+        for passage, _ in blocks.values():
+            self.assertNotIn('class="mathmode"', passage)
+        self.assertIn("<mtable>", rendered["4.31"])
+        self.assertIn("<msubsup>", rendered["4.42"].split('data-edition="hindi"')[1].split("</div>")[0])
+        for edition in ("spanish", "italian", "portuguese"):
+            self.assertIn("<mover>", rendered["6"].split(f'data-edition="{edition}"')[1].split("</div>")[0])
         self.assertNotIn("mathmode", reading)
         self.assertNotIn("<sup>", reading)
         self.assertIn("runs as follows:", reading)
