@@ -3,13 +3,15 @@
 - text:
     "@id": schema:text
     "@language": de
-$id: urn:tractatus:edition:gutenberg-1922
+$id: urn:tractatus:edition:german
 $type: Edition
-schema:name: Tractatus Logico-Philosophicus (1922)
+schema:name: Wittgenstein
+schema:inLanguage: de
+schema:encodingFormat: text/markdown
 source: sparqld:sources/gutenberg-1922-bilingual.tex
 sourceDownload: https://www.gutenberg.org/files/5740/5740-t/5740-t.tex
 passages:
-- $id: urn:tractatus:edition:gutenberg-1922:de:1
+- $id: urn:tractatus:edition:german:de:1
   $type: Passage
   remark: urn:tractatus:remark:1
   number: "1"
@@ -21,14 +23,14 @@ passages:
     Die Sätze \textit{n}.1, \textit{n}.2, \textit{n}.3, etc., sind Bemerkungen zum \DPtypo{Sätze}{Satze} No.\;\textit{n}; die Sätze \textit{n}.\textit{m}1,
     \textit{n}.\textit{m}2, etc.\ Bemerkungen zum Satze No.\;\textit{n}.\textit{m}; und so weiter.}
   notes:
-  - $id: urn:tractatus:edition:gutenberg-1922:de:1:note:1
+  - $id: urn:tractatus:edition:german:de:1:note:1
     $type: Note
     noteNumber: 1
     text: Die Decimalzahlen als Nummern der einzelnen Sätze deuten das logische Gewicht der Sätze an,
       den Nachdruck, der auf ihnen in meiner Darstellung liegt. Die Sätze *n*.1, *n*.2, *n*.3, etc., sind
       Bemerkungen zum Satze No. *n*; die Sätze *n*.*m*1, *n*.*m*2, etc. Bemerkungen zum Satze No. *n*.*m*;
       und so weiter.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.1
+- $id: urn:tractatus:edition:german:de:1.1
   $type: Passage
   remark: urn:tractatus:remark:1.1
   number: "1.1"
@@ -37,7 +39,7 @@ passages:
   sourceTeX: |-
     Die Welt ist die Gesamtheit der Tatsachen,
     nicht der Dinge.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.11
+- $id: urn:tractatus:edition:german:de:1.11
   $type: Passage
   remark: urn:tractatus:remark:1.11
   number: "1.11"
@@ -46,7 +48,7 @@ passages:
   sourceTeX: |-
     Die Welt ist durch die Tatsachen bestimmt und
     dadurch, dass es \Emph{alle} Tatsachen sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.12
+- $id: urn:tractatus:edition:german:de:1.12
   $type: Passage
   remark: urn:tractatus:remark:1.12
   number: "1.12"
@@ -56,21 +58,21 @@ passages:
   sourceTeX: |-
     Denn, die Gesamtheit der Tatsachen bestimmt,
     was der Fall ist und auch, was alles nicht der Fall ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.13
+- $id: urn:tractatus:edition:german:de:1.13
   $type: Passage
   remark: urn:tractatus:remark:1.13
   number: "1.13"
   locator: PropG:1.13
   text: Die Tatsachen im logischen Raum sind die Welt.
   sourceTeX: Die Tatsachen im logischen Raum sind die Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.2
+- $id: urn:tractatus:edition:german:de:1.2
   $type: Passage
   remark: urn:tractatus:remark:1.2
   number: "1.2"
   locator: PropG:1.2
   text: Die Welt zerfällt in Tatsachen.
   sourceTeX: Die Welt zerfällt in Tatsachen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:1.21
+- $id: urn:tractatus:edition:german:de:1.21
   $type: Passage
   remark: urn:tractatus:remark:1.21
   number: "1.21"
@@ -79,7 +81,7 @@ passages:
   sourceTeX: |-
     Eines kann der Fall sein oder nicht der Fall sein
     und alles übrige gleich bleiben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2
+- $id: urn:tractatus:edition:german:de:2
   $type: Passage
   remark: urn:tractatus:remark:2
   number: "2"
@@ -88,7 +90,7 @@ passages:
   sourceTeX: |-
     Was der Fall ist, die Tatsache, ist das Bestehen
     von Sachverhalten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.01
+- $id: urn:tractatus:edition:german:de:2.01
   $type: Passage
   remark: urn:tractatus:remark:2.01
   number: "2.01"
@@ -97,7 +99,7 @@ passages:
   sourceTeX: |-
     Der Sachverhalt ist eine Verbindung von
     Gegenständen. (Sachen, Dingen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.011
+- $id: urn:tractatus:edition:german:de:2.011
   $type: Passage
   remark: urn:tractatus:remark:2.011
   number: "2.011"
@@ -106,7 +108,7 @@ passages:
   sourceTeX: |-
     Es ist dem Ding wesentlich, der Bestandteil
     eines Sachverhaltes sein zu können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.012
+- $id: urn:tractatus:edition:german:de:2.012
   $type: Passage
   remark: urn:tractatus:remark:2.012
   number: "2.012"
@@ -118,7 +120,7 @@ passages:
     im Sachverhalt vorkommen \Emph{kann}, so muss die
     Möglichkeit des Sachverhaltes im Ding bereits
     präjudiziert sein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0121
+- $id: urn:tractatus:edition:german:de:2.0121
   $type: Passage
   remark: urn:tractatus:remark:2.0121
   number: "2.0121"
@@ -154,7 +156,7 @@ passages:
     des Sachverhalts denken kann, so kann ich ihn
     nicht ausserhalb der \Emph{Möglichkeit} dieses Verbandes
     denken.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0122
+- $id: urn:tractatus:edition:german:de:2.0122
   $type: Passage
   remark: urn:tractatus:remark:2.0122
   number: "2.0122"
@@ -170,7 +172,7 @@ passages:
     der Unselbständigkeit. (Es ist unmöglich, dass
     Worte in zwei verschiedenen Weisen auftreten,
     allein und im Satz.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0123
+- $id: urn:tractatus:edition:german:de:2.0123
   $type: Passage
   remark: urn:tractatus:remark:2.0123
   number: "2.0123"
@@ -191,7 +193,7 @@ passages:
 
     Es kann nicht nachträglich eine neue Möglichkeit
     gefunden werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.01231
+- $id: urn:tractatus:edition:german:de:2.01231
   $type: Passage
   remark: urn:tractatus:remark:2.01231
   number: "2.01231"
@@ -202,7 +204,7 @@ passages:
     Um einen Gegenstand zu kennen, muss ich zwar
     nicht seine externen---aber ich muss alle seine
     internen Eigenschaften kennen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0124
+- $id: urn:tractatus:edition:german:de:2.0124
   $type: Passage
   remark: urn:tractatus:remark:2.0124
   number: "2.0124"
@@ -211,7 +213,7 @@ passages:
   sourceTeX: |-
     Sind alle Gegenstände gegeben, so sind damit
     auch alle \Emph{möglichen} Sachverhalte gegeben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.013
+- $id: urn:tractatus:edition:german:de:2.013
   $type: Passage
   remark: urn:tractatus:remark:2.013
   number: "2.013"
@@ -223,7 +225,7 @@ passages:
     möglicher Sachverhalte. Diesen Raum kann ich
     mir leer denken, nicht aber das Ding ohne den
     Raum.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0131
+- $id: urn:tractatus:edition:german:de:2.0131
   $type: Passage
   remark: urn:tractatus:remark:2.0131
   number: "2.0131"
@@ -242,7 +244,7 @@ passages:
     % -----File: 034.png---
     \Emph{eine} Höhe haben, der Gegenstand des Tastsinnes
     \Emph{eine} Härte usw.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.014
+- $id: urn:tractatus:edition:german:de:2.014
   $type: Passage
   remark: urn:tractatus:remark:2.014
   number: "2.014"
@@ -251,7 +253,7 @@ passages:
   sourceTeX: |-
     Die Gegenstände enthalten die Möglichkeit aller
     Sachlagen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0141
+- $id: urn:tractatus:edition:german:de:2.0141
   $type: Passage
   remark: urn:tractatus:remark:2.0141
   number: "2.0141"
@@ -260,14 +262,14 @@ passages:
   sourceTeX: |-
     Die Möglichkeit seines Vorkommens in Sachverhalten,
     ist die Form des Gegenstandes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.02
+- $id: urn:tractatus:edition:german:de:2.02
   $type: Passage
   remark: urn:tractatus:remark:2.02
   number: "2.02"
   locator: PropG:2.02
   text: Der Gegenstand ist einfach.
   sourceTeX: Der Gegenstand ist einfach.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0201
+- $id: urn:tractatus:edition:german:de:2.0201
   $type: Passage
   remark: urn:tractatus:remark:2.0201
   number: "2.0201"
@@ -279,7 +281,7 @@ passages:
     Aussage über deren Bestandteile und in diejenigen
     Sätze zerlegen, welche die Komplexe vollständig
     beschreiben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.021
+- $id: urn:tractatus:edition:german:de:2.021
   $type: Passage
   remark: urn:tractatus:remark:2.021
   number: "2.021"
@@ -288,7 +290,7 @@ passages:
   sourceTeX: |-
     Die Gegenstände bilden die Substanz der Welt.
     Darum können sie nicht zusammengesetzt sein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0211
+- $id: urn:tractatus:edition:german:de:2.0211
   $type: Passage
   remark: urn:tractatus:remark:2.0211
   number: "2.0211"
@@ -299,7 +301,7 @@ passages:
     Hätte die Welt keine Substanz, so würde, ob ein
     Satz Sinn hat, davon abhängen, ob ein anderer Satz
     wahr ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0212
+- $id: urn:tractatus:edition:german:de:2.0212
   $type: Passage
   remark: urn:tractatus:remark:2.0212
   number: "2.0212"
@@ -308,7 +310,7 @@ passages:
   sourceTeX: |-
     Es wäre dann unmöglich, ein Bild der Welt
     (wahr oder falsch) zu entwerfen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.022
+- $id: urn:tractatus:edition:german:de:2.022
   $type: Passage
   remark: urn:tractatus:remark:2.022
   number: "2.022"
@@ -319,14 +321,14 @@ passages:
     Es ist offenbar, dass auch eine von der wirklichen
     noch so verschieden gedachte Welt Etwas---eine
     Form---mit der wirklichen gemein haben muss.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.023
+- $id: urn:tractatus:edition:german:de:2.023
   $type: Passage
   remark: urn:tractatus:remark:2.023
   number: "2.023"
   locator: PropG:2.023
   text: Diese feste Form besteht eben aus den Gegenständen.
   sourceTeX: Diese feste Form besteht eben aus den Gegenständen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0231
+- $id: urn:tractatus:edition:german:de:2.0231
   $type: Passage
   remark: urn:tractatus:remark:2.0231
   number: "2.0231"
@@ -338,7 +340,7 @@ passages:
     keine materiellen Eigenschaften bestimmen. Denn
     diese werden erst durch die Sätze dar\-ge\-stellt---erst
     durch die Konfiguration der Gegenstände gebildet.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0232
+- $id: urn:tractatus:edition:german:de:2.0232
   $type: Passage
   remark: urn:tractatus:remark:2.0232
   number: "2.0232"
@@ -347,7 +349,7 @@ passages:
   sourceTeX: |-
     Beiläufig gesprochen: Die Gegenstände sind
     farblos.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0233
+- $id: urn:tractatus:edition:german:de:2.0233
   $type: Passage
   remark: urn:tractatus:remark:2.0233
   number: "2.0233"
@@ -359,7 +361,7 @@ passages:
     Form sind---ab\-ge\-se\-hen von ihren externen Eigenschaften---von
     einander nur dadurch unterschieden,
     dass sie verschieden sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.02331
+- $id: urn:tractatus:edition:german:de:2.02331
   $type: Passage
   remark: urn:tractatus:remark:2.02331
   number: "2.02331"
@@ -381,7 +383,7 @@ passages:
     Denn, ist das Ding durch nichts hervorgehoben,
     so kann ich es nicht hervorheben, denn sonst ist
     es eben hervorgehoben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.024
+- $id: urn:tractatus:edition:german:de:2.024
   $type: Passage
   remark: urn:tractatus:remark:2.024
   number: "2.024"
@@ -390,14 +392,14 @@ passages:
   sourceTeX: |-
     Die Substanz ist das, was unabhängig von dem
     was der Fall ist, besteht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.025
+- $id: urn:tractatus:edition:german:de:2.025
   $type: Passage
   remark: urn:tractatus:remark:2.025
   number: "2.025"
   locator: PropG:2.025
   text: Sie ist Form und Inhalt.
   sourceTeX: Sie ist Form und Inhalt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0251
+- $id: urn:tractatus:edition:german:de:2.0251
   $type: Passage
   remark: urn:tractatus:remark:2.0251
   number: "2.0251"
@@ -406,7 +408,7 @@ passages:
   sourceTeX: |-
     Raum, Zeit und Farbe (Färbigkeit) sind Formen
     der Gegenstände.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.026
+- $id: urn:tractatus:edition:german:de:2.026
   $type: Passage
   remark: urn:tractatus:remark:2.026
   number: "2.026"
@@ -415,7 +417,7 @@ passages:
   sourceTeX: |-
     Nur wenn es Gegenstände gibt, kann es eine
     feste Form der Welt geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.027
+- $id: urn:tractatus:edition:german:de:2.027
   $type: Passage
   remark: urn:tractatus:remark:2.027
   number: "2.027"
@@ -424,7 +426,7 @@ passages:
   sourceTeX: |-
     Das Feste, das Bestehende und der Gegenstand
     sind Eins.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0271
+- $id: urn:tractatus:edition:german:de:2.0271
   $type: Passage
   remark: urn:tractatus:remark:2.0271
   number: "2.0271"
@@ -433,7 +435,7 @@ passages:
   sourceTeX: |-
     Der Gegenstand ist das Feste, Bestehende; die
     Konfiguration ist das Wechselnde, Unbeständige.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.0272
+- $id: urn:tractatus:edition:german:de:2.0272
   $type: Passage
   remark: urn:tractatus:remark:2.0272
   number: "2.0272"
@@ -442,7 +444,7 @@ passages:
   sourceTeX: |-
     Die Konfiguration der Gegenstände bildet den
     Sachverhalt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.03
+- $id: urn:tractatus:edition:german:de:2.03
   $type: Passage
   remark: urn:tractatus:remark:2.03
   number: "2.03"
@@ -451,7 +453,7 @@ passages:
   sourceTeX: |-
     Im Sachverhalt hängen die Gegenstände ineinander,
     wie die Glieder einer Kette.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.031
+- $id: urn:tractatus:edition:german:de:2.031
   $type: Passage
   remark: urn:tractatus:remark:2.031
   number: "2.031"
@@ -460,7 +462,7 @@ passages:
   sourceTeX: |-
     Im Sachverhalt verhalten sich die Gegenstände
     in bestimmter Art und Weise zueinander.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.032
+- $id: urn:tractatus:edition:german:de:2.032
   $type: Passage
   remark: urn:tractatus:remark:2.032
   number: "2.032"
@@ -470,14 +472,14 @@ passages:
     Die Art und Weise, wie die Gegenstände im
     Sachverhalt zusammenhängen, ist die Struktur
     des Sachverhaltes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.033
+- $id: urn:tractatus:edition:german:de:2.033
   $type: Passage
   remark: urn:tractatus:remark:2.033
   number: "2.033"
   locator: PropG:2.033
   text: Die Form ist die Möglichkeit der Struktur.
   sourceTeX: Die Form ist die Möglichkeit der Struktur.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.034
+- $id: urn:tractatus:edition:german:de:2.034
   $type: Passage
   remark: urn:tractatus:remark:2.034
   number: "2.034"
@@ -486,7 +488,7 @@ passages:
   sourceTeX: |-
     Die Struktur der Tatsache besteht aus den
     Strukturen der Sachverhalte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.04
+- $id: urn:tractatus:edition:german:de:2.04
   $type: Passage
   remark: urn:tractatus:remark:2.04
   number: "2.04"
@@ -495,7 +497,7 @@ passages:
   sourceTeX: |-
     Die Gesamtheit der bestehenden Sachverhalte
     ist die Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.05
+- $id: urn:tractatus:edition:german:de:2.05
   $type: Passage
   remark: urn:tractatus:remark:2.05
   number: "2.05"
@@ -504,7 +506,7 @@ passages:
   sourceTeX: |-
     Die Gesamtheit der bestehenden Sachverhalte
     bestimmt auch, welche Sachverhalte nicht bestehen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.06
+- $id: urn:tractatus:edition:german:de:2.06
   $type: Passage
   remark: urn:tractatus:remark:2.06
   number: "2.06"
@@ -520,14 +522,14 @@ passages:
     (Das Bestehen von Sachverhalten nennen wir
     auch eine positive, das Nichtbestehen eine negative
     Tatsache.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.061
+- $id: urn:tractatus:edition:german:de:2.061
   $type: Passage
   remark: urn:tractatus:remark:2.061
   number: "2.061"
   locator: PropG:2.061
   text: Die Sachverhalte sind von einander unabhängig.
   sourceTeX: Die Sachverhalte sind von einander unabhängig.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.062
+- $id: urn:tractatus:edition:german:de:2.062
   $type: Passage
   remark: urn:tractatus:remark:2.062
   number: "2.062"
@@ -538,21 +540,21 @@ passages:
     Aus dem Bestehen oder Nichtbestehen eines
     Sachverhaltes kann nicht auf das Bestehen oder
     Nichtbestehen eines anderen geschlossen werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.063
+- $id: urn:tractatus:edition:german:de:2.063
   $type: Passage
   remark: urn:tractatus:remark:2.063
   number: "2.063"
   locator: PropG:2.063
   text: Die gesamte Wirklichkeit ist die Welt.
   sourceTeX: Die gesamte Wirklichkeit ist die Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1
+- $id: urn:tractatus:edition:german:de:2.1
   $type: Passage
   remark: urn:tractatus:remark:2.1
   number: "2.1"
   locator: PropG:2.1
   text: Wir machen uns Bilder der Tatsachen.
   sourceTeX: Wir machen uns Bilder der Tatsachen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.11
+- $id: urn:tractatus:edition:german:de:2.11
   $type: Passage
   remark: urn:tractatus:remark:2.11
   number: "2.11"
@@ -563,14 +565,14 @@ passages:
     Das Bild stellt die Sachlage im logischen Raume,
     das Bestehen und Nichtbestehen von Sachverhalten
     vor.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.12
+- $id: urn:tractatus:edition:german:de:2.12
   $type: Passage
   remark: urn:tractatus:remark:2.12
   number: "2.12"
   locator: PropG:2.12
   text: Das Bild ist ein Modell der Wirklichkeit.
   sourceTeX: Das Bild ist ein Modell der Wirklichkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.13
+- $id: urn:tractatus:edition:german:de:2.13
   $type: Passage
   remark: urn:tractatus:remark:2.13
   number: "2.13"
@@ -579,7 +581,7 @@ passages:
   sourceTeX: |-
     Den Gegenständen entsprechen im Bilde die
     Elemente des Bildes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.131
+- $id: urn:tractatus:edition:german:de:2.131
   $type: Passage
   remark: urn:tractatus:remark:2.131
   number: "2.131"
@@ -588,7 +590,7 @@ passages:
   sourceTeX: |-
     Die Elemente des Bildes vertreten im Bild die
     Gegenstände.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.14
+- $id: urn:tractatus:edition:german:de:2.14
   $type: Passage
   remark: urn:tractatus:remark:2.14
   number: "2.14"
@@ -597,14 +599,14 @@ passages:
   sourceTeX: |-
     Das Bild besteht darin, dass sich seine Elemente
     in bestimmter Art und Weise zu einander verhalten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.141
+- $id: urn:tractatus:edition:german:de:2.141
   $type: Passage
   remark: urn:tractatus:remark:2.141
   number: "2.141"
   locator: PropG:2.141
   text: Das Bild ist eine Tatsache.
   sourceTeX: Das Bild ist eine Tatsache.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.15
+- $id: urn:tractatus:edition:german:de:2.15
   $type: Passage
   remark: urn:tractatus:remark:2.15
   number: "2.15"
@@ -621,7 +623,7 @@ passages:
     Dieser Zusammenhang der Elemente des Bildes
     heisse seine Struktur und ihre Möglichkeit seine
     Form der Abbildung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.151
+- $id: urn:tractatus:edition:german:de:2.151
   $type: Passage
   remark: urn:tractatus:remark:2.151
   number: "2.151"
@@ -632,7 +634,7 @@ passages:
     Die Form der Abbildung ist die Möglichkeit,
     dass sich die Dinge so zu einander verhalten, wie
     die Elemente des Bildes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1511
+- $id: urn:tractatus:edition:german:de:2.1511
   $type: Passage
   remark: urn:tractatus:remark:2.1511
   number: "2.1511"
@@ -641,7 +643,7 @@ passages:
   sourceTeX: |-
     Das Bild ist \Emph{so} mit der Wirklichkeit verknüpft;
     es reicht bis zu ihr.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1512
+- $id: urn:tractatus:edition:german:de:2.1512
   $type: Passage
   remark: urn:tractatus:remark:2.1512
   number: "2.1512"
@@ -650,7 +652,7 @@ passages:
   sourceTeX: |-
     Es ist wie ein \DPtypo{Masstab}{Massstab} an die Wirklichkeit
     angelegt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.15121
+- $id: urn:tractatus:edition:german:de:2.15121
   $type: Passage
   remark: urn:tractatus:remark:2.15121
   number: "2.15121"
@@ -659,7 +661,7 @@ passages:
   sourceTeX: |-
     Nur die äussersten Punkte der Teilstriche
     \Emph{berühren} den zu messenden Gegenstand.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1513
+- $id: urn:tractatus:edition:german:de:2.1513
   $type: Passage
   remark: urn:tractatus:remark:2.1513
   number: "2.1513"
@@ -670,7 +672,7 @@ passages:
     Nach dieser Auffassung gehört also zum Bilde
     auch noch die abbildende Beziehung, die es zum
     Bild macht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1514
+- $id: urn:tractatus:edition:german:de:2.1514
   $type: Passage
   remark: urn:tractatus:remark:2.1514
   number: "2.1514"
@@ -680,7 +682,7 @@ passages:
     Die abbildende Beziehung besteht aus den
     Zuordnungen der Elemente des Bildes und der
     Sachen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.1515
+- $id: urn:tractatus:edition:german:de:2.1515
   $type: Passage
   remark: urn:tractatus:remark:2.1515
   number: "2.1515"
@@ -692,7 +694,7 @@ passages:
     % -----File: 040.png---
     der \DPtypo{Bildelmente}{Bildelemente}, mit denen das Bild die Wirklichkeit
     berührt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.16
+- $id: urn:tractatus:edition:german:de:2.16
   $type: Passage
   remark: urn:tractatus:remark:2.16
   number: "2.16"
@@ -701,7 +703,7 @@ passages:
   sourceTeX: |-
     Die Tatsache muss um Bild zu sein, etwas mit
     dem Abgebildeten gemeinsam haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.161
+- $id: urn:tractatus:edition:german:de:2.161
   $type: Passage
   remark: urn:tractatus:remark:2.161
   number: "2.161"
@@ -712,7 +714,7 @@ passages:
     In Bild und Abgebildetem muss etwas identisch
     sein, damit das eine überhaupt ein Bild des anderen
     sein kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.17
+- $id: urn:tractatus:edition:german:de:2.17
   $type: Passage
   remark: urn:tractatus:remark:2.17
   number: "2.17"
@@ -724,7 +726,7 @@ passages:
     haben muss, um sie auf seine Art und Weise---richtig
     oder falsch---abbilden zu können, ist seine
     Form der Abbildung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.171
+- $id: urn:tractatus:edition:german:de:2.171
   $type: Passage
   remark: urn:tractatus:remark:2.171
   number: "2.171"
@@ -739,7 +741,7 @@ passages:
 
     Das räumliche Bild alles Räumliche, das farbige
     alles Farbige, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.172
+- $id: urn:tractatus:edition:german:de:2.172
   $type: Passage
   remark: urn:tractatus:remark:2.172
   number: "2.172"
@@ -748,7 +750,7 @@ passages:
   sourceTeX: |-
     Seine Form der Abbildung aber, kann das Bild
     nicht abbilden; es weist sie auf.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.173
+- $id: urn:tractatus:edition:german:de:2.173
   $type: Passage
   remark: urn:tractatus:remark:2.173
   number: "2.173"
@@ -760,7 +762,7 @@ passages:
     (sein Standpunkt ist seine Form der Darstellung),
     darum stellt das Bild sein Objekt richtig oder
     falsch dar.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.174
+- $id: urn:tractatus:edition:german:de:2.174
   $type: Passage
   remark: urn:tractatus:remark:2.174
   number: "2.174"
@@ -769,7 +771,7 @@ passages:
   sourceTeX: |-
     Das Bild kann sich aber nicht ausserhalb seiner
     Form der Darstellung stellen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.18
+- $id: urn:tractatus:edition:german:de:2.18
   $type: Passage
   remark: urn:tractatus:remark:2.18
   number: "2.18"
@@ -782,7 +784,7 @@ passages:
     oder falsch---ab\-bil\-den zu können,
     ist die logische Form, das ist, die Form der
     Wirklichkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.181
+- $id: urn:tractatus:edition:german:de:2.181
   $type: Passage
   remark: urn:tractatus:remark:2.181
   number: "2.181"
@@ -791,7 +793,7 @@ passages:
   sourceTeX: |-
     Ist die Form der Abbildung die logische Form,
     so heisst das Bild das logische Bild.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.182
+- $id: urn:tractatus:edition:german:de:2.182
   $type: Passage
   remark: urn:tractatus:remark:2.182
   number: "2.182"
@@ -800,14 +802,14 @@ passages:
   sourceTeX: |-
     Jedes Bild ist \Emph{auch} ein logisches. (Dagegen
     ist \zumBeispiel\ nicht jedes Bild ein räumliches.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.19
+- $id: urn:tractatus:edition:german:de:2.19
   $type: Passage
   remark: urn:tractatus:remark:2.19
   number: "2.19"
   locator: PropG:2.19
   text: Das logische Bild kann die Welt abbilden.
   sourceTeX: Das logische Bild kann die Welt abbilden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.2
+- $id: urn:tractatus:edition:german:de:2.2
   $type: Passage
   remark: urn:tractatus:remark:2.2
   number: "2.2"
@@ -816,7 +818,7 @@ passages:
   sourceTeX: |-
     Das Bild hat mit dem Abgebildeten die logische
     Form der Abbildung gemein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.201
+- $id: urn:tractatus:edition:german:de:2.201
   $type: Passage
   remark: urn:tractatus:remark:2.201
   number: "2.201"
@@ -827,7 +829,7 @@ passages:
     Das Bild bildet die Wirklichkeit ab, indem es
     eine Möglichkeit des Bestehens und Nichtbestehens
     von Sachverhalten darstellt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.202
+- $id: urn:tractatus:edition:german:de:2.202
   $type: Passage
   remark: urn:tractatus:remark:2.202
   number: "2.202"
@@ -836,7 +838,7 @@ passages:
   sourceTeX: |-
     Das Bild stellt eine mögliche Sachlage im
     logischen Raume dar.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.203
+- $id: urn:tractatus:edition:german:de:2.203
   $type: Passage
   remark: urn:tractatus:remark:2.203
   number: "2.203"
@@ -845,7 +847,7 @@ passages:
   sourceTeX: |-
     Das Bild enthält die Möglichkeit der Sachlage,
     die es darstellt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.21
+- $id: urn:tractatus:edition:german:de:2.21
   $type: Passage
   remark: urn:tractatus:remark:2.21
   number: "2.21"
@@ -856,7 +858,7 @@ passages:
     Das Bild stimmt mit der Wirklichkeit überein
     oder nicht; es ist richtig oder unrichtig, wahr
     oder falsch.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.22
+- $id: urn:tractatus:edition:german:de:2.22
   $type: Passage
   remark: urn:tractatus:remark:2.22
   number: "2.22"
@@ -868,14 +870,14 @@ passages:
     Das Bild stellt dar, was es darstellt, unabhängig
     von seiner Wahr- oder Falschheit, durch die Form
     der Abbildung.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.221
+- $id: urn:tractatus:edition:german:de:2.221
   $type: Passage
   remark: urn:tractatus:remark:2.221
   number: "2.221"
   locator: PropG:2.221
   text: Was das Bild darstellt, ist sein Sinn.
   sourceTeX: Was das Bild darstellt, ist sein Sinn.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.222
+- $id: urn:tractatus:edition:german:de:2.222
   $type: Passage
   remark: urn:tractatus:remark:2.222
   number: "2.222"
@@ -886,7 +888,7 @@ passages:
     In der Übereinstimmung oder Nichtübereinstimmung
     seines Sinnes mit der Wirklichkeit,
     besteht seine Wahrheit oder Falschheit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.223
+- $id: urn:tractatus:edition:german:de:2.223
   $type: Passage
   remark: urn:tractatus:remark:2.223
   number: "2.223"
@@ -895,7 +897,7 @@ passages:
   sourceTeX: |-
     Um zu erkennen, ob das Bild wahr oder falsch
     ist, müssen wir es mit der Wirklichkeit vergleichen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.224
+- $id: urn:tractatus:edition:german:de:2.224
   $type: Passage
   remark: urn:tractatus:remark:2.224
   number: "2.224"
@@ -904,14 +906,14 @@ passages:
   sourceTeX: |-
     Aus dem Bild allein ist nicht zu erkennen, ob
     es wahr oder falsch ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:2.225
+- $id: urn:tractatus:edition:german:de:2.225
   $type: Passage
   remark: urn:tractatus:remark:2.225
   number: "2.225"
   locator: PropG:2.225
   text: Ein a priori wahres Bild gibt es nicht.
   sourceTeX: Ein a priori wahres Bild gibt es nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3
+- $id: urn:tractatus:edition:german:de:3
   $type: Passage
   remark: urn:tractatus:remark:3
   number: "3"
@@ -920,7 +922,7 @@ passages:
   sourceTeX: |-
     Das logische Bild der Tatsachen ist der
     Gedanke.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.001
+- $id: urn:tractatus:edition:german:de:3.001
   $type: Passage
   remark: urn:tractatus:remark:3.001
   number: "3.001"
@@ -929,7 +931,7 @@ passages:
   sourceTeX: |-
     \glqq{}Ein Sachverhalt ist denkbar\grqq{} heisst: Wir
     können uns ein Bild von ihm machen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.01
+- $id: urn:tractatus:edition:german:de:3.01
   $type: Passage
   remark: urn:tractatus:remark:3.01
   number: "3.01"
@@ -938,7 +940,7 @@ passages:
   sourceTeX: |-
     Die Gesamtheit der wahren Gedanken sind
     ein Bild der Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.02
+- $id: urn:tractatus:edition:german:de:3.02
   $type: Passage
   remark: urn:tractatus:remark:3.02
   number: "3.02"
@@ -948,7 +950,7 @@ passages:
     Der Gedanke enthält die Möglichkeit der
     Sachlage die er denkt. Was denkbar ist, ist
     auch möglich.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.03
+- $id: urn:tractatus:edition:german:de:3.03
   $type: Passage
   remark: urn:tractatus:remark:3.03
   number: "3.03"
@@ -957,7 +959,7 @@ passages:
   sourceTeX: |-
     Wir können nichts Unlogisches denken, weil
     wir sonst unlogisch denken müssten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.031
+- $id: urn:tractatus:edition:german:de:3.031
   $type: Passage
   remark: urn:tractatus:remark:3.031
   number: "3.031"
@@ -969,7 +971,7 @@ passages:
     könne, nur nichts, was den logischen Gesetzen
     zuwider wäre.---Wir könnten nämlich von einer
     \glqq{}unlogischen\grqq{} Welt nicht \Emph{sagen}, wie sie aussähe.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.032
+- $id: urn:tractatus:edition:german:de:3.032
   $type: Passage
   remark: urn:tractatus:remark:3.032
   number: "3.032"
@@ -985,7 +987,7 @@ passages:
     % -----File: 044.png---
     darstellen; oder die Koordinaten eines Punktes
     angeben, welcher nicht existiert.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.0321
+- $id: urn:tractatus:edition:german:de:3.0321
   $type: Passage
   remark: urn:tractatus:remark:3.0321
   number: "3.0321"
@@ -997,7 +999,7 @@ passages:
     darstellen, welcher den Gesetzen der Physik,
     aber keinen, der den Gesetzen der Geometrie
     zuwiderliefe.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.04
+- $id: urn:tractatus:edition:german:de:3.04
   $type: Passage
   remark: urn:tractatus:remark:3.04
   number: "3.04"
@@ -1006,7 +1008,7 @@ passages:
   sourceTeX: |-
     Ein a priori richtiger Gedanke wäre ein solcher,
     dessen Möglichkeit seine Wahrheit bedingte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.05
+- $id: urn:tractatus:edition:german:de:3.05
   $type: Passage
   remark: urn:tractatus:remark:3.05
   number: "3.05"
@@ -1018,7 +1020,7 @@ passages:
     Gedanke wahr ist, wenn aus dem Gedanken
     selbst (ohne Vergleichsobjekt) seine Wahrheit
     zu erkennen wäre.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.1
+- $id: urn:tractatus:edition:german:de:3.1
   $type: Passage
   remark: urn:tractatus:remark:3.1
   number: "3.1"
@@ -1027,7 +1029,7 @@ passages:
   sourceTeX: |-
     Im Satz drückt sich der Gedanke sinnlich
     wahrnehmbar aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.11
+- $id: urn:tractatus:edition:german:de:3.11
   $type: Passage
   remark: urn:tractatus:remark:3.11
   number: "3.11"
@@ -1044,7 +1046,7 @@ passages:
 
     Die Projektionsmethode ist das Denken des
     Satz-Sinnes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.12
+- $id: urn:tractatus:edition:german:de:3.12
   $type: Passage
   remark: urn:tractatus:remark:3.12
   number: "3.12"
@@ -1056,7 +1058,7 @@ passages:
     ausdrücken, nenne ich das Satzzeichen. Und der
     Satz ist das Satzzeichen in seiner projektiven
     Beziehung zur Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.13
+- $id: urn:tractatus:edition:german:de:3.13
   $type: Passage
   remark: urn:tractatus:remark:3.13
   number: "3.13"
@@ -1086,7 +1088,7 @@ passages:
 
     Im Satz ist die Form seines Sinnes enthalten,
     aber nicht dessen Inhalt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.14
+- $id: urn:tractatus:edition:german:de:3.14
   $type: Passage
   remark: urn:tractatus:remark:3.14
   number: "3.14"
@@ -1101,7 +1103,7 @@ passages:
     und Weise zu einander verhalten.
 
     Das Satzzeichen ist eine Tatsache.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.141
+- $id: urn:tractatus:edition:german:de:3.141
   $type: Passage
   remark: urn:tractatus:remark:3.141
   number: "3.141"
@@ -1117,7 +1119,7 @@ passages:
     Tönen.)
 
     Der Satz ist artikuliert.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.142
+- $id: urn:tractatus:edition:german:de:3.142
   $type: Passage
   remark: urn:tractatus:remark:3.142
   number: "3.142"
@@ -1126,7 +1128,7 @@ passages:
   sourceTeX: |-
     Nur Tatsachen können einen Sinn ausdrücken,
     eine Klasse von Namen kann es nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.143
+- $id: urn:tractatus:edition:german:de:3.143
   $type: Passage
   remark: urn:tractatus:remark:3.143
   number: "3.143"
@@ -1148,7 +1150,7 @@ passages:
 
     (So war es möglich, dass Frege den Satz einen
     zusammengesetzten Namen nannte.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.1431
+- $id: urn:tractatus:edition:german:de:3.1431
   $type: Passage
   remark: urn:tractatus:remark:3.1431
   number: "3.1431"
@@ -1165,7 +1167,7 @@ passages:
 
     Die gegenseitige räumliche Lage dieser Dinge
     drückt dann den Sinn des Satzes aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.1432
+- $id: urn:tractatus:edition:german:de:3.1432
   $type: Passage
   remark: urn:tractatus:remark:3.1432
   number: "3.1432"
@@ -1177,7 +1179,7 @@ passages:
     dass $a$ in der Beziehung $R$ zu $b$ steht\grqq{}, sondern:
     \Emph{Dass} \glqq{}$a$\grqq{} in einer gewissen Beziehung zu \glqq{}$b$\grqq{}
     steht, sagt, \Emph{dass} $aRb$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.144
+- $id: urn:tractatus:edition:german:de:3.144
   $type: Passage
   remark: urn:tractatus:remark:3.144
   number: "3.144"
@@ -1191,7 +1193,7 @@ passages:
 
     (Namen gleichen Punkten, Sätze Pfeilen, sie
     haben Sinn.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.2
+- $id: urn:tractatus:edition:german:de:3.2
   $type: Passage
   remark: urn:tractatus:remark:3.2
   number: "3.2"
@@ -1202,7 +1204,7 @@ passages:
     Im Satze kann der Gedanke so ausgedrückt sein,
     dass den Gegenständen des Gedankens Elemente
     des Satzzeichens entsprechen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.201
+- $id: urn:tractatus:edition:german:de:3.201
   $type: Passage
   remark: urn:tractatus:remark:3.201
   number: "3.201"
@@ -1211,7 +1213,7 @@ passages:
   sourceTeX: |-
     Diese Elemente nenne ich \glqq{}einfache Zeichen\grqq{}
     und den Satz \glqq{}vollständig analysiert\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.202
+- $id: urn:tractatus:edition:german:de:3.202
   $type: Passage
   remark: urn:tractatus:remark:3.202
   number: "3.202"
@@ -1220,7 +1222,7 @@ passages:
   sourceTeX: |-
     Die im Satze angewandten einfachen Zeichen
     heissen Namen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.203
+- $id: urn:tractatus:edition:german:de:3.203
   $type: Passage
   remark: urn:tractatus:remark:3.203
   number: "3.203"
@@ -1231,7 +1233,7 @@ passages:
     Der Name bedeutet den Gegenstand. Der
     Gegenstand ist seine Bedeutung. (\glqq{}$A$\grqq{} ist dasselbe
     Zeichen wie \glqq{}$A$\grqq{}.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.21
+- $id: urn:tractatus:edition:german:de:3.21
   $type: Passage
   remark: urn:tractatus:remark:3.21
   number: "3.21"
@@ -1243,14 +1245,14 @@ passages:
     % -----File: 048.png---
     Satzzeichen entspricht die Konfiguration der Gegenstände
     in der Sachlage.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.22
+- $id: urn:tractatus:edition:german:de:3.22
   $type: Passage
   remark: urn:tractatus:remark:3.22
   number: "3.22"
   locator: PropG:3.22
   text: Der Name vertritt im Satz den Gegenstand.
   sourceTeX: Der Name vertritt im Satz den Gegenstand.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.221
+- $id: urn:tractatus:edition:german:de:3.221
   $type: Passage
   remark: urn:tractatus:remark:3.221
   number: "3.221"
@@ -1262,7 +1264,7 @@ passages:
     vertreten sie. Ich kann nur \Emph{von} ihnen sprechen,
     \Emph{sie aussprechen} kann ich nicht. Ein Satz
     kann nur sagen, \Emph{wie} ein Ding ist, nicht \Emph{was} es ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.23
+- $id: urn:tractatus:edition:german:de:3.23
   $type: Passage
   remark: urn:tractatus:remark:3.23
   number: "3.23"
@@ -1272,7 +1274,7 @@ passages:
     Die Forderung der Möglichkeit der einfachen
     Zeichen ist die Forderung der Bestimmtheit des
     Sinnes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.24
+- $id: urn:tractatus:edition:german:de:3.24
   $type: Passage
   remark: urn:tractatus:remark:3.24
   number: "3.24"
@@ -1306,7 +1308,7 @@ passages:
     in ein einfaches Symbol kann durch eine
     \enlargethispage{4pt} % enlarge to make the last word fit
     Definition ausgedrückt werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.25
+- $id: urn:tractatus:edition:german:de:3.25
   $type: Passage
   remark: urn:tractatus:remark:3.25
   number: "3.25"
@@ -1315,7 +1317,7 @@ passages:
   sourceTeX: |-
     Es gibt eine und nur eine vollständige Analyse
     des Satzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.251
+- $id: urn:tractatus:edition:german:de:3.251
   $type: Passage
   remark: urn:tractatus:remark:3.251
   number: "3.251"
@@ -1324,7 +1326,7 @@ passages:
   sourceTeX: |-
     Der Satz drückt auf bestimmte, klar angebbare
     Weise aus, was er ausdrückt: Der Satz ist artikuliert.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.26
+- $id: urn:tractatus:edition:german:de:3.26
   $type: Passage
   remark: urn:tractatus:remark:3.26
   number: "3.26"
@@ -1333,7 +1335,7 @@ passages:
   sourceTeX: |-
     Der \DPtypo{name}{Name} ist durch keine Definition weiter zu
     zergliedern: er ist ein Urzeichen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.261
+- $id: urn:tractatus:edition:german:de:3.261
   $type: Passage
   remark: urn:tractatus:remark:3.261
   number: "3.261"
@@ -1354,7 +1356,7 @@ passages:
     nicht durch Definitionen auseinanderlegen. (Kein
     Zeichen, welches allein, selbständig eine Bedeutung
     hat.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.262
+- $id: urn:tractatus:edition:german:de:3.262
   $type: Passage
   remark: urn:tractatus:remark:3.262
   number: "3.262"
@@ -1365,7 +1367,7 @@ passages:
     Was in den Zeichen nicht zum Ausdruck kommt,
     das zeigt ihre Anwendung. Was die Zeichen
     verschlucken, das spricht ihre Anwendung aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.263
+- $id: urn:tractatus:edition:german:de:3.263
   $type: Passage
   remark: urn:tractatus:remark:3.263
   number: "3.263"
@@ -1379,7 +1381,7 @@ passages:
     sind Sätze, welche die Urzeichen enthalten. Sie
     können also nur verstanden werden, wenn die
     Bedeutungen dieser Zeichen bereits bekannt sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.3
+- $id: urn:tractatus:edition:german:de:3.3
   $type: Passage
   remark: urn:tractatus:remark:3.3
   number: "3.3"
@@ -1388,7 +1390,7 @@ passages:
   sourceTeX: |-
     Nur der Satz hat Sinn; nur im Zusammenhange
     des Satzes hat ein Name Bedeutung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.31
+- $id: urn:tractatus:edition:german:de:3.31
   $type: Passage
   remark: urn:tractatus:remark:3.31
   number: "3.31"
@@ -1413,7 +1415,7 @@ passages:
 
     Der Ausdruck kennzeichnet eine Form und
     einen Inhalt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.311
+- $id: urn:tractatus:edition:german:de:3.311
   $type: Passage
   remark: urn:tractatus:remark:3.311
   number: "3.311"
@@ -1425,7 +1427,7 @@ passages:
     voraus, in welchen er vorkommen kann. Er ist
     das gemeinsame charakteristische Merkmal einer
     Klasse von Sätzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.312
+- $id: urn:tractatus:edition:german:de:3.312
   $type: Passage
   remark: urn:tractatus:remark:3.312
   number: "3.312"
@@ -1440,7 +1442,7 @@ passages:
 
     Und zwar wird in dieser Form der Ausdruck
     \Emph{konstant} und alles übrige \Emph{variabel} sein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.313
+- $id: urn:tractatus:edition:german:de:3.313
   $type: Passage
   remark: urn:tractatus:remark:3.313
   number: "3.313"
@@ -1461,7 +1463,7 @@ passages:
     der Ausdruck zum Satz.)
 
     Ich nenne eine solche Variable \glqq{}Satzvariable\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.314
+- $id: urn:tractatus:edition:german:de:3.314
   $type: Passage
   remark: urn:tractatus:remark:3.314
   number: "3.314"
@@ -1474,7 +1476,7 @@ passages:
     % -----File: 052.png---
 
     (Auch der variable Name.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.315
+- $id: urn:tractatus:edition:german:de:3.315
   $type: Passage
   remark: urn:tractatus:remark:3.315
   number: "3.315"
@@ -1499,7 +1501,7 @@ passages:
     abhängig, sondern nur noch von der Natur des
     Satzes. Sie entspricht einer logischen Form---einem
     logischen Urbild.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.316
+- $id: urn:tractatus:edition:german:de:3.316
   $type: Passage
   remark: urn:tractatus:remark:3.316
   number: "3.316"
@@ -1513,7 +1515,7 @@ passages:
     wird festgesetzt.
 
     Die Festsetzung der Werte \Emph{ist} die Variable.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.317
+- $id: urn:tractatus:edition:german:de:3.317
   $type: Passage
   remark: urn:tractatus:remark:3.317
   number: "3.317"
@@ -1546,7 +1548,7 @@ passages:
 
     Wie die Beschreibung der Sätze geschieht, ist
     unwesentlich.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.318
+- $id: urn:tractatus:edition:german:de:3.318
   $type: Passage
   remark: urn:tractatus:remark:3.318
   number: "3.318"
@@ -1555,7 +1557,7 @@ passages:
   sourceTeX: |-
     Den Satz fasse ich---wie Frege und Russell---als
     Funktion der in ihm enthaltenen Ausdrücke auf.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.32
+- $id: urn:tractatus:edition:german:de:3.32
   $type: Passage
   remark: urn:tractatus:remark:3.32
   number: "3.32"
@@ -1564,7 +1566,7 @@ passages:
   sourceTeX: |-
     Das Zeichen ist das sinnlich Wahrnehmbare am
     Symbol.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.321
+- $id: urn:tractatus:edition:german:de:3.321
   $type: Passage
   remark: urn:tractatus:remark:3.321
   number: "3.321"
@@ -1576,7 +1578,7 @@ passages:
     Zeichen (Schriftzeichen oder Lautzeichen etc.)
     miteinander gemein haben---sie bezeichnen dann
     auf verschiedene Art und Weise.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.322
+- $id: urn:tractatus:edition:german:de:3.322
   $type: Passage
   remark: urn:tractatus:remark:3.322
   number: "3.322"
@@ -1592,7 +1594,7 @@ passages:
     ist ja willkürlich. Man könnte also auch zwei verschiedene
     Zeichen wählen, und wo bliebe dann das
     Gemeinsame in der Bezeichnung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.323
+- $id: urn:tractatus:edition:german:de:3.323
   $type: Passage
   remark: urn:tractatus:remark:3.323
   number: "3.323"
@@ -1623,7 +1625,7 @@ passages:
     ist---haben diese Worte nicht einfach verschiedene
     Bedeutung, sondern es sind \Emph{verschiedene
     Symbole}.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.324
+- $id: urn:tractatus:edition:german:de:3.324
   $type: Passage
   remark: urn:tractatus:remark:3.324
   number: "3.324"
@@ -1633,7 +1635,7 @@ passages:
     So entstehen leicht die fundamentalsten Verwechslungen
     (deren die ganze Philosophie voll
     ist).
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.325
+- $id: urn:tractatus:edition:german:de:3.325
   $type: Passage
   remark: urn:tractatus:remark:3.325
   number: "3.325"
@@ -1655,7 +1657,7 @@ passages:
     (Die Begriffsschrift Frege's und Russell's ist
     eine solche Sprache, die allerdings noch nicht alle
     Fehler ausschliesst.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.326
+- $id: urn:tractatus:edition:german:de:3.326
   $type: Passage
   remark: urn:tractatus:remark:3.326
   number: "3.326"
@@ -1664,7 +1666,7 @@ passages:
   sourceTeX: |-
     Um das Symbol am Zeichen zu erkennen, muss
     man auf den sinnvollen Gebrauch achten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.327
+- $id: urn:tractatus:edition:german:de:3.327
   $type: Passage
   remark: urn:tractatus:remark:3.327
   number: "3.327"
@@ -1674,7 +1676,7 @@ passages:
     Das Zeichen bestimmt erst mit seiner logisch-syntaktischen
     Verwendung zusammen eine logische
     Form.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.328
+- $id: urn:tractatus:edition:german:de:3.328
   $type: Passage
   remark: urn:tractatus:remark:3.328
   number: "3.328"
@@ -1690,7 +1692,7 @@ passages:
 
     (Wenn sich alles so verhält als hätte ein Zeichen
     Bedeutung, dann hat es auch Bedeutung.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.33
+- $id: urn:tractatus:edition:german:de:3.33
   $type: Passage
   remark: urn:tractatus:remark:3.33
   number: "3.33"
@@ -1704,7 +1706,7 @@ passages:
     aufstellen lassen, ohne dass dabei von der \Emph{Bedeutung}
     eines Zeichens die Rede wäre, sie darf \Emph{nur}
     die Beschreibung der Ausdrücke voraussetzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.331
+- $id: urn:tractatus:edition:german:de:3.331
   $type: Passage
   remark: urn:tractatus:remark:3.331
   number: "3.331"
@@ -1717,7 +1719,7 @@ passages:
     zeigt sich darin, dass er bei der Aufstellung der
     Zeichenregeln von der Bedeutung der Zeichen
     reden musste.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.332
+- $id: urn:tractatus:edition:german:de:3.332
   $type: Passage
   remark: urn:tractatus:remark:3.332
   number: "3.332"
@@ -1728,7 +1730,7 @@ passages:
     Kein Satz kann etwas über sich selbst aussagen,
     weil das Satzzeichen nicht in sich selbst enthalten
     sein kann, (das ist die ganze \glqq{}Theory of types\grqq{}).
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.333
+- $id: urn:tractatus:edition:german:de:3.333
   $type: Passage
   remark: urn:tractatus:remark:3.333
   number: "3.333"
@@ -1760,7 +1762,7 @@ passages:
     schreiben \glqq{}$(\exists\phi) : F(\phi u) \DotOp \phi u = Fu$\grqq{}.
 
     Hiermit erledigt sich Russell's Paradox.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.334
+- $id: urn:tractatus:edition:german:de:3.334
   $type: Passage
   remark: urn:tractatus:remark:3.334
   number: "3.334"
@@ -1771,7 +1773,7 @@ passages:
     Die Regeln der logischen Syntax müssen sich
     von selbst verstehen, wenn man nur weiss, wie
     ein jedes Zeichen bezeichnet.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.34
+- $id: urn:tractatus:edition:german:de:3.34
   $type: Passage
   remark: urn:tractatus:remark:3.34
   number: "3.34"
@@ -1787,7 +1789,7 @@ passages:
     Art der Hervorbringung des Satzzeichens herrühren.
     Wesentlich diejenigen, welche allein den Satz befähigen,
     seinen Sinn auszudrücken.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.341
+- $id: urn:tractatus:edition:german:de:3.341
   $type: Passage
   remark: urn:tractatus:remark:3.341
   number: "3.341"
@@ -1804,7 +1806,7 @@ passages:
     Und ebenso ist allgemein das Wesentliche am
     Symbol das, was alle Symbole, die denselben
     Zweck erfüllen können, gemeinsam haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.3411
+- $id: urn:tractatus:edition:german:de:3.3411
   $type: Passage
   remark: urn:tractatus:remark:3.3411
   number: "3.3411"
@@ -1818,7 +1820,7 @@ passages:
     bezeichnen, gemeinsam haben. Es würde sich so
     successive ergeben, dass keinerlei Zusammensetzung
     für den Namen wesentlich ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.342
+- $id: urn:tractatus:edition:german:de:3.342
   $type: Passage
   remark: urn:tractatus:remark:3.342
   number: "3.342"
@@ -1832,7 +1834,7 @@ passages:
     etwas willkürlich bestimmt haben, dann etwas
     anderes der Fall sein muss. (Dies hängt von dem
     \Emph{Wesen} der Notation ab.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.3421
+- $id: urn:tractatus:edition:german:de:3.3421
   $type: Passage
   remark: urn:tractatus:remark:3.3421
   number: "3.3421"
@@ -1850,7 +1852,7 @@ passages:
     Einzelne erweist sich immer wieder als unwichtig,
     aber die Möglichkeit jedes Einzelnen gibt uns
     einen Aufschluss über das Wesen der Welt.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.343
+- $id: urn:tractatus:edition:german:de:3.343
   $type: Passage
   remark: urn:tractatus:remark:3.343
   number: "3.343"
@@ -1864,7 +1866,7 @@ passages:
     muss sich in jede andere nach solchen
     Regeln übersetzen lassen: \Emph{Dies} ist, was sie alle
     gemeinsam haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.344
+- $id: urn:tractatus:edition:german:de:3.344
   $type: Passage
   remark: urn:tractatus:remark:3.344
   number: "3.344"
@@ -1877,7 +1879,7 @@ passages:
     % -----File: 060.png---
     Regeln der logischen Syntax zufolge ersetzt werden
     kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.3441
+- $id: urn:tractatus:edition:german:de:3.3441
   $type: Passage
   remark: urn:tractatus:remark:3.3441
   number: "3.3441"
@@ -1897,7 +1899,7 @@ passages:
     (Hiermit ist die Art und Weise gekennzeichnet,
     wie eine spezielle mögliche Notation uns allgemeine
     Aufschlüsse geben kann.)}
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.3442
+- $id: urn:tractatus:edition:german:de:3.3442
   $type: Passage
   remark: urn:tractatus:remark:3.3442
   number: "3.3442"
@@ -1908,7 +1910,7 @@ passages:
     Das Zeichen des Komplexes löst sich auch bei
     der Analyse nicht willkürlich auf, so dass etwa seine
     Auflösung in jedem Satzgefüge eine andere wäre.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.4
+- $id: urn:tractatus:edition:german:de:3.4
   $type: Passage
   remark: urn:tractatus:remark:3.4
   number: "3.4"
@@ -1920,7 +1922,7 @@ passages:
     Die Existenz dieses logischen Ortes ist durch die
     Existenz der Bestandteile allein verbürgt, durch die
     Existenz des sinnvollen Satzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.41
+- $id: urn:tractatus:edition:german:de:3.41
   $type: Passage
   remark: urn:tractatus:remark:3.41
   number: "3.41"
@@ -1930,7 +1932,7 @@ passages:
     Das Satzzeichen und die logischen Koordinaten:
     \enlargethispage{1pt} % enlarge to make the last line fit
     Das ist der logische Ort.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.411
+- $id: urn:tractatus:edition:german:de:3.411
   $type: Passage
   remark: urn:tractatus:remark:3.411
   number: "3.411"
@@ -1941,7 +1943,7 @@ passages:
     Der geometrische und der logische Ort stimmen
     darin überein, dass beide die Möglichkeit einer
     Existenz sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.42
+- $id: urn:tractatus:edition:german:de:3.42
   $type: Passage
   remark: urn:tractatus:remark:3.42
   number: "3.42"
@@ -1965,7 +1967,7 @@ passages:
     (Das logische Gerüst um das Bild herum bestimmt
     den logischen Raum. Der Satz durchgreift den
     ganzen logischen Raum.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:3.5
+- $id: urn:tractatus:edition:german:de:3.5
   $type: Passage
   remark: urn:tractatus:remark:3.5
   number: "3.5"
@@ -1974,21 +1976,21 @@ passages:
   sourceTeX: |-
     Das angewandte, gedachte, Satzzeichen ist der
     Gedanke.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4
+- $id: urn:tractatus:edition:german:de:4
   $type: Passage
   remark: urn:tractatus:remark:4
   number: "4"
   locator: PropG:4
   text: Der Gedanke ist der sinnvolle Satz.
   sourceTeX: Der Gedanke ist der sinnvolle Satz.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.001
+- $id: urn:tractatus:edition:german:de:4.001
   $type: Passage
   remark: urn:tractatus:remark:4.001
   number: "4.001"
   locator: PropG:4.001
   text: Die Gesamtheit der Sätze ist die Sprache.
   sourceTeX: Die Gesamtheit der Sätze ist die Sprache.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.002
+- $id: urn:tractatus:edition:german:de:4.002
   $type: Passage
   remark: urn:tractatus:remark:4.002
   number: "4.002"
@@ -2029,7 +2031,7 @@ passages:
     {\stretchyspace
     Die stillschweigenden Abmachungen zum Verständnis
     der Umgangssprache sind enorm kompliziert.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.003
+- $id: urn:tractatus:edition:german:de:4.003
   $type: Passage
   remark: urn:tractatus:remark:4.003
   number: "4.003"
@@ -2055,7 +2057,7 @@ passages:
 
     Und es ist nicht verwunderlich, dass die tiefsten
     Probleme eigentlich \Emph{keine} Probleme sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0031
+- $id: urn:tractatus:edition:german:de:4.0031
   $type: Passage
   remark: urn:tractatus:remark:4.0031
   number: "4.0031"
@@ -2068,7 +2070,7 @@ passages:
     nicht im Sinne Mauthners.) Russell's Verdienst ist
     es, gezeigt zu haben, dass die scheinbare logische
     Form des Satzes nicht seine wirkliche sein muss.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.01
+- $id: urn:tractatus:edition:german:de:4.01
   $type: Passage
   remark: urn:tractatus:remark:4.01
   number: "4.01"
@@ -2082,7 +2084,7 @@ passages:
 
     Der Satz ist ein Modell der Wirklichkeit, so wie
     wir sie uns denken.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.011
+- $id: urn:tractatus:edition:german:de:4.011
   $type: Passage
   remark: urn:tractatus:remark:4.011
   number: "4.011"
@@ -2103,7 +2105,7 @@ passages:
     Und doch erweisen sich diese Zeichensprachen
     auch im gewöhnlichen Sinne als Bilder dessen, was
     sie darstellen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.012
+- $id: urn:tractatus:edition:german:de:4.012
   $type: Passage
   remark: urn:tractatus:remark:4.012
   number: "4.012"
@@ -2114,7 +2116,7 @@ passages:
     Offenbar ist, dass wir einen Satz von der Form
     \glqq{}$aRb$\grqq{} als Bild empfinden. Hier ist das Zeichen
     offenbar ein Gleichnis des Bezeichneten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.013
+- $id: urn:tractatus:edition:german:de:4.013
   $type: Passage
   remark: urn:tractatus:remark:4.013
   number: "4.013"
@@ -2133,7 +2135,7 @@ passages:
     Denn auch diese Unregelmässigkeiten bilden
     das ab, was sie ausdrücken sollen; nur auf eine
     andere Art und Weise.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.014
+- $id: urn:tractatus:edition:german:de:4.014
   $type: Passage
   remark: urn:tractatus:remark:4.014
   number: "4.014"
@@ -2155,7 +2157,7 @@ passages:
     (Wie im Märchen die zwei Jünglinge, ihre zwei
     Pferde und ihre Lilien. Sie sind alle in gewissem
     Sinne Eins.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0141
+- $id: urn:tractatus:edition:german:de:4.0141
   $type: Passage
   remark: urn:tractatus:remark:4.0141
   number: "4.0141"
@@ -2177,7 +2179,7 @@ passages:
     welches die Symphonie in die Notensprache projiziert.
     Sie ist die Regel der Übersetzung der
     Notensprache in die Sprache der Grammophonplatte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.015
+- $id: urn:tractatus:edition:german:de:4.015
   $type: Passage
   remark: urn:tractatus:remark:4.015
   number: "4.015"
@@ -2189,7 +2191,7 @@ passages:
     % -----File: 066.png---
     Bildhaftigkeit unserer Ausdrucksweise, ruht in der
     Logik der Abbildung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.016
+- $id: urn:tractatus:edition:german:de:4.016
   $type: Passage
   remark: urn:tractatus:remark:4.016
   number: "4.016"
@@ -2205,7 +2207,7 @@ passages:
 
     Und aus ihr wurde die Buchstabenschrift, ohne
     das Wesentliche der Abbildung zu verlieren.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.02
+- $id: urn:tractatus:edition:german:de:4.02
   $type: Passage
   remark: urn:tractatus:remark:4.02
   number: "4.02"
@@ -2216,7 +2218,7 @@ passages:
     Dies sehen wir daraus, dass wir den Sinn des
     Satzzeichens verstehen, ohne dass er uns erklärt
     wurde.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.021
+- $id: urn:tractatus:edition:german:de:4.021
   $type: Passage
   remark: urn:tractatus:remark:4.021
   number: "4.021"
@@ -2228,7 +2230,7 @@ passages:
     ich kenne die von ihm dargestellte Sachlage, wenn
     ich den Satz verstehe. Und den Satz verstehe ich,
     ohne dass mir sein Sinn erklärt wurde.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.022
+- $id: urn:tractatus:edition:german:de:4.022
   $type: Passage
   remark: urn:tractatus:remark:4.022
   number: "4.022"
@@ -2242,7 +2244,7 @@ passages:
 
     Der Satz \Emph{zeigt}, wie es sich verhält, \Emph{wenn} er
     wahr ist. Und er \Emph{sagt}, \Emph{dass} es sich so verhält.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.023
+- $id: urn:tractatus:edition:german:de:4.023
   $type: Passage
   remark: urn:tractatus:remark:4.023
   number: "4.023"
@@ -2275,7 +2277,7 @@ passages:
     auch sehen, wie sich alles Logische verhält, \Emph{wenn}
     er wahr ist. Man kann aus einem falschen Satz
     \Emph{Schlüsse ziehen}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.024
+- $id: urn:tractatus:edition:german:de:4.024
   $type: Passage
   remark: urn:tractatus:remark:4.024
   number: "4.024"
@@ -2295,7 +2297,7 @@ passages:
 
     Man versteht ihn, wenn man seine Bestandteile
     versteht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.025
+- $id: urn:tractatus:edition:german:de:4.025
   $type: Passage
   remark: urn:tractatus:remark:4.025
   number: "4.025"
@@ -2314,7 +2316,7 @@ passages:
     (Und das Wörterbuch übersetzt nicht nur
     Substantiva, sondern auch \mbox{Zeit-,} Eigenschafts- und
     Bindewörter etc.; und es behandelt sie alle gleich.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.026
+- $id: urn:tractatus:edition:german:de:4.026
   $type: Passage
   remark: urn:tractatus:remark:4.026
   number: "4.026"
@@ -2329,7 +2331,7 @@ passages:
     verstehen.
 
     Mit den Sätzen aber verständigen wir uns.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.027
+- $id: urn:tractatus:edition:german:de:4.027
   $type: Passage
   remark: urn:tractatus:remark:4.027
   number: "4.027"
@@ -2338,7 +2340,7 @@ passages:
   sourceTeX: |-
     Es liegt im Wesen des Satzes, dass er uns einen
     \Emph{neuen} Sinn mitteilen kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.03
+- $id: urn:tractatus:edition:german:de:4.03
   $type: Passage
   remark: urn:tractatus:remark:4.03
   number: "4.03"
@@ -2363,7 +2365,7 @@ passages:
 
     Der Satz sagt nur insoweit etwas aus, als er ein
     Bild ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.031
+- $id: urn:tractatus:edition:german:de:4.031
   $type: Passage
   remark: urn:tractatus:remark:4.031
   number: "4.031"
@@ -2379,7 +2381,7 @@ passages:
     Man kann geradezu sagen: statt, dieser Satz
     hat diesen und diesen Sinn; dieser Satz stellt diese
     und diese Sachlage dar.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0311
+- $id: urn:tractatus:edition:german:de:4.0311
   $type: Passage
   remark: urn:tractatus:remark:4.0311
   number: "4.0311"
@@ -2391,7 +2393,7 @@ passages:
     ein anderes Ding und untereinander sind sie
     verbunden, so stellt das Ganze---wie ein lebendes
     Bild---den Sachverhalt vor.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0312
+- $id: urn:tractatus:edition:german:de:4.0312
   $type: Passage
   remark: urn:tractatus:remark:4.0312
   number: "4.0312"
@@ -2409,7 +2411,7 @@ passages:
     Mein Grundgedanke ist, dass die \glqq{}logischen
     Konstanten\grqq{} nicht vertreten. Dass sich die \Emph{Logik}
     der Tatsachen nicht vertreten lässt.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.032
+- $id: urn:tractatus:edition:german:de:4.032
   $type: Passage
   remark: urn:tractatus:remark:4.032
   number: "4.032"
@@ -2426,7 +2428,7 @@ passages:
     denn sein Stamm ergibt mit einer anderen Endung
     und seine Endung mit einem anderen Stamm, einen
     anderen Sinn.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.04
+- $id: urn:tractatus:edition:german:de:4.04
   $type: Passage
   remark: urn:tractatus:remark:4.04
   number: "4.04"
@@ -2443,7 +2445,7 @@ passages:
     Die beiden müssen die gleiche logische (mathematische)
     Mannigfaltigkeit besitzen. (Vergleiche
     Hertz's Mechanik, über Dynamische Modelle.)}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.041
+- $id: urn:tractatus:edition:german:de:4.041
   $type: Passage
   remark: urn:tractatus:remark:4.041
   number: "4.041"
@@ -2454,7 +2456,7 @@ passages:
     Diese mathematische Mannigfaltigkeit kann
     man natürlich nicht selbst wieder abbilden. Aus
     ihr kann man beim Abbilden nicht heraus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0411
+- $id: urn:tractatus:edition:german:de:4.0411
   $type: Passage
   remark: urn:tractatus:remark:4.0411
   number: "4.0411"
@@ -2484,7 +2486,7 @@ passages:
     Alle diese Bezeichnungsweisen genügen nicht,
     weil sie nicht die notwendige mathematische
     Mannigfaltigkeit haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0412
+- $id: urn:tractatus:edition:german:de:4.0412
   $type: Passage
   remark: urn:tractatus:remark:4.0412
   number: "4.0412"
@@ -2497,14 +2499,14 @@ passages:
     Erklärung des Sehens der räumlichen Beziehungen
     durch die \glqq{}Raumbrille\grqq{} nicht, weil sie nicht die
     Mannigfaltigkeit dieser Beziehungen erklären kann.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.05
+- $id: urn:tractatus:edition:german:de:4.05
   $type: Passage
   remark: urn:tractatus:remark:4.05
   number: "4.05"
   locator: PropG:4.05
   text: Die Wirklichkeit wird mit dem Satz verglichen.
   sourceTeX: Die Wirklichkeit wird mit dem Satz verglichen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.06
+- $id: urn:tractatus:edition:german:de:4.06
   $type: Passage
   remark: urn:tractatus:remark:4.06
   number: "4.06"
@@ -2513,7 +2515,7 @@ passages:
   sourceTeX: |-
     Nur dadurch kann der Satz wahr oder falsch
     sein, indem er ein Bild der Wirklichkeit ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.061
+- $id: urn:tractatus:edition:german:de:4.061
   $type: Passage
   remark: urn:tractatus:remark:4.061
   number: "4.061"
@@ -2533,7 +2535,7 @@ passages:
     Man könnte dann \zumBeispiel\ sagen, dass \glqq{}$p$\grqq{} auf die
     wahre Art bezeichnet, was \glqq{}$\Not{p}$\grqq{} auf die falsche
     Art, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.062
+- $id: urn:tractatus:edition:german:de:4.062
   $type: Passage
   remark: urn:tractatus:remark:4.062
   number: "4.062"
@@ -2551,7 +2553,7 @@ passages:
     \glqq{}$p$\grqq{} $\Not{p}$ meinen, und es sich so verhält wie wir es
     meinen, so ist \glqq{}$p$\grqq{} in der neuen Auffassung wahr
     und nicht falsch.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0621
+- $id: urn:tractatus:edition:german:de:4.0621
   $type: Passage
   remark: urn:tractatus:remark:4.0621
   number: "4.0621"
@@ -2574,7 +2576,7 @@ passages:
     Die Sätze \glqq{}$p$\grqq{} und \glqq{}$\Not{p}$\grqq{} haben entgegengesetzten
     Sinn, aber es entspricht ihnen eine und
     dieselbe Wirklichkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.063
+- $id: urn:tractatus:edition:german:de:4.063
   $type: Passage
   remark: urn:tractatus:remark:4.063
   number: "4.063"
@@ -2618,7 +2620,7 @@ passages:
     \glqq{}ist wahr\grqq{} oder \glqq{}ist falsch\grqq{}---wie Frege glaubte---,
     sondern das, was \glqq{}wahr ist\grqq{} muss das Verbum
     schon enthalten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.064
+- $id: urn:tractatus:edition:german:de:4.064
   $type: Passage
   remark: urn:tractatus:remark:4.064
   number: "4.064"
@@ -2630,7 +2632,7 @@ passages:
     die Bejahung kann ihn ihm nicht geben, denn
     sie bejaht ja gerade den Sinn. Und dasselbe gilt
     von der Verneinung, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.0641
+- $id: urn:tractatus:edition:german:de:4.0641
   $type: Passage
   remark: urn:tractatus:remark:4.0641
   number: "4.0641"
@@ -2660,7 +2662,7 @@ passages:
     kann, zeigt schon, dass das, was verneint wird,
     schon ein Satz und nicht erst die Vorbereitung
     zu einem Satze ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1
+- $id: urn:tractatus:edition:german:de:4.1
   $type: Passage
   remark: urn:tractatus:remark:4.1
   number: "4.1"
@@ -2669,7 +2671,7 @@ passages:
   sourceTeX: |-
     Der Satz stellt das Bestehen und Nichtbestehen
     der Sachverhalte dar.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.11
+- $id: urn:tractatus:edition:german:de:4.11
   $type: Passage
   remark: urn:tractatus:remark:4.11
   number: "4.11"
@@ -2679,7 +2681,7 @@ passages:
     Die Gesamtheit der wahren Sätze ist die
     gesamte Naturwissenschaft (oder die Gesamtheit
     der Naturwissenschaften).
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.111
+- $id: urn:tractatus:edition:german:de:4.111
   $type: Passage
   remark: urn:tractatus:remark:4.111
   number: "4.111"
@@ -2695,7 +2697,7 @@ passages:
     % -----File: 076.png---
     was über oder unter, aber nicht neben den Naturwissenschaften
     steht.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.112
+- $id: urn:tractatus:edition:german:de:4.112
   $type: Passage
   remark: urn:tractatus:remark:4.112
   number: "4.112"
@@ -2727,7 +2729,7 @@ passages:
     Die Philosophie soll die Gedanken, die sonst,
     gleichsam, trübe und verschwommen sind, klar
     machen und scharf abgrenzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1121
+- $id: urn:tractatus:edition:german:de:4.1121
   $type: Passage
   remark: urn:tractatus:remark:4.1121
   number: "4.1121"
@@ -2752,7 +2754,7 @@ passages:
     meistens in unwesentliche psychologische Untersuchungen
     und eine analoge Gefahr gibt es auch
     bei meiner Methode.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1122
+- $id: urn:tractatus:edition:german:de:4.1122
   $type: Passage
   remark: urn:tractatus:remark:4.1122
   number: "4.1122"
@@ -2763,7 +2765,7 @@ passages:
     Die Darwinsche Theorie hat mit der Philosophie
     nicht mehr zu schaffen, als irgend eine andere
     Hypothese der Naturwissenschaft.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.113
+- $id: urn:tractatus:edition:german:de:4.113
   $type: Passage
   remark: urn:tractatus:remark:4.113
   number: "4.113"
@@ -2772,7 +2774,7 @@ passages:
   sourceTeX: |-
     Die Philosophie begrenzt das bestreitbare
     Gebiet der Naturwissenschaft.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.114
+- $id: urn:tractatus:edition:german:de:4.114
   $type: Passage
   remark: urn:tractatus:remark:4.114
   number: "4.114"
@@ -2787,7 +2789,7 @@ passages:
 
     Sie soll das Undenkbare von innen durch das
     Denkbare begrenzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.115
+- $id: urn:tractatus:edition:german:de:4.115
   $type: Passage
   remark: urn:tractatus:remark:4.115
   number: "4.115"
@@ -2796,7 +2798,7 @@ passages:
   sourceTeX: |-
     Sie wird das Unsagbare bedeuten, indem sie
     das Sagbare klar darstellt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.116
+- $id: urn:tractatus:edition:german:de:4.116
   $type: Passage
   remark: urn:tractatus:remark:4.116
   number: "4.116"
@@ -2808,7 +2810,7 @@ passages:
     % -----File: 078.png---
     kann klar gedacht werden. Alles was sich aussprechen
     lässt, lässt sich klar aussprechen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.12
+- $id: urn:tractatus:edition:german:de:4.12
   $type: Passage
   remark: urn:tractatus:remark:4.12
   number: "4.12"
@@ -2827,7 +2829,7 @@ passages:
     müssten wir uns mit dem Satze ausserhalb der
     Logik aufstellen können, das heisst ausserhalb der
     Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.121
+- $id: urn:tractatus:edition:german:de:4.121
   $type: Passage
   remark: urn:tractatus:remark:4.121
   number: "4.121"
@@ -2855,7 +2857,7 @@ passages:
     Der Satz \Emph{zeigt} die logische Form der Wirklichkeit.
 
     Er weist sie auf.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1211
+- $id: urn:tractatus:edition:german:de:4.1211
   $type: Passage
   remark: urn:tractatus:remark:4.1211
   number: "4.1211"
@@ -2873,7 +2875,7 @@ passages:
     Wenn zwei Sätze einander widersprechen, so
     zeigt dies ihre Struktur; ebenso, wenn einer aus
     dem anderen folgt. U.s.w.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1212
+- $id: urn:tractatus:edition:german:de:4.1212
   $type: Passage
   remark: urn:tractatus:remark:4.1212
   number: "4.1212"
@@ -2882,7 +2884,7 @@ passages:
   sourceTeX: |-
     Was gezeigt werden \Emph{kann}, \Emph{kann} nicht gesagt
     werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1213
+- $id: urn:tractatus:edition:german:de:4.1213
   $type: Passage
   remark: urn:tractatus:remark:4.1213
   number: "4.1213"
@@ -2894,7 +2896,7 @@ passages:
     im Besitze einer richtigen logischen Auffassung
     seien, wenn nur einmal alles in unserer Zeichensprache
     stimmt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.122
+- $id: urn:tractatus:edition:german:de:4.122
   $type: Passage
   remark: urn:tractatus:remark:4.122
   number: "4.122"
@@ -2930,7 +2932,7 @@ passages:
     behauptet werden, sondern es zeigt sich in den
     Sätzen, welche jene Sachverhalte darstellen und
     von jenen Gegenständen handeln.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1221
+- $id: urn:tractatus:edition:german:de:4.1221
   $type: Passage
   remark: urn:tractatus:remark:4.1221
   number: "4.1221"
@@ -2942,7 +2944,7 @@ passages:
     wir auch einen Zug dieser Tatsache nennen. (In
     dem Sinn, in welchem wir etwa von Gesichtszügen
     sprechen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.123
+- $id: urn:tractatus:edition:german:de:4.123
   $type: Passage
   remark: urn:tractatus:remark:4.123
   number: "4.123"
@@ -2965,7 +2967,7 @@ passages:
     (Hier entspricht dem schwankenden Gebrauch
     der Worte \glqq{}Eigenschaft\grqq{} und \glqq{}Relation\grqq{} der
     schwankende Gebrauch des Wortes \glqq{}Gegenstand\grqq{}.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.124
+- $id: urn:tractatus:edition:german:de:4.124
   $type: Passage
   remark: urn:tractatus:remark:4.124
   number: "4.124"
@@ -2984,7 +2986,7 @@ passages:
     Es wäre ebenso unsinnig, dem Satze eine
     formale Eigenschaft zuzusprechen, als sie ihm
     abzusprechen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1241
+- $id: urn:tractatus:edition:german:de:4.1241
   $type: Passage
   remark: urn:tractatus:remark:4.1241
   number: "4.1241"
@@ -2998,7 +3000,7 @@ passages:
     die andere aber jene Eigenschaft; denn dies setzt
     voraus, dass es einen Sinn habe, beide Eigenschaften
     von beiden Formen auszusagen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.125
+- $id: urn:tractatus:edition:german:de:4.125
   $type: Passage
   remark: urn:tractatus:remark:4.125
   number: "4.125"
@@ -3011,7 +3013,7 @@ passages:
     möglichen Sachlagen drückt sich sprachlich durch
     eine interne Relation zwischen den sie darstellenden
     Sätzen aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1251
+- $id: urn:tractatus:edition:german:de:4.1251
   $type: Passage
   remark: urn:tractatus:remark:4.1251
   number: "4.1251"
@@ -3020,7 +3022,7 @@ passages:
   sourceTeX: |-
     Hier erledigt sich nun die Streitfrage \glqq{}ob alle
     Relationen intern oder extern\grqq{} seien.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1252
+- $id: urn:tractatus:edition:german:de:4.1252
   $type: Passage
   remark: urn:tractatus:remark:4.1252
   number: "4.1252"
@@ -3047,7 +3049,7 @@ passages:
 
     (Steht $b$ in einer dieser Beziehungen zu $a$, so
     nenne ich $b$ einen Nachfolger von $a$.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.126
+- $id: urn:tractatus:edition:german:de:4.126
   $type: Passage
   remark: urn:tractatus:remark:4.126
   number: "4.126"
@@ -3102,7 +3104,7 @@ passages:
     Der Ausdruck des formalen Begriffes also, eine
     Satzvariable, in welcher nur dieser charakteristische
     Zug konstant ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.127
+- $id: urn:tractatus:edition:german:de:4.127
   $type: Passage
   remark: urn:tractatus:remark:4.127
   number: "4.127"
@@ -3113,7 +3115,7 @@ passages:
     Die Satzvariable bezeichnet den formalen
     Begriff und ihre Werte die Gegenstände, welche
     unter diesen Begriff fallen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1271
+- $id: urn:tractatus:edition:german:de:4.1271
   $type: Passage
   remark: urn:tractatus:remark:4.1271
   number: "4.1271"
@@ -3131,7 +3133,7 @@ passages:
     \enlargethispage{-4pt} % force a line to the next page
     formale Eigenschaft dieser Werte aufgefasst werden
     kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1272
+- $id: urn:tractatus:edition:german:de:4.1272
   $type: Passage
   remark: urn:tractatus:remark:4.1272
   number: "4.1272"
@@ -3195,7 +3197,7 @@ passages:
     % -----File: 086.png---
     eine 1\grqq{}, als es unsinnig wäre, zu sagen: $2 + 2$ ist
     um 3 Uhr gleich 4.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.12721
+- $id: urn:tractatus:edition:german:de:4.12721
   $type: Passage
   remark: urn:tractatus:remark:4.12721
   number: "4.12721"
@@ -3213,7 +3215,7 @@ passages:
     der Funktion, und auch spezielle Funktionen (wie
     Russell) als Grundbegriffe einführen; oder den
     Begriff der Zahl und bestimmte Zahlen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1273
+- $id: urn:tractatus:edition:german:de:4.1273
   $type: Passage
   remark: urn:tractatus:remark:4.1273
   number: "4.1273"
@@ -3241,7 +3243,7 @@ passages:
     angeben und die allgemeine Form der Operation,
     welche das folgende Glied aus dem vorhergehenden
     Satz erzeugt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.1274
+- $id: urn:tractatus:edition:german:de:4.1274
   $type: Passage
   remark: urn:tractatus:remark:4.1274
   number: "4.1274"
@@ -3257,7 +3259,7 @@ passages:
 
     (Man kann also \zumBeispiel\ nicht fragen: \glqq{}Gibt es
     unanalysierbare Sub\-jekt-Prä\-di\-kat\-sät\-ze?\grqq{})
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.128
+- $id: urn:tractatus:edition:german:de:4.128
   $type: Passage
   remark: urn:tractatus:remark:4.128
   number: "4.128"
@@ -3272,7 +3274,7 @@ passages:
     Darum gibt es in der Logik keine ausgezeichneten
     Zahlen und darum gibt es keinen philosophischen
     Monismus oder Dualismus, etc.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.2
+- $id: urn:tractatus:edition:german:de:4.2
   $type: Passage
   remark: urn:tractatus:remark:4.2
   number: "4.2"
@@ -3285,7 +3287,7 @@ passages:
     % -----File: 088.png---
     des Bestehens und Nichtbestehens der
     Sachverhalte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.21
+- $id: urn:tractatus:edition:german:de:4.21
   $type: Passage
   remark: urn:tractatus:remark:4.21
   number: "4.21"
@@ -3294,7 +3296,7 @@ passages:
   sourceTeX: |-
     Der einfachste Satz, der Elementarsatz, behauptet
     das Bestehen eines Sachverhaltes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.211
+- $id: urn:tractatus:edition:german:de:4.211
   $type: Passage
   remark: urn:tractatus:remark:4.211
   number: "4.211"
@@ -3305,7 +3307,7 @@ passages:
     Ein Zeichen des Elementarsatzes ist es, dass
     kein Elementarsatz mit ihm in Widerspruch stehen
     kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.22
+- $id: urn:tractatus:edition:german:de:4.22
   $type: Passage
   remark: urn:tractatus:remark:4.22
   number: "4.22"
@@ -3314,7 +3316,7 @@ passages:
   sourceTeX: |-
     Der Elementarsatz besteht aus Namen. Er ist
     ein Zusammenhang, eine Verkettung, von Namen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.221
+- $id: urn:tractatus:edition:german:de:4.221
   $type: Passage
   remark: urn:tractatus:remark:4.221
   number: "4.221"
@@ -3330,7 +3332,7 @@ passages:
 
     Es frägt sich hier, wie kommt der Satzverband
     zustande.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.2211
+- $id: urn:tractatus:edition:german:de:4.2211
   $type: Passage
   remark: urn:tractatus:remark:4.2211
   number: "4.2211"
@@ -3345,7 +3347,7 @@ passages:
     vielen Gegenständen zusammengesetzt ist,
     auch dann müsste es Gegenstände und Sachverhalte
     geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.23
+- $id: urn:tractatus:edition:german:de:4.23
   $type: Passage
   remark: urn:tractatus:remark:4.23
   number: "4.23"
@@ -3354,7 +3356,7 @@ passages:
   sourceTeX: |-
     Der Name kommt im Satz nur im Zusammenhange
     des Elementarsatzes vor.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.24
+- $id: urn:tractatus:edition:german:de:4.24
   $type: Passage
   remark: urn:tractatus:remark:4.24
   number: "4.24"
@@ -3375,7 +3377,7 @@ passages:
 
     Oder ich deute ihn durch die Buchstaben $p$, $q$,
     $r$ an.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.241
+- $id: urn:tractatus:edition:german:de:4.241
   $type: Passage
   remark: urn:tractatus:remark:4.241
   number: "4.241"
@@ -3401,7 +3403,7 @@ passages:
     % -----File: 090.png---
     der Form \glqq{}$a = b$ Def.\grqq{}. Die Definition ist eine
     Zeichenregel.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.242
+- $id: urn:tractatus:edition:german:de:4.242
   $type: Passage
   remark: urn:tractatus:remark:4.242
   number: "4.242"
@@ -3412,7 +3414,7 @@ passages:
     Ausdrücke von der Form \glqq{}$a = b$\grqq{} sind also nur
     Behelfe der Darstellung; sie sagen nichts über die
     Bedeutung der Zeichen \glqq{}$a$\grqq{}, \glqq{}$b$\grqq{} aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.243
+- $id: urn:tractatus:edition:german:de:4.243
   $type: Passage
   remark: urn:tractatus:remark:4.243
   number: "4.243"
@@ -3440,7 +3442,7 @@ passages:
     Ausdrücke wie \glqq{}$a = a$\grqq{}, oder von diesen abgeleitete,
     sind weder Elementarsätze, noch sonst sinnvolle
     Zeichen. (Dies wird sich später zeigen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.25
+- $id: urn:tractatus:edition:german:de:4.25
   $type: Passage
   remark: urn:tractatus:remark:4.25
   number: "4.25"
@@ -3451,7 +3453,7 @@ passages:
     Ist der Elementarsatz wahr, so besteht der
     Sachverhalt; ist der Elementarsatz falsch, so besteht
     der Sachverhalt nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.26
+- $id: urn:tractatus:edition:german:de:4.26
   $type: Passage
   remark: urn:tractatus:remark:4.26
   number: "4.26"
@@ -3465,7 +3467,7 @@ passages:
     vollständig beschrieben durch die Angaben aller
     Elementarsätze plus der Angabe, welche von ihnen
     wahr und welche falsch sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.27
+- $id: urn:tractatus:edition:german:de:4.27
   $type: Passage
   remark: urn:tractatus:remark:4.27
   number: "4.27"
@@ -3481,7 +3483,7 @@ passages:
 
     Es können alle Kombinationen der Sachverhalte
     bestehen, die andern nicht bestehen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.28
+- $id: urn:tractatus:edition:german:de:4.28
   $type: Passage
   remark: urn:tractatus:remark:4.28
   number: "4.28"
@@ -3492,7 +3494,7 @@ passages:
     Diesen Kombinationen entsprechen ebenso viele
     Möglichkeiten der Wahr\-heit---und Falschheit---von
     $n$ Elementarsätzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.3
+- $id: urn:tractatus:edition:german:de:4.3
   $type: Passage
   remark: urn:tractatus:remark:4.3
   number: "4.3"
@@ -3503,7 +3505,7 @@ passages:
     Die Wahrheitsmöglichkeiten der Elementarsätze
     bedeuten die Möglichkeiten des Bestehens und
     Nichtbestehens der Sachverhalte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.31
+- $id: urn:tractatus:edition:german:de:4.31
   $type: Passage
   remark: urn:tractatus:remark:4.31
   number: "4.31"
@@ -3590,7 +3592,7 @@ passages:
     \hline
     \end{tabular}
     \end{center}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.4
+- $id: urn:tractatus:edition:german:de:4.4
   $type: Passage
   remark: urn:tractatus:remark:4.4
   number: "4.4"
@@ -3601,7 +3603,7 @@ passages:
     Der Satz ist der Ausdruck der Übereinstimmung
     und Nichtübereinstimmung mit den Wahrheitsmöglichkeiten
     der Elementarsätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.41
+- $id: urn:tractatus:edition:german:de:4.41
   $type: Passage
   remark: urn:tractatus:remark:4.41
   number: "4.41"
@@ -3612,7 +3614,7 @@ passages:
     Die Wahrheitsmöglichkeiten der Elementarsätze
     sind die Bedingungen der Wahrheit und Falschheit
     der Sätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.411
+- $id: urn:tractatus:edition:german:de:4.411
   $type: Passage
   remark: urn:tractatus:remark:4.411
   number: "4.411"
@@ -3627,7 +3629,7 @@ passages:
     aller anderen Satzarten grundlegend ist. Ja, das
     Verständnis der allgemeinen Sätze hängt \Emph{fühlbar}
     von dem der Elementarsätze ab.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.42
+- $id: urn:tractatus:edition:german:de:4.42
   $type: Passage
   remark: urn:tractatus:remark:4.42
   number: "4.42"
@@ -3639,7 +3641,7 @@ passages:
     eines Satzes mit den Wahrheitsmöglichkeiten
     von $n$ Elementarsätzen gibt es
     $\sum\limits_{\kappa = 0}^{K_n}\binom{K_n}{\kappa} = L_{n}$ Möglichkeiten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.43
+- $id: urn:tractatus:edition:german:de:4.43
   $type: Passage
   remark: urn:tractatus:remark:4.43
   number: "4.43"
@@ -3657,7 +3659,7 @@ passages:
 
     Das Fehlen dieses Abzeichens bedeutet die
     Nichtübereinstimmung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.431
+- $id: urn:tractatus:edition:german:de:4.431
   $type: Passage
   remark: urn:tractatus:remark:4.431
   number: "4.431"
@@ -3683,7 +3685,7 @@ passages:
     wirklich Gegenstände und die Argumente in $\Not{p}$
     etc.\ dann wäre nach Frege's Bestimmung der Sinn
     von \glqq{}$\Not{p}$\grqq{} keineswegs bestimmt.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.44
+- $id: urn:tractatus:edition:german:de:4.44
   $type: Passage
   remark: urn:tractatus:remark:4.44
   number: "4.44"
@@ -3694,7 +3696,7 @@ passages:
     Das Zeichen, welches durch die Zuordnung
     jener Abzeichen \glqq{}W\grqq{} und der Wahrheitsmöglichkeiten
     entsteht, ist ein Satzzeichen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.441
+- $id: urn:tractatus:edition:german:de:4.441
   $type: Passage
   remark: urn:tractatus:remark:4.441
   number: "4.441"
@@ -3712,7 +3714,7 @@ passages:
 
     Analoges gilt natürlich für alle Zeichen, die dasselbe
     ausdrücken wie die Schemata der \glqq{}W\grqq{} und \glqq{}F\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.442
+- $id: urn:tractatus:edition:german:de:4.442
   $type: Passage
   remark: urn:tractatus:remark:4.442
   number: "4.442"
@@ -3778,7 +3780,7 @@ passages:
     (Die Anzahl der Stellen in der linken Klammer
     ist durch die Anzahl der Glieder in der rechten
     bestimmt.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.45
+- $id: urn:tractatus:edition:german:de:4.45
   $type: Passage
   remark: urn:tractatus:remark:4.45
   number: "4.45"
@@ -3796,7 +3798,7 @@ passages:
     welche zu den Wahrheitsmöglichkeiten einer
     Anzahl von Elementarsätzen gehören, lassen sich
     in eine Reihe ordnen.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.46
+- $id: urn:tractatus:edition:german:de:4.46
   $type: Passage
   remark: urn:tractatus:remark:4.46
   number: "4.46"
@@ -3824,7 +3826,7 @@ passages:
 
     Im ersten Fall nennen wir den Satz eine
     Tautologie, im zweiten Fall eine Kontradiktion.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.461
+- $id: urn:tractatus:edition:german:de:4.461
   $type: Passage
   remark: urn:tractatus:remark:4.461
   number: "4.461"
@@ -3856,7 +3858,7 @@ passages:
 
     (Ich weiss \zumBeispiel\ nichts über das Wetter, wenn
     ich weiss, dass es regnet oder nicht regnet.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.4611
+- $id: urn:tractatus:edition:german:de:4.4611
   $type: Passage
   remark: urn:tractatus:remark:4.4611
   number: "4.4611"
@@ -3868,7 +3870,7 @@ passages:
     unsinnig; sie gehören zum Symbolismus, und
     zwar ähnlich wie die \glqq{}0\grqq{} zum Symbolismus der
     Arithmetik.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.462
+- $id: urn:tractatus:edition:german:de:4.462
   $type: Passage
   remark: urn:tractatus:remark:4.462
   number: "4.462"
@@ -3887,7 +3889,7 @@ passages:
     Übereinstimmung mit der Welt---die darstellenden
     Beziehungen---einander auf, so dass sie in keiner
     darstellenden Beziehung zur Wirklichkeit steht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.463
+- $id: urn:tractatus:edition:german:de:4.463
   $type: Passage
   remark: urn:tractatus:remark:4.463
   number: "4.463"
@@ -3914,7 +3916,7 @@ passages:
     erfüllt den ganzen logischen Raum und lässt
     der Wirklichkeit keinen Punkt. Keine von beiden
     kann daher die Wirklichkeit irgendwie bestimmen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.464
+- $id: urn:tractatus:edition:german:de:4.464
   $type: Passage
   remark: urn:tractatus:remark:4.464
   number: "4.464"
@@ -3930,7 +3932,7 @@ passages:
     (Gewiss, möglich, unmöglich: Hier haben wir
     das Anzeichen jener Gradation, die wir in der
     Wahrscheinlichkeitslehre brauchen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.465
+- $id: urn:tractatus:edition:german:de:4.465
   $type: Passage
   remark: urn:tractatus:remark:4.465
   number: "4.465"
@@ -3945,7 +3947,7 @@ passages:
     jenes Produkt identisch mit dem Satz. Denn man
     kann das Wesentliche des Symbols nicht ändern,
     ohne seinen Sinn zu ändern.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.466
+- $id: urn:tractatus:edition:german:de:4.466
   $type: Passage
   remark: urn:tractatus:remark:4.466
   number: "4.466"
@@ -3975,7 +3977,7 @@ passages:
 
     Tautologie und Kontradiktion sind die Grenzfälle
     der Zeichenverbindung, nämlich ihre Auflösung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.4661
+- $id: urn:tractatus:edition:german:de:4.4661
   $type: Passage
   remark: urn:tractatus:remark:4.4661
   number: "4.4661"
@@ -3989,7 +3991,7 @@ passages:
     \dasHeiszt\ sie stehen in Beziehungen zu einander,
     aber diese Beziehungen sind bedeutungslos, dem
     \Emph{Symbol} unwesentlich.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.5
+- $id: urn:tractatus:edition:german:de:4.5
   $type: Passage
   remark: urn:tractatus:remark:4.5
   number: "4.5"
@@ -4022,7 +4024,7 @@ passages:
     % -----File: 102.png---
     können. Die allgemeine Form des
     Satzes ist: Es verhält sich so und so.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.51
+- $id: urn:tractatus:edition:german:de:4.51
   $type: Passage
   remark: urn:tractatus:remark:4.51
   number: "4.51"
@@ -4034,7 +4036,7 @@ passages:
     gegeben: Dann lässt sich einfach fragen: welche
     Sätze kann ich aus ihnen bilden. Und das sind
     \Emph{alle} Sätze und \Emph{so} sind sie begrenzt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.52
+- $id: urn:tractatus:edition:german:de:4.52
   $type: Passage
   remark: urn:tractatus:remark:4.52
   number: "4.52"
@@ -4048,14 +4050,14 @@ passages:
     dass es die \Emph{Gesamtheit aller} ist). (So könnte
     man in gewissem Sinne sagen, dass \Emph{alle} Sätze
     Verallgemeinerungen der Elementarsätze sind.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:4.53
+- $id: urn:tractatus:edition:german:de:4.53
   $type: Passage
   remark: urn:tractatus:remark:4.53
   number: "4.53"
   locator: PropG:4.53
   text: Die allgemeine Satzform ist eine Variable.
   sourceTeX: Die allgemeine Satzform ist eine Variable.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5
+- $id: urn:tractatus:edition:german:de:5
   $type: Passage
   remark: urn:tractatus:remark:5
   number: "5"
@@ -4069,7 +4071,7 @@ passages:
 
     (Der Elementarsatz ist eine Wahrheitsfunktion
     seiner selbst.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.01
+- $id: urn:tractatus:edition:german:de:5.01
   $type: Passage
   remark: urn:tractatus:remark:5.01
   number: "5.01"
@@ -4078,7 +4080,7 @@ passages:
   sourceTeX: |-
     Die Elementarsätze sind die Wahrheitsargumente
     des Satzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.02
+- $id: urn:tractatus:edition:german:de:5.02
   $type: Passage
   remark: urn:tractatus:remark:5.02
   number: "5.02"
@@ -4116,7 +4118,7 @@ passages:
     zugrunde. Für Frege waren die Sätze der Logik
     Namen, und deren Argumente die Indices dieser
     Namen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1
+- $id: urn:tractatus:edition:german:de:5.1
   $type: Passage
   remark: urn:tractatus:remark:5.1
   number: "5.1"
@@ -4130,7 +4132,7 @@ passages:
     ordnen.
 
     Das ist die Grundlage der Wahrscheinlichkeitslehre.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.101
+- $id: urn:tractatus:edition:german:de:5.101
   $type: Passage
   remark: urn:tractatus:remark:5.101
   number: "5.101"
@@ -4190,7 +4192,7 @@ passages:
     Wahrheitsargumente, welche den Satz bewahrheiten,
     will ich seine \Emph{Wahrheitsgründe}
     nennen.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.11
+- $id: urn:tractatus:edition:german:de:5.11
   $type: Passage
   remark: urn:tractatus:remark:5.11
   number: "5.11"
@@ -4203,7 +4205,7 @@ passages:
     eines bestimmten Satzes, so sagen
     wir, die Wahrheit dieses Satzes folge aus der
     Wahrheit jener Sätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.12
+- $id: urn:tractatus:edition:german:de:5.12
   $type: Passage
   remark: urn:tractatus:remark:5.12
   number: "5.12"
@@ -4215,7 +4217,7 @@ passages:
     \glqq{}$p$\grqq{} aus der Wahrheit eines anderen \glqq{}$q$\grqq{}, wenn
     alle Wahrheitsgründe des zweiten Wahrheitsgründe
     des ersten sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.121
+- $id: urn:tractatus:edition:german:de:5.121
   $type: Passage
   remark: urn:tractatus:remark:5.121
   number: "5.121"
@@ -4224,7 +4226,7 @@ passages:
   sourceTeX: |-
     Die Wahrheitsgründe des einen sind in denen
     des anderen enthalten; $p$ folgt aus $q$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.122
+- $id: urn:tractatus:edition:german:de:5.122
   $type: Passage
   remark: urn:tractatus:remark:5.122
   number: "5.122"
@@ -4233,7 +4235,7 @@ passages:
   sourceTeX: |-
     Folgt $p$ aus $q$, so ist der Sinn von \glqq{}$p$\grqq{} im
     Sinne von \glqq{}$q$\grqq{} enthalten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.123
+- $id: urn:tractatus:edition:german:de:5.123
   $type: Passage
   remark: urn:tractatus:remark:5.123
   number: "5.123"
@@ -4248,7 +4250,7 @@ passages:
     stimmen. Und ähnlich könnte er keine Welt
     schaffen, worin der Satz \glqq{}$p$\grqq{} wahr ist, ohne seine
     sämtlichen Gegenstände zu schaffen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.124
+- $id: urn:tractatus:edition:german:de:5.124
   $type: Passage
   remark: urn:tractatus:remark:5.124
   number: "5.124"
@@ -4257,7 +4259,7 @@ passages:
   sourceTeX: |-
     Der Satz bejaht jeden Satz der aus ihm
     folgt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1241
+- $id: urn:tractatus:edition:german:de:5.1241
   $type: Passage
   remark: urn:tractatus:remark:5.1241
   number: "5.1241"
@@ -4279,7 +4281,7 @@ passages:
 
     Jeder Satz der einem anderen widerspricht,
     verneint ihn.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.13
+- $id: urn:tractatus:edition:german:de:5.13
   $type: Passage
   remark: urn:tractatus:remark:5.13
   number: "5.13"
@@ -4290,7 +4292,7 @@ passages:
     Dass die Wahrheit eines Satzes aus der Wahrheit
     anderer Sätze folgt, ersehen wir aus der
     Struktur der Sätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.131
+- $id: urn:tractatus:edition:german:de:5.131
   $type: Passage
   remark: urn:tractatus:remark:5.131
   number: "5.131"
@@ -4308,7 +4310,7 @@ passages:
     sie in einem Satze miteinander verbinden, sondern
     diese Beziehungen sind intern und bestehen, sobald,
     und dadurch dass, jene Sätze bestehen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1311
+- $id: urn:tractatus:edition:german:de:5.1311
   $type: Passage
   remark: urn:tractatus:remark:5.1311
   number: "5.1311"
@@ -4333,7 +4335,7 @@ passages:
     (Dass man aus $(x) \DotOp fx$ auf $fa$ schliessen kann,
     das zeigt, dass die Allgemeinheit auch im Symbol
     \glqq{}$(x) \DotOp fx$\grqq{} vorhanden ist.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.132
+- $id: urn:tractatus:edition:german:de:5.132
   $type: Passage
   remark: urn:tractatus:remark:5.132
   number: "5.132"
@@ -4359,14 +4361,14 @@ passages:
     \glqq{}Schlussgesetze\grqq{}, welche---wie bei Frege und
     Russell---die Schlüsse rechtfertigen sollen, sind
     sinnlos, und wären überflüssig.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.133
+- $id: urn:tractatus:edition:german:de:5.133
   $type: Passage
   remark: urn:tractatus:remark:5.133
   number: "5.133"
   locator: PropG:5.133
   text: Alles Folgern geschieht a priori.
   sourceTeX: Alles Folgern geschieht a priori.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.134
+- $id: urn:tractatus:edition:german:de:5.134
   $type: Passage
   remark: urn:tractatus:remark:5.134
   number: "5.134"
@@ -4375,7 +4377,7 @@ passages:
   sourceTeX: |-
     Aus einem Elementarsatz lässt sich kein anderer
     folgern.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.135
+- $id: urn:tractatus:edition:german:de:5.135
   $type: Passage
   remark: urn:tractatus:remark:5.135
   number: "5.135"
@@ -4386,7 +4388,7 @@ passages:
     Auf keine Weise kann aus dem Bestehen irgend
     einer Sachlage auf das Bestehen einer, von ihr gänzlich
     verschiedenen Sachlage geschlossen werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.136
+- $id: urn:tractatus:edition:german:de:5.136
   $type: Passage
   remark: urn:tractatus:remark:5.136
   number: "5.136"
@@ -4395,7 +4397,7 @@ passages:
   sourceTeX: |-
     Einen Kausalnexus, der einen solchen Schluss
     rechtfertigte, gibt es nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1361
+- $id: urn:tractatus:edition:german:de:5.1361
   $type: Passage
   remark: urn:tractatus:remark:5.1361
   number: "5.1361"
@@ -4409,7 +4411,7 @@ passages:
     aus den gegenwärtigen erschliessen.
 
     Der Glaube an den Kausalnexus ist der \Emph{Aberglaube}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1362
+- $id: urn:tractatus:edition:german:de:5.1362
   $type: Passage
   remark: urn:tractatus:remark:5.1362
   number: "5.1362"
@@ -4429,7 +4431,7 @@ passages:
 
     (\glqq{}A weiss, dass $p$ der Fall ist\grqq{} ist sinnlos, wenn
     $p$ eine Tautologie ist.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1363
+- $id: urn:tractatus:edition:german:de:5.1363
   $type: Passage
   remark: urn:tractatus:remark:5.1363
   number: "5.1363"
@@ -4441,7 +4443,7 @@ passages:
     nicht \Emph{folgt}, dass er wahr ist, so ist das Einleuchten
     auch keine Rechtfertigung für unseren
     Glauben an seine Wahrheit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.14
+- $id: urn:tractatus:edition:german:de:5.14
   $type: Passage
   remark: urn:tractatus:remark:5.14
   number: "5.14"
@@ -4450,7 +4452,7 @@ passages:
   sourceTeX: |-
     Folgt ein Satz aus einem anderen, so sagt
     dieser mehr als jener, jener weniger als dieser.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.141
+- $id: urn:tractatus:edition:german:de:5.141
   $type: Passage
   remark: urn:tractatus:remark:5.141
   number: "5.141"
@@ -4459,7 +4461,7 @@ passages:
   sourceTeX: |-
     Folgt $p$ aus $q$ und $q$ aus $p$, so sind sie ein und
     derselbe Satz.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.142
+- $id: urn:tractatus:edition:german:de:5.142
   $type: Passage
   remark: urn:tractatus:remark:5.142
   number: "5.142"
@@ -4468,7 +4470,7 @@ passages:
   sourceTeX: |-
     Die Tautologie folgt aus allen Sätzen: sie sagt
     Nichts.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.143
+- $id: urn:tractatus:edition:german:de:5.143
   $type: Passage
   remark: urn:tractatus:remark:5.143
   number: "5.143"
@@ -4490,7 +4492,7 @@ passages:
 
     Die Kontradiktion ist die äussere Grenze der
     Sätze, die Tautologie ihr substanzloser Mittelpunkt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.15
+- $id: urn:tractatus:edition:german:de:5.15
   $type: Passage
   remark: urn:tractatus:remark:5.15
   number: "5.15"
@@ -4505,7 +4507,7 @@ passages:
     von \glqq{}$r$\grqq{} sind, dann nennen wir das Verhältnis: $W_{rs} :
     W_{r}$ das Mass der \Emph{Wahrscheinlichkeit}, welche
     der Satz \glqq{}$r$\grqq{} dem Satz \glqq{}$s$\grqq{} gibt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.151
+- $id: urn:tractatus:edition:german:de:5.151
   $type: Passage
   remark: urn:tractatus:remark:5.151
   number: "5.151"
@@ -4520,7 +4522,7 @@ passages:
     Kolonnen mit \glqq{}$W$\grqq{} des Satzes $r$ stehen. Der Satz
     $r$ gibt dann dem Satze $s$ die Wahrscheinlichkeit:
     $W_{rs} : W_{r}$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.1511
+- $id: urn:tractatus:edition:german:de:5.1511
   $type: Passage
   remark: urn:tractatus:remark:5.1511
   number: "5.1511"
@@ -4529,7 +4531,7 @@ passages:
   sourceTeX: |-
     Es gibt keinen besonderen Gegenstand, der den
     Wahrscheinlichkeitssätzen eigen wäre.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.152
+- $id: urn:tractatus:edition:german:de:5.152
   $type: Passage
   remark: urn:tractatus:remark:5.152
   number: "5.152"
@@ -4556,7 +4558,7 @@ passages:
     Wahrscheinlichkeit.
 
     (Anwendung auf Tautologie und Kontradiktion.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.153
+- $id: urn:tractatus:edition:german:de:5.153
   $type: Passage
   remark: urn:tractatus:remark:5.153
   number: "5.153"
@@ -4568,7 +4570,7 @@ passages:
     % -----File: 112.png---
     unwahrscheinlich. Ein Ereignis trifft ein, oder
     es trifft nicht ein, ein Mittelding gibt es nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.154
+- $id: urn:tractatus:edition:german:de:5.154
   $type: Passage
   remark: urn:tractatus:remark:5.154
   number: "5.154"
@@ -4606,7 +4608,7 @@ passages:
     Was ich durch den Versuch bestätige ist, dass
     das Eintreffen der beiden Ereignisse von den Umständen,
     die ich nicht näher kenne, unabhängig ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.155
+- $id: urn:tractatus:edition:german:de:5.155
   $type: Passage
   remark: urn:tractatus:remark:5.155
   number: "5.155"
@@ -4618,7 +4620,7 @@ passages:
     Die Umstände---die ich sonst nicht weiter kenne---geben
     dem Eintreffen eines bestimmten Ereignisses
     den und den Grad der Wahrscheinlichkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.156
+- $id: urn:tractatus:edition:german:de:5.156
   $type: Passage
   remark: urn:tractatus:remark:5.156
   number: "5.156"
@@ -4649,7 +4651,7 @@ passages:
 
     Der Wahrscheinlichkeitssatz ist gleichsam ein
     Auszug aus anderen Sätzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.2
+- $id: urn:tractatus:edition:german:de:5.2
   $type: Passage
   remark: urn:tractatus:remark:5.2
   number: "5.2"
@@ -4658,7 +4660,7 @@ passages:
   sourceTeX: |-
     Die Strukturen der Sätze stehen in internen
     Beziehungen zu einander.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.21
+- $id: urn:tractatus:edition:german:de:5.21
   $type: Passage
   remark: urn:tractatus:remark:5.21
   number: "5.21"
@@ -4672,7 +4674,7 @@ passages:
     dass wir einen Satz als Resultat einer Operation
     darstellen, die ihn aus anderen Sätzen (den Basen
     der Operation) hervorbringt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.22
+- $id: urn:tractatus:edition:german:de:5.22
   $type: Passage
   remark: urn:tractatus:remark:5.22
   number: "5.22"
@@ -4683,7 +4685,7 @@ passages:
     Die Operation ist der Ausdruck einer Beziehung
     zwischen den Strukturen ihres Resultats und ihrer
     Basen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.23
+- $id: urn:tractatus:edition:german:de:5.23
   $type: Passage
   remark: urn:tractatus:remark:5.23
   number: "5.23"
@@ -4692,7 +4694,7 @@ passages:
   sourceTeX: |-
     Die Operation ist das, was mit dem einen Satz
     geschehen muss, um aus ihm den anderen zu machen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.231
+- $id: urn:tractatus:edition:german:de:5.231
   $type: Passage
   remark: urn:tractatus:remark:5.231
   number: "5.231"
@@ -4703,7 +4705,7 @@ passages:
     Und das wird natürlich von ihren formalen
     Eigenschaften, von der internen Ähnlichkeit ihrer
     Formen abhängen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.232
+- $id: urn:tractatus:edition:german:de:5.232
   $type: Passage
   remark: urn:tractatus:remark:5.232
   number: "5.232"
@@ -4714,7 +4716,7 @@ passages:
     Die interne Relation, die eine Reihe ordnet, ist
     äquivalent mit der Operation, durch welche ein
     Glied aus dem anderen entsteht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.233
+- $id: urn:tractatus:edition:german:de:5.233
   $type: Passage
   remark: urn:tractatus:remark:5.233
   number: "5.233"
@@ -4726,7 +4728,7 @@ passages:
     Satz auf logisch bedeutungsvolle Weise aus einem
     anderen entsteht. Also dort, wo die logische
     Konstruktion des Satzes anfängt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.234
+- $id: urn:tractatus:edition:german:de:5.234
   $type: Passage
   remark: urn:tractatus:remark:5.234
   number: "5.234"
@@ -4738,7 +4740,7 @@ passages:
     sind Resultate von Operationen, die die Elementarsätze
     als Basen haben. (Ich nenne diese Operationen
     Wahrheitsoperationen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.2341
+- $id: urn:tractatus:edition:german:de:5.2341
   $type: Passage
   remark: urn:tractatus:remark:5.2341
   number: "5.2341"
@@ -4757,7 +4759,7 @@ passages:
     etc., etc.\ sind Operationen.
 
     (Die Verneinung verkehrt den Sinn des Satzes.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.24
+- $id: urn:tractatus:edition:german:de:5.24
   $type: Passage
   remark: urn:tractatus:remark:5.24
   number: "5.24"
@@ -4778,7 +4780,7 @@ passages:
     (Und das Gemeinsame zwischen den Basen
     und dem Resultat der Operation sind eben die
     Basen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.241
+- $id: urn:tractatus:edition:german:de:5.241
   $type: Passage
   remark: urn:tractatus:remark:5.241
   number: "5.241"
@@ -4787,7 +4789,7 @@ passages:
   sourceTeX: |-
     Die Operation kennzeichnet keine Form, sondern
     nur den Unterschied der Formen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.242
+- $id: urn:tractatus:edition:german:de:5.242
   $type: Passage
   remark: urn:tractatus:remark:5.242
   number: "5.242"
@@ -4801,7 +4803,7 @@ passages:
     ausgedrückt sein, dass \glqq{}$p$\grqq{}, \glqq{}$q$\grqq{}, \glqq{}$r$\grqq{}, etc.\ Variable
     sind, die gewisse formale Relationen allgemein
     zum Ausdruck bringen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.25
+- $id: urn:tractatus:edition:german:de:5.25
   $type: Passage
   remark: urn:tractatus:remark:5.25
   number: "5.25"
@@ -4822,7 +4824,7 @@ passages:
 
     (Operation und Funktion dürfen nicht miteinander
     verwechselt werden.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.251
+- $id: urn:tractatus:edition:german:de:5.251
   $type: Passage
   remark: urn:tractatus:remark:5.251
   number: "5.251"
@@ -4833,7 +4835,7 @@ passages:
     Eine Funktion kann nicht ihr eigenes Argument
     sein, wohl aber kann das Resultat einer Operation
     ihre eigene Basis werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.252
+- $id: urn:tractatus:edition:german:de:5.252
   $type: Passage
   remark: urn:tractatus:remark:5.252
   number: "5.252"
@@ -4848,7 +4850,7 @@ passages:
     (Russell und Whitehead haben die Möglichkeit
     dieses Fortschreitens nicht zugegeben, aber immer
     wieder von ihr Gebrauch gemacht.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.2521
+- $id: urn:tractatus:edition:german:de:5.2521
   $type: Passage
   remark: urn:tractatus:remark:5.2521
   number: "5.2521"
@@ -4868,7 +4870,7 @@ passages:
     In einem ähnlichen Sinne rede ich von der
     successiven Anwendung \Emph{mehrerer} Operationen
     auf eine Anzahl von Sätzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.2522
+- $id: urn:tractatus:edition:german:de:5.2522
   $type: Passage
   remark: urn:tractatus:remark:5.2522
   number: "5.2522"
@@ -4889,7 +4891,7 @@ passages:
     beliebigen Gliedes $x$ der Reihe und das dritte
     die Form desjenigen Gliedes der Reihe, welches
     auf $x$ unmittelbar folgt.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.2523
+- $id: urn:tractatus:edition:german:de:5.2523
   $type: Passage
   remark: urn:tractatus:remark:5.2523
   number: "5.2523"
@@ -4899,7 +4901,7 @@ passages:
     Der Begriff der successiven Anwendung der
     Operation ist äquivalent mit dem Begriff \glqq{}und so
     weiter\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.253
+- $id: urn:tractatus:edition:german:de:5.253
   $type: Passage
   remark: urn:tractatus:remark:5.253
   number: "5.253"
@@ -4909,7 +4911,7 @@ passages:
     Eine Operation kann die Wirkung einer anderen
     rückgängig machen. Operationen können einander
     aufheben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.254
+- $id: urn:tractatus:edition:german:de:5.254
   $type: Passage
   remark: urn:tractatus:remark:5.254
   number: "5.254"
@@ -4920,7 +4922,7 @@ passages:
     \stretchyspace
     {Die Operation kann verschwinden (\zumBeispiel\ die
     Verneinung in \glqq{}$\Not{\Not{p}}$\grqq{}\DPtypo{}{,} $\Not{\Not{p}}$ $= p$).}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.3
+- $id: urn:tractatus:edition:german:de:5.3
   $type: Passage
   remark: urn:tractatus:remark:5.3
   number: "5.3"
@@ -4955,7 +4957,7 @@ passages:
 
     Jeder Satz ist das Resultat von Wahrheitsoperationen
     mit Elementarsätzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.31
+- $id: urn:tractatus:edition:german:de:5.31
   $type: Passage
   remark: urn:tractatus:remark:5.31
   number: "5.31"
@@ -4974,7 +4976,7 @@ passages:
     in No.~\DPtypo{\PropGRef{4.42}}{\PropGRef{4.442}}, auch wenn \glqq{}$p$\grqq{} und \glqq{}$q$\grqq{} Wahrheitsfunktionen
     von Elementarsätzen sind, Eine
     Wahrheitsfunktion von Elementarsätzen ausdrückt.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.32
+- $id: urn:tractatus:edition:german:de:5.32
   $type: Passage
   remark: urn:tractatus:remark:5.32
   number: "5.32"
@@ -4986,7 +4988,7 @@ passages:
     % -----File: 120.png---
     successiven Anwendung einer endlichen Anzahl
     von Wahrheitsoperationen auf die Elementarsätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4
+- $id: urn:tractatus:edition:german:de:5.4
   $type: Passage
   remark: urn:tractatus:remark:5.4
   number: "5.4"
@@ -4997,7 +4999,7 @@ passages:
     Hier zeigt es sich, dass es \glqq{}logische Gegenstände\grqq{},
     \glqq{}logische Konstante\grqq{} (im Sinne Freges
     und Russells) nicht gibt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.41
+- $id: urn:tractatus:edition:german:de:5.41
   $type: Passage
   remark: urn:tractatus:remark:5.41
   number: "5.41"
@@ -5009,7 +5011,7 @@ passages:
     mit Wahrheitsfunktionen sind identisch,
     welche eine und dieselbe Wahrheitsfunktion von
     Elementarsätzen sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.42
+- $id: urn:tractatus:edition:german:de:5.42
   $type: Passage
   remark: urn:tractatus:remark:5.42
   number: "5.42"
@@ -5033,7 +5035,7 @@ passages:
     durch \glqq{}$\Not{}$\grqq{} und \glqq{}$\lor$\grqq{} definieren, identisch ist mit dem,
     durch welches wir \glqq{}$\lor$\grqq{} mit \glqq{}$\Not{}$\grqq{} definieren und dass
     dieses \glqq{}$\lor$\grqq{} mit dem ersten identisch ist. \UndSoWeiter
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.43
+- $id: urn:tractatus:edition:german:de:5.43
   $type: Passage
   remark: urn:tractatus:remark:5.43
   number: "5.43"
@@ -5052,7 +5054,7 @@ passages:
 
     Alle Sätze der Logik sagen aber dasselbe. Nämlich
     Nichts.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.44
+- $id: urn:tractatus:edition:german:de:5.44
   $type: Passage
   remark: urn:tractatus:remark:5.44
   number: "5.44"
@@ -5084,7 +5086,7 @@ passages:
     so müsste \glqq{}$\Not{\Not{p}}$\grqq{} etwas anderes sagen als \glqq{}$p$\grqq{}.
     Denn der eine Satz würde dann eben von $\Not{}$
     handeln, der andere nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.441
+- $id: urn:tractatus:edition:german:de:5.441
   $type: Passage
   remark: urn:tractatus:remark:5.441
   number: "5.441"
@@ -5097,7 +5099,7 @@ passages:
     Konstanten tritt auch ein, wenn \glqq{}$\Not{(\exists x) \DotOp \Not{fx}}$\grqq{}
     dasselbe sagt wie \glqq{}$(x) \DotOp fx$\grqq{}, oder \glqq{}$(\exists x) \DotOp fx \DotOp x = a$\grqq{}
     dasselbe wie \glqq{}$fa$\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.442
+- $id: urn:tractatus:edition:german:de:5.442
   $type: Passage
   remark: urn:tractatus:remark:5.442
   number: "5.442"
@@ -5108,7 +5110,7 @@ passages:
     Wenn uns ein Satz gegeben ist, so sind \Emph{mit
     ihm} auch schon die Resultate aller Wahrheitsoperationen,
     die ihn zur Basis haben, gegeben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.45
+- $id: urn:tractatus:edition:german:de:5.45
   $type: Passage
   remark: urn:tractatus:remark:5.45
   number: "5.45"
@@ -5120,7 +5122,7 @@ passages:
     Logik ihre Stellung zueinander klar machen und
     ihr Dasein rechtfertigen. Der Bau der Logik \Emph{aus}
     ihren Urzeichen muss klar werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.451
+- $id: urn:tractatus:edition:german:de:5.451
   $type: Passage
   remark: urn:tractatus:remark:5.451
   number: "5.451"
@@ -5150,7 +5152,7 @@ passages:
     mutatis mutandis, dasselbe, was Frege (\glqq{}Grundgesetze
     der Arithmetik\grqq{}) für die Einführung von
     Zeichen durch Definitionen gesagt hat.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.452
+- $id: urn:tractatus:edition:german:de:5.452
   $type: Passage
   remark: urn:tractatus:remark:5.452
   number: "5.452"
@@ -5179,7 +5181,7 @@ passages:
     man sich nun sofort fragen: Wo muss dieser
     Behelf nun \Emph{immer} angewandt werden? Seine
     Stellung in der Logik muss nun erklärt werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.453
+- $id: urn:tractatus:edition:german:de:5.453
   $type: Passage
   remark: urn:tractatus:remark:5.453
   number: "5.453"
@@ -5198,7 +5200,7 @@ passages:
     dass es in der Logik keine Zahlen gibt.
 
     Es gibt keine ausgezeichneten Zahlen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.454
+- $id: urn:tractatus:edition:german:de:5.454
   $type: Passage
   remark: urn:tractatus:remark:5.454
   number: "5.454"
@@ -5213,7 +5215,7 @@ passages:
 
     In der Logik kann es nicht Allgemeineres und
     Spezielleres geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4541
+- $id: urn:tractatus:edition:german:de:5.4541
   $type: Passage
   remark: urn:tractatus:remark:5.4541
   number: "5.4541"
@@ -5236,7 +5238,7 @@ passages:
 
     Ein Gebiet, in dem der Satz gilt: simplex
     sigillum veri.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.46
+- $id: urn:tractatus:edition:german:de:5.46
   $type: Passage
   remark: urn:tractatus:remark:5.46
   number: "5.46"
@@ -5259,7 +5261,7 @@ passages:
     % -----File: 126.png---
     die \glqq{}$p \lor q$\grqq{}, \glqq{}$(\exists x) \DotOp fx$\grqq{}, etc.\ sind, sondern die allgemeinste
     Form ihrer Kombinationen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.461
+- $id: urn:tractatus:edition:german:de:5.461
   $type: Passage
   remark: urn:tractatus:remark:5.461
   number: "5.461"
@@ -5279,14 +5281,14 @@ passages:
     diese nicht die wirklichen Urzeichen sind. Und
     es wird doch wohl niemand glauben, dass die
     Klammern eine selbständige Bedeutung haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4611
+- $id: urn:tractatus:edition:german:de:5.4611
   $type: Passage
   remark: urn:tractatus:remark:5.4611
   number: "5.4611"
   locator: PropG:5.4611
   text: Die logischen Operationszeichen sind Interpunktionen.
   sourceTeX: Die logischen Operationszeichen sind Interpunktionen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.47
+- $id: urn:tractatus:edition:german:de:5.47
   $type: Passage
   remark: urn:tractatus:remark:5.47
   number: "5.47"
@@ -5320,7 +5322,7 @@ passages:
     einander gemein haben.
 
     Das aber ist die allgemeine Satzform.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.471
+- $id: urn:tractatus:edition:german:de:5.471
   $type: Passage
   remark: urn:tractatus:remark:5.471
   number: "5.471"
@@ -5329,7 +5331,7 @@ passages:
   sourceTeX: |-
     Die allgemeine Satzform ist das Wesen des
     Satzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4711
+- $id: urn:tractatus:edition:german:de:5.4711
   $type: Passage
   remark: urn:tractatus:remark:5.4711
   number: "5.4711"
@@ -5340,7 +5342,7 @@ passages:
     Das Wesen des Satzes angeben, heisst, das
     Wesen aller Beschreibung angeben, also das
     Wesen der Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.472
+- $id: urn:tractatus:edition:german:de:5.472
   $type: Passage
   remark: urn:tractatus:remark:5.472
   number: "5.472"
@@ -5351,7 +5353,7 @@ passages:
     Die Beschreibung der allgemeinsten Satzform
     ist die Beschreibung des einen und einzigen
     allgemeinen Urzeichens der Logik.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.473
+- $id: urn:tractatus:edition:german:de:5.473
   $type: Passage
   remark: urn:tractatus:remark:5.473
   number: "5.473"
@@ -5377,7 +5379,7 @@ passages:
 
     Wir können uns, in gewissem Sinne, nicht in
     der Logik irren.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4731
+- $id: urn:tractatus:edition:german:de:5.4731
   $type: Passage
   remark: urn:tractatus:remark:5.4731
   number: "5.4731"
@@ -5392,7 +5394,7 @@ passages:
     Fehler ver\-hin\-dert.---Dass die Logik a priori ist,
     besteht darin, dass nicht unlogisch gedacht werden
     \Emph{kann}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4732
+- $id: urn:tractatus:edition:german:de:5.4732
   $type: Passage
   remark: urn:tractatus:remark:5.4732
   number: "5.4732"
@@ -5401,7 +5403,7 @@ passages:
   sourceTeX: |-
     Wir können einem Zeichen nicht den unrechten
     Sinn geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.47321
+- $id: urn:tractatus:edition:german:de:5.47321
   $type: Passage
   remark: urn:tractatus:remark:5.47321
   number: "5.47321"
@@ -5419,7 +5421,7 @@ passages:
     Zeichen, die \Emph{Einen} Zweck erfüllen, sind logisch
     äquivalent, Zeichen, die \Emph{keinen} Zweck erfüllen,
     logisch bedeutungslos.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.4733
+- $id: urn:tractatus:edition:german:de:5.4733
   $type: Passage
   remark: urn:tractatus:remark:5.4733
   number: "5.4733"
@@ -5449,7 +5451,7 @@ passages:
     auch das Symbol in beiden Fällen ganz verschieden;
     die beiden Symbole haben nur das Zeichen zufällig
     miteinander gemein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.474
+- $id: urn:tractatus:edition:german:de:5.474
   $type: Passage
   remark: urn:tractatus:remark:5.474
   number: "5.474"
@@ -5458,7 +5460,7 @@ passages:
   sourceTeX: |-
     Die Anzahl der nötigen Grundoperationen hängt
     \Emph{nur} von unserer Notation ab.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.475
+- $id: urn:tractatus:edition:german:de:5.475
   $type: Passage
   remark: urn:tractatus:remark:5.475
   number: "5.475"
@@ -5470,7 +5472,7 @@ passages:
     einer bestimmten Anzahl von Dimensionen---von
     einer bestimmten mathematischen Man\-nig\-fal\-tig\-keit---zu
     bilden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.476
+- $id: urn:tractatus:edition:german:de:5.476
   $type: Passage
   remark: urn:tractatus:remark:5.476
   number: "5.476"
@@ -5482,7 +5484,7 @@ passages:
     \Emph{Anzahl von Grundbegriffen} handelt, die
     bezeichnet werden müssen, sondern um den
     Ausdruck einer Regel.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5
+- $id: urn:tractatus:edition:german:de:5.5
   $type: Passage
   remark: urn:tractatus:remark:5.5
   number: "5.5"
@@ -5499,7 +5501,7 @@ passages:
     Diese Operation verneint sämtliche Sätze in der
     rechten Klammer und ich nenne sie die Negation
     dieser Sätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.501
+- $id: urn:tractatus:edition:german:de:5.501
   $type: Passage
   remark: urn:tractatus:remark:5.501
   number: "5.501"
@@ -5546,7 +5548,7 @@ passages:
     gebildet sind. In diesem Falle sind die Glieder des
     % -----File: 132.png---
     Klammerausdrucks sämtliche Glieder einer Formenreihe.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.502
+- $id: urn:tractatus:edition:german:de:5.502
   $type: Passage
   remark: urn:tractatus:remark:5.502
   number: "5.502"
@@ -5561,7 +5563,7 @@ passages:
 
     $N(\overline{\xi})$ ist die Negation sämtlicher Werte der
     Satzvariablen $\xi$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.503
+- $id: urn:tractatus:edition:german:de:5.503
   $type: Passage
   remark: urn:tractatus:remark:5.503
   number: "5.503"
@@ -5573,7 +5575,7 @@ passages:
     dieser Operation Sätze gebildet werden können und
     wie Sätze mit ihr nicht zu bilden sind, so muss
     dies auch einen exakten Ausdruck finden können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.51
+- $id: urn:tractatus:edition:german:de:5.51
   $type: Passage
   remark: urn:tractatus:remark:5.51
   number: "5.51"
@@ -5585,7 +5587,7 @@ passages:
     Hat $\xi$ nur einen Wert, so ist $N(\overline{\xi}) = \Not{p}$ (nicht $p$),
     hat es zwei Werte, so ist $N(\overline{\xi}) = \Not{p} \DotOp \Not{q}$ (weder
     $p$ noch $q$).
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.511
+- $id: urn:tractatus:edition:german:de:5.511
   $type: Passage
   remark: urn:tractatus:remark:5.511
   number: "5.511"
@@ -5598,7 +5600,7 @@ passages:
     gebrauchen? Nur, indem sich alle diese zu einem
     unendlich feinen Netzwerk, zu dem grossen Spiegel,
     verknüpfen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.512
+- $id: urn:tractatus:edition:german:de:5.512
   $type: Passage
   remark: urn:tractatus:remark:5.512
   number: "5.512"
@@ -5623,7 +5625,7 @@ passages:
     \glqq{}$\Not{p}$\grqq{}, \glqq{}$\Not{\Not{\Not{p}}}$\grqq{}, \glqq{}$\Not{p} \lor \Not{p}$\grqq{}, \glqq{}$\Not{p} \DotOp \Not{p}$\grqq{}, etc.\ etc.\ (ad
     inf.) gebildet werden. Und dies Gemeinsame
     spiegelt die Verneinung \DPtypo{wieder}{wider}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.513
+- $id: urn:tractatus:edition:german:de:5.513
   $type: Passage
   remark: urn:tractatus:remark:5.513
   number: "5.513"
@@ -5648,7 +5650,7 @@ passages:
     Es zeigt sich so auch in Russells Notation, dass
     \glqq{}$q : p \lor \Not{p}$\grqq{} dasselbe sagt wie \glqq{}$q$\grqq{}; dass \glqq{}$p \lor \Not{p}$\grqq{}
     \DPtypo{nichtssagt}{nichts sagt}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.514
+- $id: urn:tractatus:edition:german:de:5.514
   $type: Passage
   remark: urn:tractatus:remark:5.514
   number: "5.514"
@@ -5665,7 +5667,7 @@ passages:
     $p$ oder $q$ bejahenden Sätze gebildet werden, \undSoFort{}
     Diese Regeln sind den Symbolen äquivalent
     und in ihnen spiegelt sich ihr Sinn \DPtypo{wieder}{wider}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.515
+- $id: urn:tractatus:edition:german:de:5.515
   $type: Passage
   remark: urn:tractatus:remark:5.515
   number: "5.515"
@@ -5687,7 +5689,7 @@ passages:
     gleichsinnigen Zeichen \glqq{}$p \lor p$\grqq{}, \glqq{}$p \DotOp p$\grqq{}, etc.\ keinen
     Sinn haben. Wenn aber \glqq{}$p \lor p$\grqq{} keinen Sinn hat,
     dann kann auch \glqq{}$p \lor q$\grqq{} keinen Sinn haben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5151
+- $id: urn:tractatus:edition:german:de:5.5151
   $type: Passage
   remark: urn:tractatus:remark:5.5151
   number: "5.5151"
@@ -5711,7 +5713,7 @@ passages:
 
     Der positive \Emph{Satz} muss die Existenz des negativen
     \Emph{Satzes} voraussetzen und umgekehrt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.52
+- $id: urn:tractatus:edition:german:de:5.52
   $type: Passage
   remark: urn:tractatus:remark:5.52
   number: "5.52"
@@ -5722,7 +5724,7 @@ passages:
     Sind die Werte von $\xi$ sämtliche Werte einer
     Funktion $fx$ für alle Werte von $x$, so wird
     $N(\overline{\xi}) = \Not{(\exists x) \DotOp fx}$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.521
+- $id: urn:tractatus:edition:german:de:5.521
   $type: Passage
   remark: urn:tractatus:remark:5.521
   number: "5.521"
@@ -5740,7 +5742,7 @@ passages:
     logischen Summe eingeführt. So wurde es schwer,
     die Sätze \glqq{}$(\exists x) \DotOp fx$\grqq{} und \glqq{}$(x) \DotOp fx$\grqq{}, in welchen beide
     Ideen beschlossen liegen, zu verstehen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.522
+- $id: urn:tractatus:edition:german:de:5.522
   $type: Passage
   remark: urn:tractatus:remark:5.522
   number: "5.522"
@@ -5752,7 +5754,7 @@ passages:
     ist erstens, dass sie auf ein logisches Urbild
     hinweist, und zweitens, dass sie Konstante
     hervorhebt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.523
+- $id: urn:tractatus:edition:german:de:5.523
   $type: Passage
   remark: urn:tractatus:remark:5.523
   number: "5.523"
@@ -5761,7 +5763,7 @@ passages:
   sourceTeX: |-
     Die Allgemeinheitsbezeichnung tritt als Argument
     auf.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.524
+- $id: urn:tractatus:edition:german:de:5.524
   $type: Passage
   remark: urn:tractatus:remark:5.524
   number: "5.524"
@@ -5776,7 +5778,7 @@ passages:
 
     Wenn die Elementarsätze gegeben sind, so sind
     damit auch \Emph{alle} Elementarsätze gegeben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.525
+- $id: urn:tractatus:edition:german:de:5.525
   $type: Passage
   remark: urn:tractatus:remark:5.525
   number: "5.525"
@@ -5801,7 +5803,7 @@ passages:
     Jener Präzedenzfall, auf den man sich immer
     berufen möchte, muss schon im Symbol selber
     liegen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.526
+- $id: urn:tractatus:edition:german:de:5.526
   $type: Passage
   remark: urn:tractatus:remark:5.526
   number: "5.526"
@@ -5820,7 +5822,7 @@ passages:
     zu kommen, muss man einfach nach einem Ausdruck
     \glqq{}es gibt ein und nur ein $x$, welches~$\fourdots$\grqq{} sagen:
     Und dies $x$ ist $a$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5261
+- $id: urn:tractatus:edition:german:de:5.5261
   $type: Passage
   remark: urn:tractatus:remark:5.5261
   number: "5.5261"
@@ -5840,7 +5842,7 @@ passages:
 
     Kennzeichen des zusammengesetzten Symbols:
     Es hat etwas mit \Emph{anderen} Symbolen gemeinsam.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5262
+- $id: urn:tractatus:edition:german:de:5.5262
   $type: Passage
   remark: urn:tractatus:remark:5.5262
   number: "5.5262"
@@ -5859,7 +5861,7 @@ passages:
 
     (Wenn ein Elementarsatz wahr ist, so ist damit
     doch jedenfalls Ein Elementarsatz \Emph{mehr} wahr.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.53
+- $id: urn:tractatus:edition:german:de:5.53
   $type: Passage
   remark: urn:tractatus:remark:5.53
   number: "5.53"
@@ -5873,7 +5875,7 @@ passages:
     eines Gleichheitszeichens. Verschiedenheit der
     \enlargethispage{7pt} % enlarge to make the last word fit
     Gegenstände durch Verschiedenheit der Zeichen.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5301
+- $id: urn:tractatus:edition:german:de:5.5301
   $type: Passage
   remark: urn:tractatus:remark:5.5301
   number: "5.5301"
@@ -5895,7 +5897,7 @@ passages:
     $a$ diese Beziehung zu $a$ habe, aber um dies auszudrücken,
     brauchten wir das Gleichheitszeichen
     selber.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5302
+- $id: urn:tractatus:edition:german:de:5.5302
   $type: Passage
   remark: urn:tractatus:remark:5.5302
   number: "5.5302"
@@ -5908,7 +5910,7 @@ passages:
     alle Eigenschaften gemeinsam haben.
     (Selbst wenn dieser Satz nie richtig ist, hat er
     doch \Emph{Sinn}.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5303
+- $id: urn:tractatus:edition:german:de:5.5303
   $type: Passage
   remark: urn:tractatus:remark:5.5303
   number: "5.5303"
@@ -5920,7 +5922,7 @@ passages:
     sagen, sie seien identisch, ist ein Unsinn, und von
     \Emph{Einem} zu sagen, es sei identisch mit sich selbst,
     sagt gar nichts.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.531
+- $id: urn:tractatus:edition:german:de:5.531
   $type: Passage
   remark: urn:tractatus:remark:5.531
   number: "5.531"
@@ -5931,7 +5933,7 @@ passages:
     Ich schreibe also nicht \glqq{}$f(a,b) \DotOp a = b$\grqq{}, sondern
     \glqq{}$f(a,a)$\grqq{} (oder \glqq{}$f(b,b)$\grqq{}). Und nicht \glqq{}$f(a,b) \DotOp \Not{a = b}$\grqq{},
     sondern \glqq{}$f(a,b)$\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.532
+- $id: urn:tractatus:edition:german:de:5.532
   $type: Passage
   remark: urn:tractatus:remark:5.532
   number: "5.532"
@@ -5949,7 +5951,7 @@ passages:
 
     (Also statt des Russell'schen \glqq{}$(\exists x,y) \DotOp f(x,y)$\grqq{}:
     \glqq{}$(\exists x,y) \DotOp f(x,y) \DotOp \lor \DotOp (\exists x) \DotOp f(x,x)$\grqq{}.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5321
+- $id: urn:tractatus:edition:german:de:5.5321
   $type: Passage
   remark: urn:tractatus:remark:5.5321
   number: "5.5321"
@@ -5965,7 +5967,7 @@ passages:
 
     Und der Satz \glqq{}\Emph{nur} Ein $x$ befriedigt $f()$\grqq{} lautet:
     \glqq{}$(\exists x) \DotOp fx : \Not{(\exists x,y) \DotOp fx \DotOp fy}$\grqq{}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.533
+- $id: urn:tractatus:edition:german:de:5.533
   $type: Passage
   remark: urn:tractatus:remark:5.533
   number: "5.533"
@@ -5974,7 +5976,7 @@ passages:
   sourceTeX: |-
     Das Gleichheitszeichen ist also kein wesentlicher
     Bestandteil der Begriffsschrift.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.534
+- $id: urn:tractatus:edition:german:de:5.534
   $type: Passage
   remark: urn:tractatus:remark:5.534
   number: "5.534"
@@ -5987,7 +5989,7 @@ passages:
     \glqq{}$a = a$\grqq{}, \glqq{}$a = b \DotOp b = c \DotOp \Implies a = c$\grqq{}, \glqq{}$(x) \DotOp x = x$\grqq{}, \glqq{}$(\exists x) \DotOp
     x = a$\grqq{}, etc.\ sich in einer richtigen Begriffsschrift gar
     nicht hinschreiben lassen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.535
+- $id: urn:tractatus:edition:german:de:5.535
   $type: Passage
   remark: urn:tractatus:remark:5.535
   number: "5.535"
@@ -6010,7 +6012,7 @@ passages:
     sich in der Sprache dadurch ausdrücken, dass es
     unendlich viele Namen mit verschiedener Bedeutung
     gäbe.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5351
+- $id: urn:tractatus:edition:german:de:5.5351
   $type: Passage
   remark: urn:tractatus:remark:5.5351
   number: "5.5351"
@@ -6042,7 +6044,7 @@ passages:
     schlecht, vor den unrechten Argumenten bewahrt,
     wie die zu diesem Zweck angehängte sinnlose
     Hypothese.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5352
+- $id: urn:tractatus:edition:german:de:5.5352
   $type: Passage
   remark: urn:tractatus:remark:5.5352
   number: "5.5352"
@@ -6056,7 +6058,7 @@ passages:
     dies ein Satz wäre,---wäre er nicht auch wahr, wenn
     es zwar \glqq{}Dinge gäbe\grqq{}, aber diese nicht mit sich
     selbst identisch wären?
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.54
+- $id: urn:tractatus:edition:german:de:5.54
   $type: Passage
   remark: urn:tractatus:remark:5.54
   number: "5.54"
@@ -6065,7 +6067,7 @@ passages:
   sourceTeX: |-
     In der allgemeinen Satzform kommt der Satz im
     Satze nur als Basis der Wahrheitsoperationen vor.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.541
+- $id: urn:tractatus:edition:german:de:5.541
   $type: Passage
   remark: urn:tractatus:remark:5.541
   number: "5.541"
@@ -6093,7 +6095,7 @@ passages:
     (Und in der modernen Erkenntnistheorie (Russell,
     Moore, etc.) sind jene Sätze auch so aufgefasst
     worden.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.542
+- $id: urn:tractatus:edition:german:de:5.542
   $type: Passage
   remark: urn:tractatus:remark:5.542
   number: "5.542"
@@ -6108,7 +6110,7 @@ passages:
     von einer Tatsache und einem Gegenstand, sondern
     um die Zuordnung von Tatsachen durch Zuordnung
     ihrer Gegenstände.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5421
+- $id: urn:tractatus:edition:german:de:5.5421
   $type: Passage
   remark: urn:tractatus:remark:5.5421
   number: "5.5421"
@@ -6125,7 +6127,7 @@ passages:
     {\verystretchyspace
     Eine zusammengesetzte Seele wäre nämlich
     keine Seele mehr.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5422
+- $id: urn:tractatus:edition:german:de:5.5422
   $type: Passage
   remark: urn:tractatus:remark:5.5422
   number: "5.5422"
@@ -6137,7 +6139,7 @@ passages:
     urteilt $p$\grqq{} muss zeigen, dass es unmöglich ist, einen
     Unsinn zu urteilen. (Russells Theorie genügt
     dieser Bedingung nicht.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5423
+- $id: urn:tractatus:edition:german:de:5.5423
   $type: Passage
   remark: urn:tractatus:remark:5.5423
   number: "5.5423"
@@ -6168,7 +6170,7 @@ passages:
     auf $b$, so erscheint $a$ vorne; und umgekehrt.)
   illustrations:
   - images/cube.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.55
+- $id: urn:tractatus:edition:german:de:5.55
   $type: Passage
   remark: urn:tractatus:remark:5.55
   number: "5.55"
@@ -6186,7 +6188,7 @@ passages:
     Bedeutung nicht angeben können, so können wir
     auch nicht die Zusammensetzung des Elementarsatzes
     angeben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.551
+- $id: urn:tractatus:edition:german:de:5.551
   $type: Passage
   remark: urn:tractatus:remark:5.551
   number: "5.551"
@@ -6204,7 +6206,7 @@ passages:
     Problem durch Ansehen der Welt beantworten zu
     müssen, so zeigt dies, dass wir auf grundfalscher
     Fährte sind.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.552
+- $id: urn:tractatus:edition:german:de:5.552
   $type: Passage
   remark: urn:tractatus:remark:5.552
   number: "5.552"
@@ -6225,7 +6227,7 @@ passages:
     \Emph{so} ist.
 
     Sie ist vor dem Wie, nicht vor dem Was.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5521
+- $id: urn:tractatus:edition:german:de:5.5521
   $type: Passage
   remark: urn:tractatus:remark:5.5521
   number: "5.5521"
@@ -6238,7 +6240,7 @@ passages:
     es eine Logik gäbe, auch wenn es keine Welt gäbe,
     wie könnte es dann eine Logik geben, da es eine
     Welt gibt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.553
+- $id: urn:tractatus:edition:german:de:5.553
   $type: Passage
   remark: urn:tractatus:remark:5.553
   number: "5.553"
@@ -6255,7 +6257,7 @@ passages:
     Erfahrung?
 
     (Eine ausgezeichnete Zahl gibt es nicht.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.554
+- $id: urn:tractatus:edition:german:de:5.554
   $type: Passage
   remark: urn:tractatus:remark:5.554
   number: "5.554"
@@ -6264,7 +6266,7 @@ passages:
   sourceTeX: |-
     Die Angabe jeder speziellen Form wäre vollkommen
     willkürlich.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5541
+- $id: urn:tractatus:edition:german:de:5.5541
   $type: Passage
   remark: urn:tractatus:remark:5.5541
   number: "5.5541"
@@ -6276,7 +6278,7 @@ passages:
     die Lage kommen kann, etwas mit dem
     Zeichen einer 27-stelligen Relation bezeichnen zu
     müssen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5542
+- $id: urn:tractatus:edition:german:de:5.5542
   $type: Passage
   remark: urn:tractatus:remark:5.5542
   number: "5.5542"
@@ -6292,7 +6294,7 @@ passages:
 
     Hat die Frage einen Sinn: Was muss \Emph{sein},
     damit etwas der-Fall-sein kann?
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.555
+- $id: urn:tractatus:edition:german:de:5.555
   $type: Passage
   remark: urn:tractatus:remark:5.555
   number: "5.555"
@@ -6316,7 +6318,7 @@ passages:
     der Logik mit Formen zu tun hätte, die ich erfinden
     kann; sondern mit dem muss ich es zu tun haben,
     was es mir möglich macht, sie zu erfinden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.556
+- $id: urn:tractatus:edition:german:de:5.556
   $type: Passage
   remark: urn:tractatus:remark:5.556
   number: "5.556"
@@ -6327,7 +6329,7 @@ passages:
     Eine Hierarchie der Formen der Elementarsätze
     kann es nicht geben. Nur was wir selbst
     konstruieren, können wir voraussehen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5561
+- $id: urn:tractatus:edition:german:de:5.5561
   $type: Passage
   remark: urn:tractatus:remark:5.5561
   number: "5.5561"
@@ -6343,7 +6345,7 @@ passages:
 
     Die Hierarchien sind, und müssen unabhängig
     von der Realität sein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5562
+- $id: urn:tractatus:edition:german:de:5.5562
   $type: Passage
   remark: urn:tractatus:remark:5.5562
   number: "5.5562"
@@ -6355,7 +6357,7 @@ passages:
     es Elementarsätze geben muss, dann muss es jeder
     wissen, der die Sätze in ihrer unanalysierten Form
     versteht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5563
+- $id: urn:tractatus:edition:german:de:5.5563
   $type: Passage
   remark: urn:tractatus:remark:5.5563
   number: "5.5563"
@@ -6373,7 +6375,7 @@ passages:
 
     (Unsere Probleme sind nicht abstrakt, sondern
     vielleicht die konkretesten, die es gibt.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.557
+- $id: urn:tractatus:edition:german:de:5.557
   $type: Passage
   remark: urn:tractatus:remark:5.557
   number: "5.557"
@@ -6403,7 +6405,7 @@ passages:
 
     Also dürfen die Logik und ihre Anwendung
     einander nicht übergreifen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.5571
+- $id: urn:tractatus:edition:german:de:5.5571
   $type: Passage
   remark: urn:tractatus:remark:5.5571
   number: "5.5571"
@@ -6414,7 +6416,7 @@ passages:
     Wenn ich die Elementarsätze nicht a priori
     angeben kann, dann muss es zu offenbarem Unsinn
     führen, sie angeben zu wollen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.6
+- $id: urn:tractatus:edition:german:de:5.6
   $type: Passage
   remark: urn:tractatus:remark:5.6
   number: "5.6"
@@ -6423,7 +6425,7 @@ passages:
   sourceTeX: |-
     \Emph{Die Grenzen meiner Sprache} bedeuten
     die Grenzen meiner Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.61
+- $id: urn:tractatus:edition:german:de:5.61
   $type: Passage
   remark: urn:tractatus:remark:5.61
   number: "5.61"
@@ -6453,7 +6455,7 @@ passages:
     Was wir nicht denken können, das können wir
     nicht denken; wir können also auch nicht \Emph{sagen},
     was wir nicht denken können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.62
+- $id: urn:tractatus:edition:german:de:5.62
   $type: Passage
   remark: urn:tractatus:remark:5.62
   number: "5.62"
@@ -6476,21 +6478,21 @@ passages:
     Dass die Welt \Emph{meine} Welt ist, das zeigt sich darin,
     dass die Grenzen \Emph{der} Sprache (der Sprache, die allein
     ich verstehe) die Grenzen \Emph{meiner} Welt bedeuten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.621
+- $id: urn:tractatus:edition:german:de:5.621
   $type: Passage
   remark: urn:tractatus:remark:5.621
   number: "5.621"
   locator: PropG:5.621
   text: Die Welt und das Leben sind Eins.
   sourceTeX: Die Welt und das Leben sind Eins.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.63
+- $id: urn:tractatus:edition:german:de:5.63
   $type: Passage
   remark: urn:tractatus:remark:5.63
   number: "5.63"
   locator: PropG:5.63
   text: Ich bin meine Welt. (Der Mikrokosmos.)
   sourceTeX: Ich bin meine Welt. (Der Mikrokosmos.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.631
+- $id: urn:tractatus:edition:german:de:5.631
   $type: Passage
   remark: urn:tractatus:remark:5.631
   number: "5.631"
@@ -6510,7 +6512,7 @@ passages:
     oder vielmehr zu zeigen, dass es in einem wichtigen
     Sinne kein Subjekt gibt: Von ihm allein nämlich
     könnte in diesem Buche \Emph{nicht} die Rede sein.---
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.632
+- $id: urn:tractatus:edition:german:de:5.632
   $type: Passage
   remark: urn:tractatus:remark:5.632
   number: "5.632"
@@ -6519,7 +6521,7 @@ passages:
   sourceTeX: |-
     Das Subjekt gehört nicht zur Welt, sondern es
     ist eine Grenze der Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.633
+- $id: urn:tractatus:edition:german:de:5.633
   $type: Passage
   remark: urn:tractatus:remark:5.633
   number: "5.633"
@@ -6540,7 +6542,7 @@ passages:
 
     Und nichts \Emph{am Gesichtsfeld} lässt darauf
     schliessen, dass es von einem Auge gesehen wird.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.6331
+- $id: urn:tractatus:edition:german:de:5.6331
   $type: Passage
   remark: urn:tractatus:remark:5.6331
   number: "5.6331"
@@ -6555,7 +6557,7 @@ passages:
     \Illustration{sight-de}
   illustrations:
   - images/sight-de.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.634
+- $id: urn:tractatus:edition:german:de:5.634
   $type: Passage
   remark: urn:tractatus:remark:5.634
   number: "5.634"
@@ -6579,7 +6581,7 @@ passages:
     könnte auch anders sein.
 
     Es gibt keine Ordnung der Dinge a priori.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.64
+- $id: urn:tractatus:edition:german:de:5.64
   $type: Passage
   remark: urn:tractatus:remark:5.64
   number: "5.64"
@@ -6593,7 +6595,7 @@ passages:
     Das Ich des Solipsismus schrumpft zum
     ausdehnungslosen Punkt zusammen, und es bleibt
     die ihm koordinierte Realität.
-- $id: urn:tractatus:edition:gutenberg-1922:de:5.641
+- $id: urn:tractatus:edition:german:de:5.641
   $type: Passage
   remark: urn:tractatus:remark:5.641
   number: "5.641"
@@ -6618,7 +6620,7 @@ passages:
     Seele, von der die Psychologie handelt, sondern das
     metaphysische Subjekt, die Grenze---nicht ein Teil
     der Welt.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:6
+- $id: urn:tractatus:edition:german:de:6
   $type: Passage
   remark: urn:tractatus:remark:6
   number: "6"
@@ -6632,7 +6634,7 @@ passages:
     $[\overline{p}, \overline{\xi}, N(\overline{\xi})]$.
 
     Dies ist die allgemeine Form des Satzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.001
+- $id: urn:tractatus:edition:german:de:6.001
   $type: Passage
   remark: urn:tractatus:remark:6.001
   number: "6.001"
@@ -6643,7 +6645,7 @@ passages:
     Dies sagt nichts anderes, als dass jeder Satz ein
     Resultat der successiven Anwendung der Operation
     $N'(\overline{\xi})$ auf die Elementarsätze ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.002
+- $id: urn:tractatus:edition:german:de:6.002
   $type: Passage
   remark: urn:tractatus:remark:6.002
   number: "6.002"
@@ -6656,7 +6658,7 @@ passages:
     Form davon gegeben, wie aus einem Satz durch
     eine Operation ein anderer erzeugt werden
     kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.01
+- $id: urn:tractatus:edition:german:de:6.01
   $type: Passage
   remark: urn:tractatus:remark:6.01
   number: "6.01"
@@ -6671,7 +6673,7 @@ passages:
 
     Das ist die allgemeinste Form des Überganges
     von einem Satz zum anderen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.02
+- $id: urn:tractatus:edition:german:de:6.02
   $type: Passage
   remark: urn:tractatus:remark:6.02
   number: "6.02"
@@ -6733,14 +6735,14 @@ passages:
     \text{(\undSoFort)}
     \end{array}
     \]
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.021
+- $id: urn:tractatus:edition:german:de:6.021
   $type: Passage
   remark: urn:tractatus:remark:6.021
   number: "6.021"
   locator: PropG:6.021
   text: Die Zahl ist der Exponent einer Operation.
   sourceTeX: Die Zahl ist der Exponent einer Operation.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.022
+- $id: urn:tractatus:edition:german:de:6.022
   $type: Passage
   remark: urn:tractatus:remark:6.022
   number: "6.022"
@@ -6760,7 +6762,7 @@ passages:
 
     Und der Begriff der Zahlengleichheit ist die
     allgemeine Form aller speziellen Zahlengleichheiten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.03
+- $id: urn:tractatus:edition:german:de:6.03
   $type: Passage
   remark: urn:tractatus:remark:6.03
   number: "6.03"
@@ -6769,7 +6771,7 @@ passages:
   sourceTeX: |-
     Die allgemeine Form der ganzen Zahl ist:
     $[0, \xi, \xi + 1]$.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.031
+- $id: urn:tractatus:edition:german:de:6.031
   $type: Passage
   remark: urn:tractatus:remark:6.031
   number: "6.031"
@@ -6785,14 +6787,14 @@ passages:
     Dies hängt damit zusammen, dass die Allgemeinheit,
     welche wir in der Mathematik brauchen,
     nicht die \Emph{zufällige} ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1
+- $id: urn:tractatus:edition:german:de:6.1
   $type: Passage
   remark: urn:tractatus:remark:6.1
   number: "6.1"
   locator: PropG:6.1
   text: Die Sätze der Logik sind Tautologien.
   sourceTeX: Die Sätze der Logik sind Tautologien.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.11
+- $id: urn:tractatus:edition:german:de:6.11
   $type: Passage
   remark: urn:tractatus:remark:6.11
   number: "6.11"
@@ -6801,7 +6803,7 @@ passages:
   sourceTeX: |-
     Die Sätze der Logik sagen also Nichts. (Sie
     sind die analytischen Sätze.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.111
+- $id: urn:tractatus:edition:german:de:6.111
   $type: Passage
   remark: urn:tractatus:remark:6.111
   number: "6.111"
@@ -6829,7 +6831,7 @@ passages:
     den Charakter eines naturwissenschaftlichen Satzes
     und dies ist das sichere Anzeichen dafür, dass er
     falsch aufgefasst wurde.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.112
+- $id: urn:tractatus:edition:german:de:6.112
   $type: Passage
   remark: urn:tractatus:remark:6.112
   number: "6.112"
@@ -6840,7 +6842,7 @@ passages:
     Die richtige Erklärung der logischen Sätze
     muss ihnen eine einzigartige Stellung unter allen
     Sätzen geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.113
+- $id: urn:tractatus:edition:german:de:6.113
   $type: Passage
   remark: urn:tractatus:remark:6.113
   number: "6.113"
@@ -6858,7 +6860,7 @@ passages:
     sich die Wahrheit oder Falschheit der nicht-logischen
     Sätze \Emph{nicht} am Satz allein erkennen
     lässt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.12
+- $id: urn:tractatus:edition:german:de:6.12
   $type: Passage
   remark: urn:tractatus:remark:6.12
   number: "6.12"
@@ -6884,7 +6886,7 @@ passages:
     Dass sie \Emph{so} verbunden eine Tautologie ergeben,
     zeigt also, dass sie diese Eigenschaften der Struktur
     besitzen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1201
+- $id: urn:tractatus:edition:german:de:6.1201
   $type: Passage
   remark: urn:tractatus:remark:6.1201
   number: "6.1201"
@@ -6905,7 +6907,7 @@ passages:
     % -----File: 158.png---
     folgt. Dass \glqq{}$(x) \DotOp fx : \Implies : fa$\grqq{} eine Tautologie ist,
     dass $fa$ aus $(x) \DotOp fx$ folgt.{} etc.\ etc.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1202
+- $id: urn:tractatus:edition:german:de:6.1202
   $type: Passage
   remark: urn:tractatus:remark:6.1202
   number: "6.1202"
@@ -6916,7 +6918,7 @@ passages:
     Es ist klar, dass man zu demselben Zweck statt
     der Tautologien auch die Kontradiktionen verwenden
     könnte.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1203
+- $id: urn:tractatus:edition:german:de:6.1203
   $type: Passage
   remark: urn:tractatus:remark:6.1203
   number: "6.1203"
@@ -6982,7 +6984,7 @@ passages:
   - images/brackets03-de.pdf
   - images/brackets04-de.pdf
   - images/brackets05-de.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.121
+- $id: urn:tractatus:edition:german:de:6.121
   $type: Passage
   remark: urn:tractatus:remark:6.121
   number: "6.121"
@@ -7001,7 +7003,7 @@ passages:
     miteinander ins Gleichgewicht gebracht und der
     Zustand des Gleichgewichts zeigt dann an, wie
     diese Sätze logisch beschaffen sein müssen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.122
+- $id: urn:tractatus:edition:german:de:6.122
   $type: Passage
   remark: urn:tractatus:remark:6.122
   number: "6.122"
@@ -7015,7 +7017,7 @@ passages:
     einer entsprechenden Notation die formalen Eigenschaften
     der Sätze durch das blosse Ansehen dieser
     Sätze erkennen können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1221
+- $id: urn:tractatus:edition:german:de:6.1221
   $type: Passage
   remark: urn:tractatus:remark:6.1221
   number: "6.1221"
@@ -7034,7 +7036,7 @@ passages:
     es auch \Emph{so} zeigen, indem wir sie zu \glqq{}$p \Implies q \DotOp p : \Implies : q$\grqq{}
     verbinden und nun zeigen, dass dies eine Tautologie
     ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1222
+- $id: urn:tractatus:edition:german:de:6.1222
   $type: Passage
   remark: urn:tractatus:remark:6.1222
   number: "6.1222"
@@ -7051,7 +7053,7 @@ passages:
     muss ein Satz der Logik durch keine mögliche Erfahrung
     widerlegt werden können, sondern er darf auch
     nicht durch eine solche bestätigt werden können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1223
+- $id: urn:tractatus:edition:german:de:6.1223
   $type: Passage
   remark: urn:tractatus:remark:6.1223
   number: "6.1223"
@@ -7063,7 +7065,7 @@ passages:
     die \glqq{}logischen Wahrheiten\grqq{} von uns zu \glqq{}\Emph{fordern}\grqq{}:
     Wir können sie nämlich insofern fordern, als wir
     eine genügende Notation fordern können.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1224
+- $id: urn:tractatus:edition:german:de:6.1224
   $type: Passage
   remark: urn:tractatus:remark:6.1224
   number: "6.1224"
@@ -7073,7 +7075,7 @@ passages:
     Es wird jetzt auch klar, warum die Logik die
     Lehre von den Formen und vom Schliessen genannt
     wurde.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.123
+- $id: urn:tractatus:edition:german:de:6.123
   $type: Passage
   remark: urn:tractatus:remark:6.123
   number: "6.123"
@@ -7090,7 +7092,7 @@ passages:
     \glqq{}Type\grqq{} ein eigenes Gesetz des Widerspruches,
     sondern Eines genügt, da es auf sich selbst nicht
     angewendet wird.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1231
+- $id: urn:tractatus:edition:german:de:6.1231
   $type: Passage
   remark: urn:tractatus:remark:6.1231
   number: "6.1231"
@@ -7107,7 +7109,7 @@ passages:
     für alle Dinge gelten. Ein unverallgemeinerter
     Satz kann ja ebensowohl tautologisch sein, als ein
     verallgemeinerter.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1232
+- $id: urn:tractatus:edition:german:de:6.1232
   $type: Passage
   remark: urn:tractatus:remark:6.1232
   number: "6.1232"
@@ -7125,7 +7127,7 @@ passages:
     nicht logische Sätze, und dies erklärt unser Gefühl:
     Dass sie, wenn wahr, so doch nur durch einen
     günstigen Zufall wahr sein könnten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1233
+- $id: urn:tractatus:edition:german:de:6.1233
   $type: Passage
   remark: urn:tractatus:remark:6.1233
   number: "6.1233"
@@ -7137,7 +7139,7 @@ passages:
     Axiom of reducibility nicht gilt. Es ist aber klar,
     dass die Logik nichts mit der Frage zu schaffen
     hat, ob unsere Welt wirklich so ist oder nicht.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.124
+- $id: urn:tractatus:edition:german:de:6.124
   $type: Passage
   remark: urn:tractatus:remark:6.124
   number: "6.124"
@@ -7170,7 +7172,7 @@ passages:
     naturnotwendigen Zeichen selbst aus: Wenn wir die
     logische Syntax irgend einer Zeichensprache kennen,
     dann sind bereits alle Sätze der Logik gegeben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.125
+- $id: urn:tractatus:edition:german:de:6.125
   $type: Passage
   remark: urn:tractatus:remark:6.125
   number: "6.125"
@@ -7181,7 +7183,7 @@ passages:
     Es ist möglich, und zwar auch nach der alten
     Auffassung der Logik, von vornherein eine Beschreibung
     aller \glqq{}wahren\grqq{} logischen Sätze zu geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1251
+- $id: urn:tractatus:edition:german:de:6.1251
   $type: Passage
   remark: urn:tractatus:remark:6.1251
   number: "6.1251"
@@ -7190,7 +7192,7 @@ passages:
   sourceTeX: |-
     Darum kann es in der Logik auch \Emph{nie} Überraschungen
     geben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.126
+- $id: urn:tractatus:edition:german:de:6.126
   $type: Passage
   remark: urn:tractatus:remark:6.126
   number: "6.126"
@@ -7224,7 +7226,7 @@ passages:
     Schon darum, weil die Sätze, von
     welchen der Beweis ausgeht, ja ohne Beweis zeigen
     müssen, dass sie Tautologien sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1261
+- $id: urn:tractatus:edition:german:de:6.1261
   $type: Passage
   remark: urn:tractatus:remark:6.1261
   number: "6.1261"
@@ -7233,7 +7235,7 @@ passages:
   sourceTeX: |-
     In der Logik sind Prozess und Resultat äquivalent.
     (Darum keine Überraschung.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1262
+- $id: urn:tractatus:edition:german:de:6.1262
   $type: Passage
   remark: urn:tractatus:remark:6.1262
   number: "6.1262"
@@ -7244,7 +7246,7 @@ passages:
     Der Beweis in der Logik ist nur ein mechanisches
     Hilfsmittel zum leichteren Erkennen der
     Tautologie, wo sie kompliziert ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1263
+- $id: urn:tractatus:edition:german:de:6.1263
   $type: Passage
   remark: urn:tractatus:remark:6.1263
   number: "6.1263"
@@ -7260,7 +7262,7 @@ passages:
     Beweis eines sinnvollen Satzes und der Beweis \Emph{in}
     der Logik zwei ganz verschiedene Dinge sein
     müssen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1264
+- $id: urn:tractatus:edition:german:de:6.1264
   $type: Passage
   remark: urn:tractatus:remark:6.1264
   number: "6.1264"
@@ -7277,7 +7279,7 @@ passages:
     Jeder Satz der Logik ist ein in Zeichen dargestellter
     modus ponens. (Und den modus ponens
     kann man nicht durch einen Satz ausdrücken.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1265
+- $id: urn:tractatus:edition:german:de:6.1265
   $type: Passage
   remark: urn:tractatus:remark:6.1265
   number: "6.1265"
@@ -7286,7 +7288,7 @@ passages:
   sourceTeX: |-
     Immer kann man die Logik so auffassen, dass
     jeder Satz sein eigener Beweis ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.127
+- $id: urn:tractatus:edition:german:de:6.127
   $type: Passage
   remark: urn:tractatus:remark:6.127
   number: "6.127"
@@ -7302,7 +7304,7 @@ passages:
 
     Jede Tautologie zeigt selbst, dass sie eine
     Tautologie ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.1271
+- $id: urn:tractatus:edition:german:de:6.1271
   $type: Passage
   remark: urn:tractatus:remark:6.1271
   number: "6.1271"
@@ -7324,7 +7326,7 @@ passages:
     merkwürdig, dass ein so exakter Denker wie
     Frege sich auf den Grad des Einleuchtens als
     Kriterium des logischen Satzes berufen hat.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.13
+- $id: urn:tractatus:edition:german:de:6.13
   $type: Passage
   remark: urn:tractatus:remark:6.13
   number: "6.13"
@@ -7338,7 +7340,7 @@ passages:
     der Welt.
 
     Die Logik ist transcendental.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2
+- $id: urn:tractatus:edition:german:de:6.2
   $type: Passage
   remark: urn:tractatus:remark:6.2
   number: "6.2"
@@ -7352,7 +7354,7 @@ passages:
 
     Die Sätze der Mathematik sind Gleichungen
     also Scheinsätze.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.21
+- $id: urn:tractatus:edition:german:de:6.21
   $type: Passage
   remark: urn:tractatus:remark:6.21
   number: "6.21"
@@ -7361,7 +7363,7 @@ passages:
   sourceTeX: |-
     Der Satz der Mathematik drückt keinen Gedanken
     aus.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.211
+- $id: urn:tractatus:edition:german:de:6.211
   $type: Passage
   remark: urn:tractatus:remark:6.211
   number: "6.211"
@@ -7381,7 +7383,7 @@ passages:
     (In der Philosophie führt die Frage \glqq{}wozu
     gebrauchen wir eigentlich jenes Wort, jenen Satz\grqq{}
     immer wieder zu wertvollen Einsichten.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.22
+- $id: urn:tractatus:edition:german:de:6.22
   $type: Passage
   remark: urn:tractatus:remark:6.22
   number: "6.22"
@@ -7392,7 +7394,7 @@ passages:
     Die Logik der Welt, die die Sätze der Logik in
     den Tautologien zeigen, zeigt die Mathematik in
     den Gleichungen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.23
+- $id: urn:tractatus:edition:german:de:6.23
   $type: Passage
   remark: urn:tractatus:remark:6.23
   number: "6.23"
@@ -7409,7 +7411,7 @@ passages:
 
     Es charakterisiert die logische Form zweier Ausdrücke,
     dass sie durch einander ersetzbar sind.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.231
+- $id: urn:tractatus:edition:german:de:6.231
   $type: Passage
   remark: urn:tractatus:remark:6.231
   number: "6.231"
@@ -7424,7 +7426,7 @@ passages:
 
     Es ist eine Eigenschaft von \glqq{}$1 + 1 + 1 + 1$\grqq{}, dass
     man es als \glqq{}$(1 + 1) + (1 + 1)$\grqq{} auffassen kann.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.232
+- $id: urn:tractatus:edition:german:de:6.232
   $type: Passage
   remark: urn:tractatus:remark:6.232
   number: "6.232"
@@ -7442,7 +7444,7 @@ passages:
     Ausdrücke, die das Gleichheitszeichen verbindet,
     dieselbe Bedeutung haben, da sich dies aus den
     beiden Ausdrücken selbst ersehen lässt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2321
+- $id: urn:tractatus:edition:german:de:6.2321
   $type: Passage
   remark: urn:tractatus:remark:6.2321
   number: "6.2321"
@@ -7456,7 +7458,7 @@ passages:
     ihre Richtigkeit einzusehen ist, ohne dass das, was
     sie ausdrücken, selbst mit den Tatsachen auf seine
     Richtigkeit hin verglichen werden muss.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2322
+- $id: urn:tractatus:edition:german:de:6.2322
   $type: Passage
   remark: urn:tractatus:remark:6.2322
   number: "6.2322"
@@ -7471,7 +7473,7 @@ passages:
     ihre Bedeutung kennen: und indem ich ihre Bedeutung
     kenne, weiss ich, ob sie dasselbe oder
     verschiedenes bedeuten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2323
+- $id: urn:tractatus:edition:german:de:6.2323
   $type: Passage
   remark: urn:tractatus:remark:6.2323
   number: "6.2323"
@@ -7482,7 +7484,7 @@ passages:
     Die Gleichung kennzeichnet nur den Standpunkt,
     von welchem ich die beiden Ausdrücke
     betrachte, nämlich vom Standpunkte ihrer Bedeutungsgleichheit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.233
+- $id: urn:tractatus:edition:german:de:6.233
   $type: Passage
   remark: urn:tractatus:remark:6.233
   number: "6.233"
@@ -7494,7 +7496,7 @@ passages:
     Probleme die Anschauung brauche, muss
     dahin beantwortet werden, dass eben die Sprache
     hier die nötige Anschauung liefert.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2331
+- $id: urn:tractatus:edition:german:de:6.2331
   $type: Passage
   remark: urn:tractatus:remark:6.2331
   number: "6.2331"
@@ -7508,14 +7510,14 @@ passages:
     diese Anschauung.
 
     Die Rechnung ist kein Experiment.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.234
+- $id: urn:tractatus:edition:german:de:6.234
   $type: Passage
   remark: urn:tractatus:remark:6.234
   number: "6.234"
   locator: PropG:6.234
   text: Die Mathematik ist eine Methode der Logik.
   sourceTeX: Die Mathematik ist eine Methode der Logik.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.2341
+- $id: urn:tractatus:edition:german:de:6.2341
   $type: Passage
   remark: urn:tractatus:remark:6.2341
   number: "6.2341"
@@ -7527,7 +7529,7 @@ passages:
     ist es, mit Gleichungen zu arbeiten. Auf dieser
     Methode beruht es nämlich, dass jeder Satz der
     Mathematik sich von selbst verstehen muss.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.24
+- $id: urn:tractatus:edition:german:de:6.24
   $type: Passage
   remark: urn:tractatus:remark:6.24
   number: "6.24"
@@ -7547,7 +7549,7 @@ passages:
     Anzahl von Gleichungen zu neuen Gleichungen
     vor, indem wir, den Gleichungen entsprechend,
     Ausdrücke durch andere ersetzen.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.241
+- $id: urn:tractatus:edition:german:de:6.241
   $type: Passage
   remark: urn:tractatus:remark:6.241
   number: "6.241"
@@ -7571,7 +7573,7 @@ passages:
     = (\Omega'\Omega)'(\Omega'\Omega)'x = \Omega'\Omega'\Omega'\Omega'x = \Omega^{1 + 1 + 1 + 1}{}'x = \Omega^{4}{}'x.
     \end{split}
     \end{gather*}
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3
+- $id: urn:tractatus:edition:german:de:6.3
   $type: Passage
   remark: urn:tractatus:remark:6.3
   number: "6.3"
@@ -7582,7 +7584,7 @@ passages:
     Die Erforschung der Logik bedeutet die Erforschung
     \Emph{aller Gesetzmässigkeit}. Und ausserhalb
     der Logik ist alles Zufall.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.31
+- $id: urn:tractatus:edition:german:de:6.31
   $type: Passage
   remark: urn:tractatus:remark:6.31
   number: "6.31"
@@ -7594,7 +7596,7 @@ passages:
     jedenfalls kein logisches Gesetz sein, denn es ist
     offenbar ein sinnvoller Satz.---Und darum kann es
     auch kein Gesetz a priori sein.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.32
+- $id: urn:tractatus:edition:german:de:6.32
   $type: Passage
   remark: urn:tractatus:remark:6.32
   number: "6.32"
@@ -7603,7 +7605,7 @@ passages:
   sourceTeX: |-
     Das Kausalitätsgesetz ist kein Gesetz, sondern
     die Form eines Gesetzes.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.321
+- $id: urn:tractatus:edition:german:de:6.321
   $type: Passage
   remark: urn:tractatus:remark:6.321
   number: "6.321"
@@ -7616,7 +7618,7 @@ passages:
     gibt,---etwa der kleinsten Wir\-kung---so
     gibt es in der Physik Kausalitätsgesetze, Gesetze
     von der Kausalitätsform.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3211
+- $id: urn:tractatus:edition:german:de:6.3211
   $type: Passage
   remark: urn:tractatus:remark:6.3211
   number: "6.3211"
@@ -7630,7 +7632,7 @@ passages:
     ehe man genau wuss\-te, wie es lautete. (Hier, wie
     immer, stellt sich das a priori Gewisse als etwas
     rein Logisches heraus.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.33
+- $id: urn:tractatus:edition:german:de:6.33
   $type: Passage
   remark: urn:tractatus:remark:6.33
   number: "6.33"
@@ -7641,7 +7643,7 @@ passages:
     Wir \Emph{glauben} nicht a priori an ein Erhaltungsgesetz,
     sondern wir \Emph{wissen} a priori die
     Möglichkeit einer logischen Form.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.34
+- $id: urn:tractatus:edition:german:de:6.34
   $type: Passage
   remark: urn:tractatus:remark:6.34
   number: "6.34"
@@ -7655,7 +7657,7 @@ passages:
     in der Natur etc.\ etc., alle diese sind Einsichten
     a priori über die mögliche Formgebung der
     Sätze der Wissenschaft.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.341
+- $id: urn:tractatus:edition:german:de:6.341
   $type: Passage
   remark: urn:tractatus:remark:6.341
   number: "6.341"
@@ -7701,7 +7703,7 @@ passages:
     Anzahl, so muss man mit dem System der
     Mechanik jeden beliebigen Satz der Physik
     hinschreiben können.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.342
+- $id: urn:tractatus:edition:german:de:6.342
   $type: Passage
   remark: urn:tractatus:remark:6.342
   number: "6.342"
@@ -7731,7 +7733,7 @@ passages:
     Auch das sagt etwas über die Welt, dass sie sich
     durch die eine Mechanik einfacher beschreiben
     lässt, als durch die andere.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.343
+- $id: urn:tractatus:edition:german:de:6.343
   $type: Passage
   remark: urn:tractatus:remark:6.343
   number: "6.343"
@@ -7742,7 +7744,7 @@ passages:
     Die Mechanik ist ein Versuch, alle \Emph{wahren}
     Sätze, die wir zur Weltbeschreibung brauchen,
     nach Einem Plane zu konstruieren.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3431
+- $id: urn:tractatus:edition:german:de:6.3431
   $type: Passage
   remark: urn:tractatus:remark:6.3431
   number: "6.3431"
@@ -7753,7 +7755,7 @@ passages:
     Durch den ganzen logischen Apparat hindurch
     sprechen die physikalischen Gesetze doch von den
     Gegenständen der Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3432
+- $id: urn:tractatus:edition:german:de:6.3432
   $type: Passage
   remark: urn:tractatus:remark:6.3432
   number: "6.3432"
@@ -7767,7 +7769,7 @@ passages:
     allgemeine ist. Es ist in ihr \zumBeispiel\ nie von
     \Emph{bestimmten} materiellen Punkten die Rede,
     sondern immer nur von \Emph{irgend welchen}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.35
+- $id: urn:tractatus:edition:german:de:6.35
   $type: Passage
   remark: urn:tractatus:remark:6.35
   number: "6.35"
@@ -7786,7 +7788,7 @@ passages:
 
     Gesetze, wie der Satz vom Grunde, etc., handeln
     vom Netz, nicht von dem, was das Netz beschreibt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.36
+- $id: urn:tractatus:edition:german:de:6.36
   $type: Passage
   remark: urn:tractatus:remark:6.36
   number: "6.36"
@@ -7801,7 +7803,7 @@ passages:
 
     Aber freilich kann man das nicht sagen: es
     zeigt sich.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.361
+- $id: urn:tractatus:edition:german:de:6.361
   $type: Passage
   remark: urn:tractatus:remark:6.361
   number: "6.361"
@@ -7811,7 +7813,7 @@ passages:
     In der Ausdrucksweise Hertz's könnte man
     sagen: Nur \Emph{gesetzmässige} Zusammenhänge
     sind \Emph{denkbar}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3611
+- $id: urn:tractatus:edition:german:de:6.3611
   $type: Passage
   remark: urn:tractatus:remark:6.3611
   number: "6.3611"
@@ -7844,7 +7846,7 @@ passages:
     so können wir diese als \Emph{Ursache} des Eintreffens
     des einen und Nicht-Eintreffens des anderen
     auffassen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.36111
+- $id: urn:tractatus:edition:german:de:6.36111
   $type: Passage
   remark: urn:tractatus:remark:6.36111
   number: "6.36111"
@@ -7874,7 +7876,7 @@ passages:
     Raum umdrehen könnte.
   illustrations:
   - images/space.pdf
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.362
+- $id: urn:tractatus:edition:german:de:6.362
   $type: Passage
   remark: urn:tractatus:remark:6.362
   number: "6.362"
@@ -7885,7 +7887,7 @@ passages:
     Was sich beschreiben lässt, das kann auch
     geschehen, und was das Kausalitätsgesetz ausschliessen
     soll, das lässt sich auch nicht beschreiben.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.363
+- $id: urn:tractatus:edition:german:de:6.363
   $type: Passage
   remark: urn:tractatus:remark:6.363
   number: "6.363"
@@ -7897,7 +7899,7 @@ passages:
     % -----File: 180.png---
     wir das \Emph{einfachste} Gesetz annehmen, das mit
     unseren Erfahrungen in Einklang zu bringen ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3631
+- $id: urn:tractatus:edition:german:de:6.3631
   $type: Passage
   remark: urn:tractatus:remark:6.3631
   number: "6.3631"
@@ -7913,7 +7915,7 @@ passages:
     Es ist klar, dass kein Grund vorhanden ist, zu
     glauben, es werde nun auch wirklich der einfachste
     Fall eintreten.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.36311
+- $id: urn:tractatus:edition:german:de:6.36311
   $type: Passage
   remark: urn:tractatus:remark:6.36311
   number: "6.36311"
@@ -7924,7 +7926,7 @@ passages:
     Dass die Sonne morgen aufgehen wird, ist eine
     Hypothese; und das heisst: wir \Emph{wissen} nicht, ob
     sie aufgehen wird.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.37
+- $id: urn:tractatus:edition:german:de:6.37
   $type: Passage
   remark: urn:tractatus:remark:6.37
   number: "6.37"
@@ -7935,7 +7937,7 @@ passages:
     Einen Zwang, nach dem Eines geschehen müsste,
     weil etwas anderes geschehen ist, gibt es nicht. Es
     gibt nur eine \Emph{logische} Notwendigkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.371
+- $id: urn:tractatus:edition:german:de:6.371
   $type: Passage
   remark: urn:tractatus:remark:6.371
   number: "6.371"
@@ -7947,7 +7949,7 @@ passages:
     Täuschung zugrunde, dass die sogenannten Naturgesetze
     die Erklärungen der Naturerscheinungen
     seien.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.372
+- $id: urn:tractatus:edition:german:de:6.372
   $type: Passage
   remark: urn:tractatus:remark:6.372
   number: "6.372"
@@ -7965,14 +7967,14 @@ passages:
     Alten sind allerdings insofern klarer, als sie einen
     klaren Abschluss anerkennen, während es bei dem
     neuen System scheinen soll, als sei \Emph{alles} erklärt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.373
+- $id: urn:tractatus:edition:german:de:6.373
   $type: Passage
   remark: urn:tractatus:remark:6.373
   number: "6.373"
   locator: PropG:6.373
   text: Die Welt ist unabhängig von meinem Willen.
   sourceTeX: Die Welt ist unabhängig von meinem Willen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.374
+- $id: urn:tractatus:edition:german:de:6.374
   $type: Passage
   remark: urn:tractatus:remark:6.374
   number: "6.374"
@@ -7988,7 +7990,7 @@ passages:
     verbürgte, und den angenommenen physikalischen
     Zusammenhang könnten wir doch nicht selbst
     wieder wollen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.375
+- $id: urn:tractatus:edition:german:de:6.375
   $type: Passage
   remark: urn:tractatus:remark:6.375
   number: "6.375"
@@ -7997,7 +7999,7 @@ passages:
   sourceTeX: |-
     Wie es nur eine \Emph{logische} Notwendigkeit gibt,
     so gibt es auch nur eine \Emph{logische} Unmöglichkeit.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.3751
+- $id: urn:tractatus:edition:german:de:6.3751
   $type: Passage
   remark: urn:tractatus:remark:6.3751
   number: "6.3751"
@@ -8026,14 +8028,14 @@ passages:
     Kontradiktion sein kann. Die Aussage, dass ein
     Punkt des Gesichtsfeldes zu gleicher Zeit zwei
     verschiedene Farben hat, ist eine Kontradiktion.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.4
+- $id: urn:tractatus:edition:german:de:6.4
   $type: Passage
   remark: urn:tractatus:remark:6.4
   number: "6.4"
   locator: PropG:6.4
   text: Alle Sätze sind gleichwertig.
   sourceTeX: Alle Sätze sind gleichwertig.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.41
+- $id: urn:tractatus:edition:german:de:6.41
   $type: Passage
   remark: urn:tractatus:remark:6.41
   number: "6.41"
@@ -8060,7 +8062,7 @@ passages:
     Welt liegen, denn sonst wäre dies wieder zufällig.
 
     Es muss ausserhalb der Welt liegen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.42
+- $id: urn:tractatus:edition:german:de:6.42
   $type: Passage
   remark: urn:tractatus:remark:6.42
   number: "6.42"
@@ -8073,7 +8075,7 @@ passages:
     Darum kann es auch keine Sätze der Ethik geben.
 
     Sätze können nichts Höheres ausdrücken.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.421
+- $id: urn:tractatus:edition:german:de:6.421
   $type: Passage
   remark: urn:tractatus:remark:6.421
   number: "6.421"
@@ -8091,7 +8093,7 @@ passages:
     Die Ethik ist \DPtypo{transscendental}{transcendental}.
 
     (Ethik und Aesthetik sind Eins.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.422
+- $id: urn:tractatus:edition:german:de:6.422
   $type: Passage
   remark: urn:tractatus:remark:6.422
   number: "6.422"
@@ -8118,7 +8120,7 @@ passages:
     (Und das ist auch klar, dass der Lohn etwas
     Angenehmes, die Strafe etwas Unangenehmes sein
     muss.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.423
+- $id: urn:tractatus:edition:german:de:6.423
   $type: Passage
   remark: urn:tractatus:remark:6.423
   number: "6.423"
@@ -8133,7 +8135,7 @@ passages:
 
     Und der Wille als Phänomen interessiert nur
     die Psychologie.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.43
+- $id: urn:tractatus:edition:german:de:6.43
   $type: Passage
   remark: urn:tractatus:remark:6.43
   number: "6.43"
@@ -8156,7 +8158,7 @@ passages:
 
     Die Welt des Glücklichen ist eine andere als die
     des Unglücklichen.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.431
+- $id: urn:tractatus:edition:german:de:6.431
   $type: Passage
   remark: urn:tractatus:remark:6.431
   number: "6.431"
@@ -8165,7 +8167,7 @@ passages:
   sourceTeX: |-
     Wie auch beim Tod die Welt sich nicht ändert,
     sondern aufhört.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.4311
+- $id: urn:tractatus:edition:german:de:6.4311
   $type: Passage
   remark: urn:tractatus:remark:6.4311
   number: "6.4311"
@@ -8186,7 +8188,7 @@ passages:
 
     Unser Leben ist ebenso endlos, wie unser
     Gesichtsfeld grenzenlos ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.4312
+- $id: urn:tractatus:edition:german:de:6.4312
   $type: Passage
   remark: urn:tractatus:remark:6.4312
   number: "6.4312"
@@ -8212,7 +8214,7 @@ passages:
 
     (Nicht Probleme der Naturwissenschaft sind ja
     zu lösen.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.432
+- $id: urn:tractatus:edition:german:de:6.432
   $type: Passage
   remark: urn:tractatus:remark:6.432
   number: "6.432"
@@ -8224,7 +8226,7 @@ passages:
     \enlargethispage{1pt} % enlarge to make the last line fit
     gleichgültig. Gott offenbart sich nicht \Emph{in}
     der Welt.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.4321
+- $id: urn:tractatus:edition:german:de:6.4321
   $type: Passage
   remark: urn:tractatus:remark:6.4321
   number: "6.4321"
@@ -8233,7 +8235,7 @@ passages:
   sourceTeX: |-
     Die Tatsachen gehören alle nur zur Aufgabe,
     nicht zur Lösung.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.44
+- $id: urn:tractatus:edition:german:de:6.44
   $type: Passage
   remark: urn:tractatus:remark:6.44
   number: "6.44"
@@ -8242,7 +8244,7 @@ passages:
   sourceTeX: |-
     Nicht \Emph{wie} die Welt ist, ist das Mystische,
     sondern \Emph{dass} sie ist.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.45
+- $id: urn:tractatus:edition:german:de:6.45
   $type: Passage
   remark: urn:tractatus:remark:6.45
   number: "6.45"
@@ -8257,7 +8259,7 @@ passages:
 
     Das Gefühl der Welt als begrenztes Ganzes ist
     das mystische.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.5
+- $id: urn:tractatus:edition:german:de:6.5
   $type: Passage
   remark: urn:tractatus:remark:6.5
   number: "6.5"
@@ -8276,7 +8278,7 @@ passages:
 
     Wenn sich eine Frage überhaupt stellen lässt,
     so \Emph{kann} sie auch beantwortet werden.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.51
+- $id: urn:tractatus:edition:german:de:6.51
   $type: Passage
   remark: urn:tractatus:remark:6.51
   number: "6.51"
@@ -8293,7 +8295,7 @@ passages:
     Denn Zweifel kann nur bestehen, wo eine Frage
     besteht; eine Frage nur, wo eine Antwort besteht,
     und diese nur, wo etwas \Emph{gesagt} werden \Emph{kann}.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.52
+- $id: urn:tractatus:edition:german:de:6.52
   $type: Passage
   remark: urn:tractatus:remark:6.52
   number: "6.52"
@@ -8307,7 +8309,7 @@ passages:
     Lebensprobleme noch gar nicht berührt sind.
     Freilich bleibt dann eben keine Frage mehr; und
     eben dies ist die Antwort.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.521
+- $id: urn:tractatus:edition:german:de:6.521
   $type: Passage
   remark: urn:tractatus:remark:6.521
   number: "6.521"
@@ -8324,7 +8326,7 @@ passages:
     denen der Sinn des Lebens nach langen Zweifeln
     klar wurde, warum diese dann nicht sagen konnten,
     worin dieser Sinn bestand.)
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.522
+- $id: urn:tractatus:edition:german:de:6.522
   $type: Passage
   remark: urn:tractatus:remark:6.522
   number: "6.522"
@@ -8333,7 +8335,7 @@ passages:
   sourceTeX: |-
     Es gibt allerdings Unaussprechliches. Dies
     \Emph{zeigt} sich, es ist das Mystische.
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.53
+- $id: urn:tractatus:edition:german:de:6.53
   $type: Passage
   remark: urn:tractatus:remark:6.53
   number: "6.53"
@@ -8357,7 +8359,7 @@ passages:
     hätte nicht das Gefühl, dass wir
     ihn Philosophie lehrten---aber \Emph{sie} wäre die einzig
     streng richtige.}
-- $id: urn:tractatus:edition:gutenberg-1922:de:6.54
+- $id: urn:tractatus:edition:german:de:6.54
   $type: Passage
   remark: urn:tractatus:remark:6.54
   number: "6.54"
@@ -8375,7 +8377,7 @@ passages:
 
     Er muss diese Sätze überwinden, dann sieht er
     die Welt richtig.
-- $id: urn:tractatus:edition:gutenberg-1922:de:7
+- $id: urn:tractatus:edition:german:de:7
   $type: Passage
   remark: urn:tractatus:remark:7
   number: "7"
