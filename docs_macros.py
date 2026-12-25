@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 
-import markdown
+import material
 import yaml
 from jinja2 import Template
 from mkdocs.structure.toc import get_toc
@@ -181,45 +181,32 @@ def define_env(env):
         return _adr_metadata(date, status, prerequisite)
 
     @env.macro
+    def roadmap_tasks():
+        query = Path(env.project_dir, "docs/project/roadmap/tasks.rq")
+        return env.sparqld.query(query.read_text(encoding="utf-8"))
+
+    @env.macro
     def edition_metadata():
         catalog = Path(env.project_dir, "docs/sources/sources.yamlld")
         sources = yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
         template = Path(env.project_dir, "overrides/sources.html")
+        icon_dir = Path(material.__file__).parent / "templates/.icons/simple"
+        icons = {
+            name: (icon_dir / f"{name}.svg").read_text(encoding="utf-8")
+            for name in ("html5", "creativecommons", "wikisource")
+        }
         return Template(template.read_text(encoding="utf-8"), autoescape=True).render(
+            icons=icons,
             sources={item["$id"]: item for item in sources},
         )
 
     @env.macro
     def english_translation():
-        query = Path(env.project_dir, "docs/queries/english-translation.rq").read_text(encoding="utf-8")
-        rows = list(env.sparqld.query(query))
-        if not rows:
-            raise ValueError("The English translation is missing from the graph")
-        grouped = {}
-        for row in rows:
-            number = row["number"].value
-            grouped.setdefault(number, []).append(row)
-        selected = {number: entries[0]["edition"].value for number, entries in grouped.items()}
-        editions, parallel = parallel_editions(env, PassageHTML, selected)
-        labels = {}
+        editions, grouped, labels = parallel_editions(env, PassageHTML)
         env.conf.extra["editions"] = edition_groups(editions)
         env.conf.extra["term_filters"] = Concordance(env).filters()
         output = []
-        for number, entries in grouped.items():
-            row = entries[0]
-            text = row["text"].value
-            edition = row["edition"].value
-            if edition == "ogden-ramsey":
-                notes = [(entry["noteNumber"].value, entry["noteText"].value)
-                         for entry in entries if entry["noteNumber"] is not None]
-                for note_number, note_text in notes:
-                    label = f"{number}-{note_number}"
-                    text = text.replace(f"[^{note_number}]", f"[^{label}]")
-                    text += f"\n\n[^{label}]: {note_text}"
-                text = markdown.markdown(text, extensions=["footnotes", "tables", "fenced_code"])
-            parser = PassageHTML()
-            parser.feed(text)
-            labels[number] = parser.toc_label(number)
+        for number, (reading, alternatives) in grouped.items():
             remark_number = escape(number)
             level = _remark_level(number, grouped)
             fragment = remark_number
@@ -229,12 +216,8 @@ def define_env(env):
                 f'<a class="remark-number" href="#{fragment}" aria-label="Remark {remark_number}">'
                 f'<b>{remark_number}</b></a> '
             )
-            output.append(f'<div class="passage" data-edition="{edition}" lang="en">')
-            if edition == "ogden-ramsey":
-                output.append('<small class="edition-note">Ogden–Ramsey translation</small> ')
-            output.append("".join(parser.parts))
-            output.append("</div>")
-            output.append(_table_anchors(number, parallel.get(number, "")))
+            output.append(reading)
+            output.append(_table_anchors(number, alternatives))
             output.append("</div>")
         env.page.reading_toc = _reading_toc(labels)
         return "\n".join(output)
