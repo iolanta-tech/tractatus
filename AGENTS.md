@@ -17,3 +17,10 @@ Run the files in `docs/queries/` as read-only SPARQL.
    published text and graph.
 
 Keep personal reading history and private conversations out of the site.
+
+## Mathematical notation
+
+Typeset every inline and displayed formula in every edition with TeX.
+Preserve each edition's symbols, grouping, and line order. Keep saved sources
+intact. If notation is missing, record the gap in the reader graph and link
+to the source. Never supply a formula from another edition.
