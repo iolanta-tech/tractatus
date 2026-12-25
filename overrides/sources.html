@@ -1,19 +1,22 @@
+{% macro icon(name) -%}
+  <span class="md-icon" aria-hidden="true">{{ icons[name] | safe }}</span>
+{%- endmacro %}
 {% macro credit(key, title, file, saved, note="") -%}
   {% set source = sources[file] %}
   <div data-edition="{{ key }}"{% if key != "pears-mcguinness" %} hidden{% endif %}>
-    <strong><a href="{{ source.source }}">{{ title }}</a></strong>
-    <br><a href="sources/{{ file }}">{{ saved }}</a>
+    <strong><a href="{{ source.source }}">{% if key == "wikisource-spanish" %}{{ icon("wikisource") }} {% endif %}{{ title }}</a></strong>
+    <br><a href="sources/{{ file }}">{% if saved == "Saved HTML" %}{{ icon("html5") }} {% endif %}{{ saved }}</a>
     {% if source.license %}
-      · <a href="{{ source.license }}">{{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}</a>
+      · <a href="{{ source.license }}">{{ icon("creativecommons") }} {{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}</a>
     {% endif %}
     {{ caller() if caller is defined else "" }}
-    {% if note %}<br>{{ note }}{% endif %}
+    {% if note %}<br>{% if key == "wikisource-spanish" %}{{ note }}{% else %}<a href="{{ source.source }}">{{ note }}</a>{% endif %}{% endif %}
   </div>
 {%- endmacro %}
 <div class="edition-metadata" aria-live="polite">
   {% call credit("pears-mcguinness", "English · Pears–McGuinness", "iowa-map.html.txt", "Saved HTML") %}
     · <a href="sources/iowa-map-bundle.js.txt">Data</a>
-    · University of Iowa Tractatus Map<br>Reuse terms unverified
+    · <a href="{{ sources["iowa-map.html.txt"].source }}">University of Iowa Tractatus Map</a><br>Reuse terms unverified
   {% endcall %}
   {% for key, title, language in [
     ("ogden-ramsey", "English · Ogden–Ramsey (1922)", "english"),
