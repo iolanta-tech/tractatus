@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
     "jeeves-shell>=2.3.4",
+    "latex2mathml>=3.81.1",
     "mkdocs-macros-sparqld>=0.3.3",
     "mkdocs-material>=9.8.2",
     "PyYAML>=6",
