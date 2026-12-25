@@ -71,7 +71,6 @@
 .remark .sfmiddle { vertical-align: middle; font-family: 'DejaVu Sans', sans-serif; }
 
 .md-typeset [data-remark] { scroll-margin-top: 3rem; }
-.edition-note { color: var(--md-default-fg-color--light); }
 
 table[data-adr-comparison] .chosen { background: #edf7ed; }
 table[data-adr-comparison] .not-selected { background: #fff8e1; }
@@ -232,3 +231,13 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 }
 .md-typeset .source-page { font-size: .55rem; vertical-align: super; line-height: 0; }
 .missing-passage { color: var(--md-default-fg-color--light); font-style: italic; }
+
+.passage .equation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .3em;
+  margin-block: .65em;
+}
+.passage math { font-family: math; }
+.passage math[display="block"] { overflow-x: auto; }
