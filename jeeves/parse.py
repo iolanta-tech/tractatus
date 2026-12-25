@@ -21,7 +21,10 @@ _IOWA_SOURCE = "iowa-map-bundle.js.txt"
 _IOWA_EXPORT = "e.exports={sections:["
 _SOURCE_NAME = "gutenberg-1922-bilingual.tex"
 _SOURCE_URL = "https://www.gutenberg.org/files/5740/5740-t/5740-t.tex"
-_EDITION_IRI = f"urn:tractatus:edition:{_GUTENBERG}"
+_GUTENBERG_TEXTS = {
+    "de": ("urn:tractatus:edition:german", "Wittgenstein"),
+    "en": ("urn:tractatus:edition:ogden-ramsey", "Ogden–Ramsey"),
+}
 _EDITION_CONTEXT = "urn:tractatus:context:edition"
 
 _JS_STRING = r"""(?:"(?:\\[\s\S]|[^"\\])*"|'(?:\\[\s\S]|[^'\\])*')"""
@@ -334,7 +337,7 @@ def _passages(section: str, language: str, command: str) -> dict[str, dict[str, 
             raise ValueError(f"Empty {language} passage {number}")
 
         passage = {
-            "$id": f"{_EDITION_IRI}:{language}:{number}",
+            "$id": f"{_GUTENBERG_TEXTS[language][0]}:{language}:{number}",
             "$type": "Passage",
             "remark": f"urn:tractatus:remark:{number}",
             "number": number,
@@ -365,9 +368,11 @@ def _edition_document(
             _EDITION_CONTEXT,
             {"text": {"@id": "schema:text", "@language": language}},
         ],
-        "$id": _EDITION_IRI,
+        "$id": _GUTENBERG_TEXTS[language][0],
         "$type": "Edition",
-        "schema:name": "Tractatus Logico-Philosophicus (1922)",
+        "schema:name": _GUTENBERG_TEXTS[language][1],
+        "schema:inLanguage": language,
+        "schema:encodingFormat": "text/markdown",
         "source": f"sparqld:sources/{_SOURCE_NAME}",
         "sourceDownload": _SOURCE_URL,
         "passages": list(passages.values()),
