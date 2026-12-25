@@ -240,4 +240,6 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
   margin-block: .65em;
 }
 .passage math { font-family: math; }
+.passage[lang] { tab-size: 4; }
+.passage .transcription { white-space: pre; overflow-x: auto; }
 .passage math[display="block"] { overflow-x: auto; }
