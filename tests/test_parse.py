@@ -55,7 +55,10 @@ class GutenbergParserTest(unittest.TestCase):
                     {"text": {"@id": "schema:text", "@language": language}},
                 ],
             )
-            self.assertEqual(edition["$id"], "urn:tractatus:edition:gutenberg-1922")
+            key = {"en": "ogden-ramsey", "de": "german"}[language]
+            self.assertEqual(edition["$id"], f"urn:tractatus:edition:{key}")
+            self.assertEqual(edition["schema:inLanguage"], language)
+            self.assertEqual(edition["schema:encodingFormat"], "text/markdown")
             self.assertEqual(edition["source"], f"sparqld:sources/{source.name}")
             self.assertEqual(len(edition["passages"]), 526)
             for passage in edition["passages"]:
