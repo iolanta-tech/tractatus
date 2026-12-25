@@ -8,6 +8,9 @@ import re
 import markdown
 from latex2mathml.converter import convert
 
+import markdown_math
+import pears_math
+import plain_math
 
 
 LANGUAGES = {"de": "Deutsch", "en": "English", "es": "Español", "hi": "हिन्दी", "it": "Italiano", "pt": "Português"}
@@ -20,14 +23,46 @@ def typeset(formula, display=False):
         formula = re.sub(r"\\(?:begin|end)\{(?:gathered|split)\}", "", formula)
         return "".join(typeset(line, True) for line in formula.split(r"\\") if line.strip())
     if display and "=" in formula and r"\begin" not in formula:
-        terms = re.split(r"(?==)", formula)
+        # An equality in a sum's lower limit belongs to that limit.
+        depth = 0
+        boundaries = [0]
+        for index, symbol in enumerate(formula):
+            if symbol == "{":
+                depth += 1
+            elif symbol == "}":
+                depth -= 1
+            elif symbol == "=" and depth == 0:
+                boundaries.append(index)
+        boundaries.append(len(formula))
+        terms = [formula[start:end] for start, end in zip(boundaries, boundaries[1:])]
         parts = "".join(convert(term.strip()) for term in terms if term.strip())
         return f'<div class="equation">{parts}</div>'
     return convert(formula, display="block" if display else "inline")
 
 
+def truth_table(match):
+    """Typeset fenced truth tables while preserving empty result cells."""
+    rows = [line.split("|") for line in match[1].splitlines()]
+    if any("$" in cell for row in rows for cell in row):
+        # Keep the translated explanations in Markdown alongside the formulas.
+        return "| | | |\n|---|---|---|\n" + match[1].replace(r"\mathbin{|}", r"\mathbin{\vert}")
+    columns = "|".join("c" for cell in rows[0])
+    body = r" \\ ".join(" & ".join(cell.strip() for cell in row) for row in rows)
+    return rf"$$\begin{{array}}{{{columns}}}{body}\end{{array}}$$"
+
+
+def render_inline(parser):
+    for index, part in enumerate(parser.parts):
+        if "$" in part:
+            parser.parts[index] = re.sub(
+                r"\$([^$]+)\$", lambda match: typeset(unescape(match[1])), part
+            )
+
+
 def render_markdown(parser, text):
     # Sanitize passage markup before inserting generated MathML.
+    text = markdown_math.convert_passage(text)
+    text = re.sub(r"```text\n(.*?)```", truth_table, text, flags=re.S)
     html = markdown.markdown(
         text, extensions=["footnotes", "tables", "fenced_code", "pymdownx.arithmatex"],
         extension_configs={"pymdownx.arithmatex": {
@@ -36,21 +71,49 @@ def render_markdown(parser, text):
     )
     parser.feed(html)
     # Markdown protects equations inside code spans and fenced truth tables.
+    render_inline(parser)
     for index, part in enumerate(parser.parts):
-        if "$" in part:
-            parser.parts[index] = re.sub(
-                r"\$([^$]+)\$", lambda match: typeset(unescape(match[1])), part
-            )
-
         if part in ('<span class="arithmatex">', '<div class="arithmatex">'):
             parser.parts[index + 1] = typeset(unescape(parser.parts[index + 1]), part.startswith("<div"))
 
 
+def plain_lines(text):
+    """Keep each source row, including repeated headers and empty cells."""
+    lines = text.splitlines()
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        if not re.fullmatch(r" *p(?:[ \t]+q(?:[ \t]+r)?)?[ \t]*", line):
+            yield line
+            index += 1
+            continue
+        rows = [line.split()]
+        index += 1
+        while index < len(lines) and re.fullmatch(r"[ \t]*[TVF](?:[ \t]+[TVF])*[ \t]*", lines[index]):
+            rows.append(lines[index].split())
+            index += 1
+        if len(rows) == 1:
+            yield line
+            continue
+        width = max(map(len, rows))
+        body = r" \\ ".join(" & ".join(row + [""] * (width - len(row))) for row in rows)
+        yield rf"[math]\begin{{array}}{{{'|'.join('c' * width)}}}{body}\end{{array}}[/math]"
+
+
 def render_plain(parser, text):
-    for index, line in enumerate(text.splitlines()):
+    if re.search(r"(?m)^\s*\([TVF]{4}\)", text):
+        parser.parts.append('<div class="transcription">')
+        render_plain_lines(parser, text)
+        parser.parts.append("</div>")
+    else:
+        render_plain_lines(parser, text)
+
+
+def render_plain_lines(parser, text):
+    for index, line in enumerate(plain_lines(text)):
         if index:
             parser.parts.append("<br>")
-        for part in re.split(r"(\[math\].*?\[/math\])", line):
+        for part in re.split(r"(\[math\].*?\[/math\])", plain_math.convert_passage(line)):
             if part.startswith("[math]") and part.endswith("[/math]"):
                 formula = part[6:-7]
                 if formula.startswith(r"\displaystyle{") and formula.endswith("}"):
@@ -89,7 +152,8 @@ def render_passage(entries, parser_class, note_prefix):
     text = row["introduction"].value if row["introduction"] else row["text"].value
     encoding = row["format"].value
     if encoding == "text/html":
-        parser.feed(text)
+        parser.feed(pears_math.convert_passage(text))
+        render_inline(parser)
     elif encoding == "text/markdown":
         for entry in entries:
             if entry["noteNumber"] is None:
@@ -100,7 +164,12 @@ def render_passage(entries, parser_class, note_prefix):
             text += f"\n\n[^{label}]: {entry['noteText'].value}"
         render_markdown(parser, text)
     else:
-        render_plain(parser, text)
+        if row["issue"]:
+            parser.parts.append('<div class="transcription">')
+            parser.parts.append(escape(text))
+            parser.parts.append("</div>")
+        else:
+            render_plain(parser, text)
 
     if row["equations"]:
         for equation in row["equations"].value.splitlines():
@@ -110,7 +179,7 @@ def render_passage(entries, parser_class, note_prefix):
         page = int(row["proofPage"].value)
         parser.parts.append(
             f' <a class="source-page" href="{filename}#page={page}" target="_blank"'
-            f' rel="noopener" aria-label="Proof on PDF page {page}">PDF {page}</a>'
+            f' rel="noopener" aria-label="Source on PDF page {page}">PDF {page}</a>'
         )
     if row["issue"]:
         source = escape(row["proofFile"].value.removeprefix("sparqld:"))
