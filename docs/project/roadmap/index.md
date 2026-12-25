@@ -6,7 +6,8 @@ hide:
 
 # :material-map-marker-path: Roadmap
 
-The diagram tracks work to make editions easier to collect & compare. It shows
-each task’s status & which tasks depend on others.
+{% for task in roadmap_tasks() %}
+**{{ task["status"].value | capitalize }}** · {{ task["title"].value | replace("Vitrify", "[:fontawesome-brands-github: Vitrify](https://github.com/iolanta-tech/vitrify)") }}
+{% endfor %}
 
 {{ roadmap_mermaid('docs/project/roadmap/tasks.rq') }}
