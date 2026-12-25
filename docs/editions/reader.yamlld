@@ -1,0 +1,49 @@
+"@context":
+  "@vocab": "urn:tractatus:"
+  schema: https://schema.org/
+  graph:
+    "@type": "@id"
+  source:
+    "@id": http://purl.org/dc/terms/source
+    "@type": "@id"
+$id: urn:tractatus:reader
+primary:
+  graph: sparqld:editions/pears-mcguinness/en.yamlld
+  key: pears-mcguinness
+  label: English · Pears–McGuinness
+  format: text/html
+presentation:
+  - $id: urn:tractatus:edition:pears-mcguinness:en:6.241
+    format: text/markdown
+    introduction: |-
+      Thus the proof of the proposition $2 \times 2 = 4$ runs as follows:
+    equations: |-
+      (\Omega^{\nu})^{\mu}{}^{\prime}x = \Omega^{\nu \times \mu}{}^{\prime}x \text{ Def.}
+      \Omega^{2 \times 2}{}^{\prime}x = (\Omega^{2})^{2}{}^{\prime}x = (\Omega^{2})^{1+1}{}^{\prime}x = \Omega^{2}{}^{\prime}\Omega^{2}{}^{\prime}x
+      = \Omega^{1+1}{}^{\prime}\Omega^{1+1}{}^{\prime}x = (\Omega^{\prime}\Omega)^{\prime}(\Omega^{\prime}\Omega)^{\prime}x
+      = \Omega^{\prime}\Omega^{\prime}\Omega^{\prime}\Omega^{\prime}x = \Omega^{1+1+1+1}{}^{\prime}x = \Omega^{4}{}^{\prime}x.
+  - $id: urn:tractatus:edition:german:de:6.241
+    source: sparqld:sources/gutenberg-1922-bilingual.pdf
+    schema:pageStart: 156
+  - $id: urn:tractatus:edition:ogden-ramsey:en:6.241
+    source: sparqld:sources/gutenberg-1922-bilingual.pdf
+    schema:pageStart: 85
+  - $id: urn:tractatus:edition:spanish:es:6.241
+    equations: &proof |-
+      (\Omega^{\nu})^{\mu\prime}x = \Omega^{\nu \times \mu\prime}x \text{ Def.}
+      \Omega^{2 \times 2\prime}x = (\Omega^2)^{2\prime}x = (\Omega^2)^{1+1\prime}x = \Omega^{2\prime}\Omega^{2\prime}x = \Omega^{1+1\prime}\Omega^{1+1\prime}x
+      (\Omega'\Omega)'(\Omega'\Omega)'x = \Omega'\Omega'\Omega'\Omega'x = \Omega^{1+1+1+1\prime}x = \Omega^{4\prime}x
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 111
+  - $id: urn:tractatus:edition:italian:it:6.241
+    equations: *proof
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 109
+  - $id: urn:tractatus:edition:portuguese:pt:6.241
+    equations: *proof
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 106
+  - $id: urn:tractatus:edition:wikisource-spanish:es:6.241
+    introduction: "Por tanto la prueba de la proposición '2 X 2 = 4' es como sigue:"
+    issue: Superscripts missing in the saved text.
+    source: sparqld:sources/wikisource-spanish.html.txt
