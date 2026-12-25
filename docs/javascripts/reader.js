@@ -61,8 +61,8 @@
     else params.delete("compare");
   }
 
-  function render(selected = filter.value) {
-    updateTerms(selected);
+  function render(selected) {
+    updateTerms(selected ?? filter.value);
     if (primary.value === secondary.value) secondary.value = "";
     for (const credit of credits.children) {
       credit.hidden = ![primary.value, secondary.value].includes(credit.dataset.edition);
@@ -70,6 +70,11 @@
     const firstCredit = credits.querySelector(`[data-edition="${primary.value}"]`);
     if (firstCredit && firstCredit !== credits.firstElementChild) credits.prepend(firstCredit);
     for (const option of secondary.options) option.disabled = option.value === primary.value;
+    const target = document.getElementById(location.hash.slice(1))?.closest("[data-remark]");
+    if (selected && target && filter.value &&
+        !terms[primary.value][filter.value].numbers.includes(target.id)) {
+      filter.value = "";
+    }
     const term = terms[primary.value]?.[filter.value];
     const matches = term && new Set(term.numbers);
     const context = new URLSearchParams();
@@ -82,16 +87,15 @@
     for (const remark of remarks) {
       const passages = Array.from(remark.querySelectorAll(".passage"));
       const find = value => passages.find(passage => passage.dataset.edition === value);
-      const fallback = find("ogden-ramsey");
-      const resolve = value => find(value) || (value === preferred ? fallback : null);
-      const first = resolve(primary.value);
-      const second = resolve(secondary.value);
+      const first = find(primary.value);
+      const second = find(secondary.value);
+      if (second && (first.compareDocumentPosition(second) & Node.DOCUMENT_POSITION_PRECEDING)) {
+        first.after(second);
+      }
       for (const passage of passages) {
         passage.hidden = passage !== first && passage !== second;
         passage.classList.toggle("secondary", passage === second && passage !== first);
       }
-      const label = remark.querySelector(".edition-note");
-      if (label) label.hidden = primary.value !== preferred && secondary.value !== preferred;
       remark.hidden = !!matches && !matches.has(remark.id);
       const number = remark.querySelector(".remark-number");
       number.setAttribute("aria-label", term ? `Read ${remark.id} in context` : `Remark ${remark.id}`);
