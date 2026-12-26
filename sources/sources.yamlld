@@ -44,7 +44,7 @@ schema:hasPart:
   - $id: iowa-map-bundle.js.txt
     $type: schema:DigitalDocument
     source: https://tractatus.lib.uiowa.edu/map/js/bundle.js
-    dcterms:rights: The bundle includes copyrighted translations; reuse terms have not been established.
+    dcterms:rights: The bundle includes copyrighted translations; reuse terms have not been established. The site does not offer it for download.
   - $id: wikisource-spanish.html.txt
     $type: schema:DigitalDocument
     source: https://es.wikisource.org/wiki/Tractatus_Logico-Philosophicus
