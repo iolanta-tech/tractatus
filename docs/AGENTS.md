@@ -39,6 +39,11 @@ license, or a known defect in a source.
    changes what the page shows.
 8. **Cite and share.** The reader copies a link that opens the same remark,
    editions, and term.
+9. **Read the illustrated book.** The reader opens `/illustrated/` from the
+   header icon, chooses an edition, and reads the full text with pictures. The
+   reader prints it as a book, or saves it as a PDF for an e-ink reader. This
+   page has no comparison and no term filter. The pictures accompany the
+   remarks and do not explain them.
 
 ## No commentary
 
