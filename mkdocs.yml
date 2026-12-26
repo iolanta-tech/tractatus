@@ -11,6 +11,7 @@ theme:
     - toc.follow
 nav:
   - index.md
+  - illustrated/index.md
   - Project:
       - project/index.md
       - Roadmap: project/roadmap/index.md
