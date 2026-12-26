@@ -1,18 +1,22 @@
 {% macro icon(name) -%}
   <span class="md-icon" aria-hidden="true">{{ icons[name] | safe }}</span>
 {%- endmacro %}
+{% macro external(url) -%}
+  <a href="{{ url }}" data-address="{{ address(url) }}">{{ caller() }}</a>
+{%- endmacro %}
+{% set separator %}<span class="separator">·</span>{% endset %}
 {% macro credit(key, title, file, publisher="", note="") -%}
   {% set source = sources[file] %}
   <div data-edition="{{ key }}"{% if key != "pears-mcguinness" %} hidden{% endif %}>
     <strong>{{ title }}</strong><br>
     {% if file.endswith(".pdf") %}
-      <a href="sources/{{ file }}">PDF</a>{% if publisher %} ·{% endif %}
+      <span class="site-file"><a href="sources/{{ file }}">PDF</a> ·</span>
     {% endif %}
     {% if publisher %}
-      <a href="{{ source.source }}">{% if key == "wikisource-spanish" %}{{ icon("wikisource") }} {% endif %}{{ publisher }}</a>
+      {% call external(source.source) %}{% if key == "wikisource-spanish" %}{{ icon("wikisource") }} {% endif %}{{ publisher }}{% endcall %}
     {% endif %}
     {% if source.license %}
-      · <a href="{{ source.license }}">{{ icon("creativecommons") }} {{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}</a>
+      {{ separator }} {% call external(source.license) %}{{ icon("creativecommons") }} {{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}{% endcall %}
     {% endif %}
     {{ caller() if caller is defined else "" }}
     {% if note %}<br>{{ note }}{% endif %}
@@ -20,7 +24,7 @@
 {%- endmacro %}
 <div class="edition-metadata" aria-live="polite">
   {% call credit("pears-mcguinness", "English · Pears–McGuinness", "iowa-map.html.txt", "University of Iowa Tractatus Map") %}
-    · <a href="https://www.routledge.com/Tractatus-Logico-Philosophicus-2nd-Edition/Wittgenstein-McGuiness-Pears/p/book/9780415254083">Routledge edition</a>
+    {{ separator }} {% call external("https://www.routledge.com/Tractatus-Logico-Philosophicus-2nd-Edition/Wittgenstein-McGuiness-Pears/p/book/9780415254083") %}Routledge edition{% endcall %}
     <br>Translated by D. F. Pears and B. F. McGuinness. © 1961, 1974 Routledge &amp; Kegan Paul. Permission requested.
   {% endcall %}
   {% for key, title in [
@@ -28,8 +32,8 @@
     ("german", "Deutsch · Wittgenstein (1922)")
   ] %}
     {% call credit(key, title, "gutenberg-1922-bilingual.pdf") %}
-      {% if key == "german" %}· <a href="sources/max-planck-1921-german.pdf">1921 scan (PDF)</a>{% endif %}
-      · <a href="https://www.gutenberg.org/ebooks/5740">Project Gutenberg</a>
+      {% if key == "german" %}<span class="site-file"><a href="sources/max-planck-1921-german.pdf">1921 scan (PDF)</a> ·</span>{% endif %}
+      {% call external("https://www.gutenberg.org/ebooks/5740") %}Project Gutenberg{% endcall %}
     {% endcall %}
   {% endfor %}
   {{ credit("spanish", "Español · Alberto Buscató", "wittgenstein-project-spanish.pdf", "Wittgenstein Project",
