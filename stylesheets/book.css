@@ -1,0 +1,152 @@
+/* The printed form of the illustrated page: a book, not a web page.
+   The page has the 3:4 shape of an e-ink reader, so a PDF fills its screen. */
+
+@page {
+  size: 180mm 240mm;
+  margin: 20mm 20mm 24mm;
+  background: #fcf4e6;
+  print-color-adjust: exact;
+}
+/* Only the pages of the text carry a number, not the title page. */
+@page text {
+  @bottom-center { content: counter(page); font: 11pt "EB Garamond", Georgia, serif; }
+}
+.remark { page: text; }
+@page plate { margin: 0; }
+
+html, body { background: var(--paper); print-color-adjust: exact; }
+.md-header, .md-sidebar, .md-footer, .md-skip, .headerlink, .copy-link,
+.source-page, .print-book, .footnote-backref, h1 .twemoji { display: none !important; }
+.md-main__inner, .md-content, .md-content__inner { display: block; max-width: none; margin: 0; padding: 0 !important; }
+.md-content__inner::before { display: none; }
+article.md-typeset {
+  color: #000;
+  --line: 1.4;
+  --text: 16pt;
+  --unit: 1.8mm;
+  /* A hair less than the page, so that rounding does not add an empty page. */
+  --sheet-height: 239.9mm;
+  font: 16pt/1.4 "EB Garamond", "Tiro Devanagari Hindi", Georgia, serif;
+  font-variant-numeric: oldstyle-nums;
+}
+.md-typeset a { color: inherit; }
+
+/* Title page. The credits stand at its foot, like a publisher's imprint. */
+.md-typeset h1 {
+  box-sizing: border-box;
+  height: 82mm;
+  margin: 0;
+  padding-top: 52mm;
+  color: #000;
+  font: 400 27pt/1.2 "EB Garamond", Georgia, serif;
+  letter-spacing: 0;
+  text-align: center;
+}
+.md-typeset h1 + p { height: 16mm; margin: 0; font-size: 16pt; text-align: center; }
+.md-typeset .illustrator { height: 22mm; margin: 0; font-size: 13pt; text-align: center; }
+
+.edition-metadata {
+  break-after: page;
+  box-sizing: border-box;
+  height: 66mm;
+  break-inside: avoid;
+  text-wrap: balance;
+  align-content: end;
+  text-align: center;
+  justify-content: center;
+  color: #000;
+  font-size: 10.5pt;
+  line-height: 1.4;
+}
+.edition-metadata strong { color: #000; font-weight: 600; }
+.edition-metadata .md-icon { display: none; }
+/* On paper, each source is a line with its address. */
+.edition-metadata :is(.site-file, .separator), .edition-metadata a ~ br { display: none; }
+.edition-metadata a[data-address] { display: block; overflow-wrap: anywhere; }
+.edition-metadata a[data-address]::after { content: ": " attr(data-address); }
+
+/* Text: the numbers stand in their own column. */
+.md-typeset .remark { display: block; position: relative; margin: 0 0 2.8mm; padding-inline-start: 23mm; }
+.md-typeset .remark-number {
+  float: left;
+  margin-inline-start: -23mm;
+}
+/* A remark starts only where three lines fit. Otherwise its number could stay at
+   the foot of a page, without its words. */
+.remark::before {
+  --lines: 3;
+  content: "";
+  display: block;
+  height: calc(var(--lines) * 16pt * var(--line));
+  margin-bottom: calc(-1 * var(--lines) * 16pt * var(--line));
+  break-inside: avoid;
+}
+/* A truth table in the first paragraph is taller. */
+.remark:has(.passage:not([hidden]) > :first-child mtable)::before { --lines: 7; }
+:is(.sheet .remark, .remark:has(.plate))::before { display: none; }
+/* The small shift keeps the top of a badge off the page before it. */
+.md-typeset .remark-number { position: relative; top: .3mm; break-inside: avoid; }
+/* Each main proposition opens a page. */
+.remark[data-level="0"] { break-before: page; }
+.passage { overflow: visible; orphans: 2; widows: 2; }
+.remark:not([data-level="0"]) .passage { text-align: justify; hyphens: auto; }
+.md-typeset .passage p { margin: 0 0 1.4mm; }
+.md-typeset .passage p + p { text-indent: 1em; }
+.passage .transcription { white-space: pre-wrap; text-align: start; }
+.passage :is(table, math, .equation, img), .md-typeset__table { break-inside: avoid; }
+.passage :is(table, pre, code), .md-typeset .passage table:not([class]) { font: inherit; font-size: 13pt; background: none; }
+/* The table of the sixteen truth-functions fits on one page. */
+.md-typeset [data-remark="5.101"] .passage table { font-size: 11pt; }
+.md-typeset [data-remark="5.101"] .passage table td { padding: .1em .3em; }
+.md-typeset .footnote { color: #000; font-size: 12pt; }
+
+/* A plate stays on the page of its remark. */
+.remark:has(.plate) { break-inside: avoid; }
+.md-typeset .remark .plate { max-width: 100%; max-height: 114mm; margin: 5mm 0 4mm; }
+
+/* A main proposition with a plate has a page of its own, edge to edge. */
+.md-typeset .remark[data-level="0"]:has(.plate) {
+  page: plate;
+  break-before: page;
+  break-after: page;
+  height: var(--sheet-height);
+  margin: 0;
+  overflow: hidden;
+}
+.md-typeset .remark[data-level="0"] .plate { margin: 0; max-height: none; }
+.md-typeset [data-level="0"]:has(.plate) .remark-number { top: 0; }
+.md-typeset [data-level="0"]:has(.plate) .footnote {
+  position: absolute;
+  inset: auto 15mm 12mm;
+  contain: none;
+  font-size: 8.5pt;
+  line-height: 1.25;
+}
+
+/* Several remarks on one plate have a page of their own too. */
+.sheet {
+  break-before: page;
+  break-after: page;
+  height: var(--sheet-height);
+  margin: 0;
+  overflow: hidden;
+  padding-inline: 20mm;
+}
+.sheet, .sheet .remark { page: plate; }
+/* Words that are too long for one page start on the plate and continue on plain
+   pages without a page number. Each page repeats the padding, in place of the
+   margins of a plain page. */
+.sheet.continued {
+  height: auto;
+  overflow: visible;
+  padding-block: 20mm 24mm;
+  box-decoration-break: clone;
+}
+.sheet.continued::before {
+  content: "";
+  display: block;
+  height: calc(var(--words-from) * var(--sheet-height) - 20mm);
+}
+.sheet.continued .remark::before { display: block; }
+.sheet .remark[data-level="0"] { break-before: auto; }
+.sheet .source-page { display: none; }

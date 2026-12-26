@@ -1,0 +1,146 @@
+/* The look that the illustrated page and its printed book share. */
+/* The paper of the pictures. `book.css` repeats the color for the page margins. */
+:root { --paper: #fcf4e6; --md-default-bg-color: var(--paper); }
+article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgia, serif; }
+.md-typeset h1 { font-family: inherit; }
+.md-typeset h1, .md-typeset h1 + p, .md-typeset .illustrator, .edition-metadata { text-align: center; }
+.edition-metadata { justify-content: center; }
+.md-typeset .illustrator a { white-space: nowrap; }
+.md-typeset h1 .twemoji { display: none; }
+
+/* One badge and one text style, on a plate and on a plain page. */
+.md-typeset .remark-number {
+  justify-self: start;
+  box-sizing: border-box;
+  min-width: 2.2em;
+  margin-top: calc((var(--line) - 1.35) / 1.7 * 1em);
+  padding: 0 .45em;
+  border-radius: .3em;
+  background: #6b5d4d !important;
+  color: var(--paper);
+  font-size: .85em;
+  font-variant-numeric: lining-nums;
+  line-height: calc(1.35 / .85);
+  text-align: center;
+  /* Browsers leave backgrounds out of the print unless told otherwise. */
+  print-color-adjust: exact;
+}
+.md-typeset a.remark-number:is(:hover, :focus) { color: var(--paper); }
+.md-typeset .remark-number b { font-weight: 400; }
+.passage { line-height: var(--line); }
+
+/* The main propositions are larger, with or without a plate. One unit is a hundredth of
+   the width of a plate. On a small screen, the words stay above the size of the other remarks. */
+article.md-typeset {
+  --unit: min(1cqi, max(.7vh, .22rem));
+  --sheet-height: calc(400 / 3 * var(--unit));
+  --words: max(4.3 * var(--unit), 1.15 * var(--text));
+  --words-line: calc(1.35 * var(--words));
+  --words-badge: max(7 * var(--unit), var(--words-line));
+}
+.md-typeset [data-level="0"] .remark-number {
+  width: var(--words-badge);
+  min-width: 0;
+  height: var(--words-badge);
+  margin-top: 0;
+  padding: 0;
+  border-radius: calc(var(--words-badge) / 6);
+  font-size: calc(5 / 7 * var(--words-badge));
+  line-height: var(--words-badge);
+}
+[data-level="0"] .passage {
+  /* The first line stands level with the badge. */
+  padding-top: calc((var(--words-badge) - var(--words-line)) / 2);
+  font-size: var(--words);
+  line-height: var(--words-line);
+  text-align: start;
+  hyphens: manual;
+}
+
+@media screen {
+  .md-content__inner { container-type: inline-size; }
+  article.md-typeset { --line: 1.5; --text: clamp(.95rem, .8rem + .6vw, 1.1rem); font-size: var(--text); }
+  .md-typeset .print-book { margin: 1.2rem 0 2rem; text-align: center; }
+  .md-typeset .print-book button { padding: .4em 1em; border-width: 1px; font-size: .8rem; cursor: pointer; }
+  .md-typeset .remark { grid-template-columns: 3.6em minmax(0, 1fr); column-gap: .7em; }
+}
+
+/* Several remarks on one plate. The words start at a given share of its height,
+   and the plate must be calm from there on. */
+.sheet {
+  position: relative;
+  box-sizing: border-box;
+  width: calc(100 * var(--unit));
+  min-height: var(--sheet-height);
+  margin: 0 auto 2rem;
+  padding: calc(var(--words-from) * var(--sheet-height)) calc(5 * var(--unit)) calc(2 * var(--unit));
+  isolation: isolate;
+  background: var(--paper);
+}
+.md-typeset .sheet .remark:first-of-type { margin-top: 0; }
+.md-typeset .sheet > .plate {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  width: 100%;
+  height: var(--sheet-height);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+}
+@media screen {
+  /* On a narrow screen the words can run past the picture: it fades into the paper. */
+  .sheet > .plate { mask-image: linear-gradient(#000 82%, transparent); }
+}
+
+/* A main proposition with a plate: the words stand on the plate, so the lowest
+   quarter of the plate must be calm. */
+.md-typeset .remark[data-level="0"]:has(.plate) {
+  position: relative;
+  display: grid;
+  grid-template-columns: max-content fit-content(calc(80 * var(--unit)));
+  grid-template-rows: var(--sheet-height) auto;
+  column-gap: calc(2.5 * var(--unit));
+  justify-content: center;
+  width: calc(100 * var(--unit));
+  margin: 0 auto 2rem;
+  padding: 0;
+  isolation: isolate;
+}
+.md-typeset .remark[data-level="0"] .plate {
+  grid-area: auto;
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  width: 100%;
+  height: var(--sheet-height);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+}
+.md-typeset [data-level="0"]:has(.plate) .remark-number {
+  float: none;
+  grid-area: 1 / 1;
+  align-self: start;
+  margin: calc(105 * var(--unit)) 0 0;
+}
+[data-level="0"]:has(.plate) .passage:not([hidden]) {
+  display: grid;
+  grid-area: 1 / 2 / span 2;
+  grid-template-rows: subgrid;
+  margin-top: calc(105 * var(--unit));
+  overflow: visible;
+}
+.md-typeset [data-level="0"]:has(.plate) .passage > p { margin: 0; }
+[data-level="0"]:has(.plate) .source-page { display: none; }
+.md-typeset [data-level="0"]:has(.plate) .footnote {
+  grid-row: 2;
+  contain: inline-size;
+  margin: .6rem 0 0;
+  font-size: .7rem;
+  line-height: 1.4;
+}
+.md-typeset [data-level="0"]:has(.plate) .footnote :is(hr, p, ol, li) { margin-block: 0; }
+[data-level="0"]:has(.plate) .footnote hr { display: none; }

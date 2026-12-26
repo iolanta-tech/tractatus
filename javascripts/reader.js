@@ -1,19 +1,20 @@
+// The illustrated page has the reading edition only: no comparison, and no terms.
 (() => {
   const primary = document.querySelector("#reading-edition");
   if (!primary) return;
   const header = document.querySelector(".md-header");
   const controls = header.querySelector(".reader-controls");
-  const secondary = document.querySelector("#comparison-edition");
+  const secondary = document.querySelector("#comparison-edition") ?? document.createElement("select");
   const termClear = document.querySelector("#term-clear");
   const termStatus = document.querySelector("#term-status");
   const copyStatus = document.querySelector("#copy-status");
   const termHint = document.querySelector("#term-hint");
-  const copyLink = document.querySelector("#copy-link").content.firstElementChild;
+  const copyLink = document.querySelector("#copy-link")?.content.firstElementChild;
   const article = document.querySelector("article");
   const remarks = Array.from(document.querySelectorAll("[data-remark]"));
   const credits = document.querySelector(".edition-metadata");
   const available = new Set(Array.from(primary.options, option => option.value));
-  const terms = JSON.parse(controls.dataset.terms);
+  const terms = JSON.parse(controls.dataset.terms ?? "{}");
   const key = "tractatus.editions";
   try {
     const [first] = JSON.parse(localStorage.getItem(key) || "[]");
@@ -28,6 +29,7 @@
   let active = "";
 
   function updateTerm() {
+    if (!termClear) return;
     const { words: examples } = terms.wirklichkeit;
     const example = examples[primary.value] ?? examples[secondary.value];
     termHint.hidden = !example;
@@ -284,7 +286,7 @@
     }
   });
 
-  termClear.addEventListener("click", () => {
+  termClear?.addEventListener("click", () => {
     follow("");
     const remark = document.getElementById(history.state?.remark) ?? remarks[0];
     remark.querySelector(".remark-number").focus({ preventScroll: true });

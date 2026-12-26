@@ -48,6 +48,7 @@
 .passage tr:not(:has(td, th:not(:empty))) { display: none; }
 
 .remark img { max-width: 100%; height: auto; }
+.remark .plate { grid-column: 1 / -1; display: block; max-height: 85vh; width: auto; margin: 1.2rem auto; }
 .remark .mathrel { padding: 0 0.25em; }
 .remark sup .mathrel { padding: 0; }
 .remark .mathop { padding-right: 0.15em; }
@@ -104,7 +105,9 @@ table[data-adr-comparison] a > .twemoji { pointer-events: none; }
 /* Pages without the lists have room for the home link at every width. */
 .md-header:not(:has(.reader-controls)) .md-logo { display: block; }
 .header-link { display: none; margin-inline: auto .4rem; font-size: .7rem; opacity: .8; }
-.header-link:is(:hover, :focus-visible) { opacity: 1; }
+.header-link ~ .header-link { margin-inline-start: 0; }
+.header-link svg { display: block; width: 1.2rem; height: 1.2rem; }
+.header-link:is(:hover, :focus-visible, [aria-current]) { opacity: 1; }
 /* The reading settings need the width, so the home page shows only the icon. */
 .reader-controls ~ .md-header__source { width: auto; margin-inline: auto 0; }
 .reader-controls ~ .md-header__source .md-source__repository { display: none; }
