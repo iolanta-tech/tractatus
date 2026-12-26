@@ -6,11 +6,12 @@
   const secondary = document.querySelector("#comparison-edition");
   const termClear = document.querySelector("#term-clear");
   const termStatus = document.querySelector("#term-status");
+  const copyStatus = document.querySelector("#copy-status");
   const termHint = document.querySelector("#term-hint");
+  const copyLink = document.querySelector("#copy-link").content.firstElementChild;
   const article = document.querySelector("article");
   const remarks = Array.from(document.querySelectorAll("[data-remark]"));
   const credits = document.querySelector(".edition-metadata");
-  const preferred = primary.options[0].value;
   const available = new Set(Array.from(primary.options, option => option.value));
   const terms = JSON.parse(controls.dataset.terms);
   const key = "tractatus.editions";
@@ -153,6 +154,11 @@
       const number = remark.querySelector(".remark-number");
       number.setAttribute("aria-label", term ? `Read ${remark.id} in context` : `Remark ${remark.id}`);
       number.href = contextPrefix + "#" + remark.id;
+      if (term && !remark.hidden && !remark.querySelector(".copy-link")) {
+        const button = copyLink.cloneNode(true);
+        button.setAttribute("aria-label", `Copy link to ${remark.id} in these results`);
+        number.after(button);
+      }
       if (term && !remark.hidden && CSS.highlights) {
         for (const passage of [first, second]) {
           const pattern = patterns[active][passage?.dataset.edition];
@@ -255,22 +261,58 @@
   });
   article.addEventListener("pointerleave", () => markUnderPointer(null));
 
+  async function copyResultLink(remark) {
+    const url = new URL(location.href);
+    setEditions(url.searchParams);
+    url.searchParams.set("term", active);
+    url.hash = remark.id;
+    let message = `Copied the link to ${remark.id}`;
+    try {
+      await navigator.clipboard.writeText(url.href);
+    } catch {
+      message = "The browser did not allow copying";
+    }
+    copyStatus.textContent = message;
+    window.alert$?.next(message);
+  }
+
+  article.addEventListener("click", event => {
+    if (!active) return;
+    const remark = event.target.closest("[data-remark]");
+    if (event.target.closest(".copy-link")) {
+      copyResultLink(remark);
+    } else if (event.target.closest(".remark-number")) {
+      // A modified click opens the link in another tab or window.
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      follow("", { remark: remark.id, offset: offsetOf(remark) });
+    }
+  });
+
   termClear.addEventListener("click", () => {
     follow("");
     const remark = document.getElementById(history.state?.remark) ?? remarks[0];
     remark.querySelector(".remark-number").focus({ preventScroll: true });
   });
 
+  // Links and Back leave an entry without notice, so keep its place up to date.
+  let pendingScroll;
+  window.addEventListener("scroll", () => {
+    clearTimeout(pendingScroll);
+    pendingScroll = setTimeout(() => history.replaceState(currentPlace(), ""), 150);
+  }, { passive: true });
+
   window.addEventListener("hashchange", markSelected);
   window.addEventListener("popstate", event => {
     markSelected();
     const params = new URL(location.href).searchParams;
-    const edition = params.get("edition") || preferred;
     const term = params.get("term") || "";
-    const compare = params.get("compare") || "";
-    if (available.has(edition) && (edition !== primary.value ||
-        compare !== (secondary.value || "") || term !== active)) {
-      primary.value = edition;
+    const edition = params.get("edition");
+    let compare = params.get("compare") || "";
+    // Back does not undo the choice of a reading edition; save() updates the entry.
+    // If the reader now reads the entry's comparison, compare it with the entry's edition.
+    if (compare === primary.value) compare = edition;
+    if (edition !== primary.value || compare !== secondary.value || term !== active) {
       secondary.value = available.has(compare) ? compare : "";
       render(term);
       save();
@@ -283,6 +325,7 @@
   });
   render(initial.get("term"));
   markSelected();
-  if (initial.has("term") || initial.has("compare") || requested || primary.value !== preferred) save();
+  // The address always names the edition, so a copied link opens the same one.
+  save();
   controls.addEventListener("change", change);
 })();
