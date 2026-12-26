@@ -9,4 +9,4 @@ hide:
 - [Show parent remarks in the table of contents](show-parent-remarks.md)
 - [Select remarks by the German term](select-remarks-by-german-term.md)
 - [Choose a term to follow by clicking it in the text](choose-term-to-follow.md)
-- [Link each remark to …](link-remarks-to-typescripts.md)
+- [Link each remark to the three typescripts](link-remarks-to-typescripts.md)
