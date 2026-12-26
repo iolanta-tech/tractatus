@@ -43,7 +43,7 @@ The files saved for this project, from used & unused sources, with their origins
 | Saved file | Origin | Reuse terms |
 | --- | --- | --- |
 {% for source in source_files() -%}
-| [{{ source["$id"] }}](../../sources/{{ source["$id"] }}) | [{{ source["source"].split("/")[2] }}]({{ source["source"] }}) | {% if source.license %}[{{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}]({{ source.license }}){% if source["dcterms:rights"] %}. {% endif %}{% endif %}{{ source["dcterms:rights"] or "" }} |
+| {% if source["$id"] == "iowa-map-bundle.js.txt" %}{{ source["$id"] }}{% else %}[{{ source["$id"] }}](../../sources/{{ source["$id"] }}){% endif %} | [{{ source["source"].split("/")[2] }}]({{ source["source"] }}) | {% if source.license %}[{{ "CC BY-SA 4.0" if "/by-sa/" in source.license else "CC BY 4.0" }}]({{ source.license }}){% if source["dcterms:rights"] %}. {% endif %}{% endif %}{{ source["dcterms:rights"] or "" }} |
 {% endfor %}
 
 ## :material-arrow-right-bold-outline: Consequences

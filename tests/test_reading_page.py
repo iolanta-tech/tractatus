@@ -416,9 +416,13 @@ class ReadingPageTest(unittest.TestCase):
     def test_the_sources_page_lists_every_saved_file(self):
         self.open("project/decisions/use-published-editions/")
         sources = Path(__file__).resolve().parents[1] / "docs" / "sources"
-        links = self.page.locator("article td:first-child a")
-        names = sorted(links.all_text_contents())
+        saved = self.page.locator("article table").last.locator("td:first-child")
+        names = sorted(saved.all_text_contents())
         self.assertEqual(names, sorted(path.name for path in sources.iterdir() if path.suffix != ".yamlld"))
+        links = saved.locator("a")
+        withheld = "iowa-map-bundle.js.txt"
+        self.assertEqual(sorted(links.all_text_contents()), [name for name in names if name != withheld])
+        self.assertEqual(self.page.request.head(f"{self.address}sources/{withheld}").status, 404)
         for link in links.all():
             address = link.evaluate("link => link.href")
             self.assertTrue(self.page.request.head(address).ok, address)

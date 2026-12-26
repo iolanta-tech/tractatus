@@ -45,3 +45,4 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 exclude_docs: |
   **/AGENTS.md
+  /sources/iowa-map-bundle.js.txt
