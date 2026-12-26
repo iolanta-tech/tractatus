@@ -1,7 +1,11 @@
 site_name: Tractatus Logico-Philosophicus
+repo_url: https://github.com/iolanta-tech/tractatus
+repo_name: iolanta-tech/tractatus
 theme:
   name: material
   custom_dir: overrides
+  icon:
+    repo: fontawesome/brands/github
   features:
     - navigation.indexes
     - toc.follow
