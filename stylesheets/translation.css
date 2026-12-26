@@ -1,0 +1,297 @@
+/* Ink & Paper */
+:root {
+  --md-primary-fg-color: #244b45;
+  --md-default-bg-color: #faf8f1;
+  --md-default-fg-color: #252925;
+  --md-default-fg-color--light: #565e58;
+  --md-typeset-a-color: #20645d;
+  --md-accent-fg-color: #914422;
+  --md-code-bg-color: #eeeade;
+}
+.md-typeset h1 { color: var(--md-primary-fg-color); }
+
+.remark { margin: 1em 0; }
+.remark-legacy-anchor { scroll-margin-top: 3rem; }
+.md-typeset .remark-number, .numbering-example b {
+  color: #21342f;
+  border-radius: 0.2em;
+  padding: 0.08em 0.25em;
+}
+.numbering-key {
+  margin-block: .8rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .7rem;
+}
+.numbering-example {
+  display: flex;
+  align-items: center;
+  gap: clamp(.05rem, 2vw - .22rem, .35rem);
+  font-size: clamp(.58rem, 3.4vw, .75rem);
+  margin-bottom: .2rem;
+}
+.remark[data-level="0"] .remark-number, .numbering-example [data-level="0"] { background-color: #efc6c5; }
+.remark[data-level="1"] .remark-number, .numbering-example [data-level="1"] { background-color: #f5d6b6; }
+.remark[data-level="2"] .remark-number, .numbering-example [data-level="2"] { background-color: #efe6ae; }
+.remark[data-level="3"] .remark-number, .numbering-example [data-level="3"] { background-color: #c6e1cc; }
+.remark[data-level="4"] .remark-number, .numbering-example [data-level="4"] { background-color: #c7ddef; }
+.remark[data-level="5"] .remark-number, .numbering-example [data-level="5"] { background-color: #dfd1ea; }
+.remark-number:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.remark .overlined { text-decoration: overline; }
+.remark .centered, .remark .centeredsqueeze { text-align: center; }
+.remark table { margin: 1em auto; border-collapse: collapse; }
+.remark td, .remark th { padding: 0.15em 0.5em; }
+.passage .md-typeset__scrollwrap { margin-inline: 0; }
+.passage .md-typeset__table { padding-inline: 0; }
+.md-typeset .passage table:not([class]) td { padding: .4em .5em; }
+/* Markdown tables require a header row; these tables have no headers. */
+.passage tr:not(:has(td, th:not(:empty))) { display: none; }
+
+.remark img { max-width: 100%; height: auto; }
+.remark .mathrel { padding: 0 0.25em; }
+.remark sup .mathrel { padding: 0; }
+.remark .mathop { padding-right: 0.15em; }
+.remark .quant { padding-right: 0.2em; }
+.remark .mathrm, .remark .mathrm var { font-style: normal; }
+.remark .smallvar { font-size: 80%; }
+.remark .largeop { font-size: 200%; }
+.remark .largeparen { font-size: 250%; vertical-align: middle; }
+.remark .symbol { font-family: 'DejaVu Sans', sans-serif; }
+.remark .lowered { vertical-align: -0.5ex; }
+.remark .nudgedown { vertical-align: -0.2ex; }
+.remark .righttight, .remark .centertight, .remark .lefttight { padding: 0; border: 0; vertical-align: top; }
+.remark .righttight { text-align: right; }
+.remark .centertight { text-align: center; }
+.remark .lefttight { text-align: left; }
+.remark table.alignedmath td { vertical-align: baseline; }
+.remark table.truthtable, .remark table.possibilities { display: inline-table; vertical-align: middle; }
+.remark .truthtable th { border-bottom: 3px double; text-align: center; font-weight: normal; }
+.remark .truthtable td { border-bottom: 1px solid; text-align: center; }
+.remark .truthtable .l, .remark .truthtable .m { border-right: 1px solid; }
+.remark .middleright, .remark .middlecenter, .remark .middleleft { vertical-align: middle; white-space: nowrap; }
+.remark .middleright { text-align: right; }
+.remark .middlecenter, .remark .summationtop, .remark .summationmiddle, .remark .summationbottom { text-align: center; }
+.remark .middleleft { text-align: left; }
+.remark .summationtop, .remark .summationmiddle, .remark .summationbottom { white-space: nowrap; padding: 0; }
+.remark .summationtop { vertical-align: bottom; }
+.remark .sfmiddle { vertical-align: middle; font-family: 'DejaVu Sans', sans-serif; }
+
+.md-typeset [data-remark] { scroll-margin-top: 3rem; }
+
+table[data-adr-comparison] .chosen { background: #edf7ed; }
+table[data-adr-comparison] .not-selected { background: #fff8e1; }
+table[data-adr-comparison] .excl { background: #fdf0ee; }
+table[data-adr-comparison] .excl.hot { background: #f7d4cd; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .chosen { background: #17291e; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .not-selected { background: #332b16; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .excl { background: #261a19; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .excl.hot { background: #45231e; }
+/* The link’s tooltip gives the reason; the icon’s own tooltip would hide it. */
+table[data-adr-comparison] a > .twemoji { pointer-events: none; }
+
+.reader-controls {
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: .65rem;
+  min-width: 0;
+  padding-block: .2rem;
+  font-size: .7rem;
+}
+.reader-controls[hidden] { display: none; }
+/* A fixed title width keeps the lists in place when the term label appears. */
+.md-header__title:has(~ .reader-controls) { flex: 0 0 13rem; }
+/* Pages without the lists have room for the home link at every width. */
+.md-header:not(:has(.reader-controls)) .md-logo { display: block; }
+.header-link { display: none; margin-inline: auto .4rem; font-size: .7rem; opacity: .8; }
+.header-link:is(:hover, :focus-visible) { opacity: 1; }
+@media (min-width: 76.25em) {
+  .header-link { display: block; }
+}
+.edition-field {
+  position: relative;
+  min-width: 0;
+  flex: 0 1 11rem;
+  width: 11rem;
+}
+.edition-field > span {
+  position: absolute;
+  pointer-events: none;
+}
+.edition-field > span:first-child {
+  top: .2rem;
+  left: .6rem;
+  font-size: .55rem;
+  line-height: .6rem;
+  opacity: .8;
+}
+.edition-field .md-icon { right: .3rem; top: .8rem; }
+.edition-field svg { width: 1rem; height: 1rem; }
+.edition-field select {
+  appearance: none;
+  width: 100%;
+  height: 2rem;
+  padding: .7rem 1.4rem 0 .6rem;
+  border: none;
+  border-radius: .2rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.edition-field:hover select { background: rgb(255 255 255 / .1); }
+.edition-field option { background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+.edition-field option:disabled { color: GrayText; }
+.edition-field select:focus {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+#term-clear {
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+  height: 1.7rem;
+  padding: 0 .3rem 0 .6rem;
+  border: 1px solid transparent;
+  border-radius: .2rem;
+  background: #f6d382;
+  color: #252925;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#term-clear[hidden] { display: none; }
+#term-clear .md-icon { height: 1rem; }
+#term-clear svg { width: 1rem; height: 1rem; }
+#term-clear:hover { border-color: currentColor; }
+#term-clear:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+#term-status, #copy-status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 59.9375em) {
+  /* The settings need the width; the page heading shows the title. */
+  .md-header__title:has(~ .reader-controls:not([hidden])) { display: none; }
+  .reader-controls { flex-grow: 1; margin-inline-end: .4rem; }
+}
+@media (max-width: 30em) {
+  .reader-controls { gap: .3rem; font-size: .6rem; }
+  .edition-field select { padding-inline: .35rem 1rem; }
+  .edition-field .md-icon { right: .05rem; }
+  .edition-field > span:first-child { left: .35rem; }
+}
+@supports (appearance: base-select) {
+  .edition-field select, .edition-field select::picker(select) { appearance: base-select; }
+  .edition-field select { align-items: center; overflow: hidden; white-space: nowrap; }
+  .edition-field select::picker-icon { display: none; }
+  .edition-field select::picker(select) {
+    border: none;
+    border-radius: .2rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    box-shadow: var(--md-shadow-z2);
+    padding-block: .25rem;
+    font-size: .75rem;
+  }
+  .edition-field option {
+    padding: .45rem .6rem;
+    color: var(--md-default-fg-color);
+    font-size: .75rem;
+    cursor: pointer;
+  }
+  .edition-field option:checked { color: var(--md-primary-fg-color); }
+  .edition-field option:disabled { color: var(--md-default-fg-color--lighter); }
+  .edition-field option:is(:hover, :focus-visible) { background: var(--md-code-bg-color); }
+}
+.md-typeset .remark {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: .45rem;
+  align-items: start;
+  scroll-margin-top: 3.4rem;
+}
+.remark-legacy-anchor { position: absolute; }
+.remark-number { grid-column: 1; grid-row: 1; line-height: 1.44; }
+/* Below the number, where a finger can press each of them. */
+.copy-link {
+  display: none;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 1.3rem;
+  padding: .15rem;
+  border-radius: .2rem;
+  color: var(--md-default-fg-color--light);
+  cursor: pointer;
+}
+.filtered .copy-link { display: block; }
+.copy-link:is(:hover, :focus-visible) { color: var(--md-accent-fg-color); }
+.copy-link:focus-visible { outline: 2px solid currentColor; }
+.copy-link svg { display: block; width: .9rem; height: .9rem; }
+.passage { grid-column: 2; grid-row: 1; overflow-x: auto; }
+.passage > :first-child { margin-top: 0; }
+.passage > :last-child { margin-bottom: 0; }
+.comparing .remark {
+  grid-template-columns: 3.5rem repeat(2, minmax(0, 1fr));
+  column-gap: 1rem;
+}
+.comparing .remark-number { justify-self: start; }
+.comparing .secondary { grid-column: 3; }
+@media (max-width: 44em) {
+  .comparing .remark { grid-template-columns: max-content minmax(0, 1fr); column-gap: .4rem; }
+  .comparing .secondary {
+    grid-column: 2;
+    grid-row: 2;
+    border-inline-start: 2px solid var(--md-primary-fg-color);
+    padding-inline-start: .6rem;
+    margin-top: .3rem;
+  }
+}
+
+.md-typeset .remark[hidden], .filtered .md-sidebar--secondary { display: none; }
+/* The outline links to every remark, so the menu omits it while a term hides some. */
+.filtered .md-nav--primary .md-nav__link[for="__toc"], .filtered .md-nav--primary .md-nav--secondary { display: none; }
+.filtered .md-nav--primary .md-nav__link[for="__toc"] ~ a.md-nav__link { display: flex; }
+::highlight(term) { background-color: #f6d382; color: #252925; }
+::highlight(term-under-pointer) { text-decoration: underline; }
+.over-term .passage { cursor: pointer; }
+@media (max-width: 43em) {
+  .reader-controls:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .edition-field { width: auto; }
+  #term-clear { grid-column: 1 / -1; justify-content: space-between; }
+  .filtered .md-typeset .remark { scroll-margin-top: 5.6rem; }
+}
+
+.edition-metadata {
+  color: var(--md-default-fg-color--light);
+  font-size: .7rem;
+  line-height: 1.55;
+  display: grid;
+  gap: .5rem 1rem;
+}
+.edition-metadata .md-icon svg { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; }
+.edition-metadata strong { color: var(--md-default-fg-color); }
+@media (min-width: 44.01em) {
+  .comparing .edition-metadata {
+    padding-inline-start: 4.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.md-typeset .source-page { font-size: .55rem; vertical-align: super; line-height: 0; }
+.missing-passage { color: var(--md-default-fg-color--light); font-style: italic; }
+
+.passage .equation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .3em;
+  margin-block: .65em;
+}
+.passage math { font-family: math; }
+.passage[lang] { tab-size: 4; }
+.passage .transcription { white-space: pre; overflow-x: auto; }
+.passage[data-edition="wikisource-spanish"] .transcription { white-space: pre-wrap; }
+/* Glyphs extend up to 2px past the MathML box; the padding holds them. */
+.passage math[display="block"] { overflow: auto hidden; padding-block: .15em; }

@@ -1,0 +1,274 @@
+"@context":
+  "@vocab": "urn:tractatus:"
+  schema: https://schema.org/
+  graph:
+    "@type": "@id"
+  source:
+    "@id": http://purl.org/dc/terms/source
+    "@type": "@id"
+$id: urn:tractatus:reader
+primary:
+  graph: sparqld:editions/pears-mcguinness/en.yamlld
+  key: pears-mcguinness
+  label: English · Pears–McGuinness
+  format: text/html
+presentation:
+  - $id: urn:tractatus:edition:pears-mcguinness:en:6.241
+    format: text/markdown
+    introduction: |-
+      Thus the proof of the proposition $2 \times 2 = 4$ runs as follows:
+    equations: |-
+      (\Omega^{\nu})^{\mu}{}^{\prime}x = \Omega^{\nu \times \mu}{}^{\prime}x \text{ Def.}
+      \Omega^{2 \times 2}{}^{\prime}x = (\Omega^{2})^{2}{}^{\prime}x = (\Omega^{2})^{1+1}{}^{\prime}x = \Omega^{2}{}^{\prime}\Omega^{2}{}^{\prime}x
+      = \Omega^{1+1}{}^{\prime}\Omega^{1+1}{}^{\prime}x = (\Omega^{\prime}\Omega)^{\prime}(\Omega^{\prime}\Omega)^{\prime}x
+      = \Omega^{\prime}\Omega^{\prime}\Omega^{\prime}\Omega^{\prime}x = \Omega^{1+1+1+1}{}^{\prime}x = \Omega^{4}{}^{\prime}x.
+  - $id: urn:tractatus:edition:german:de:6.241
+    source: sparqld:sources/gutenberg-1922-bilingual.pdf
+    schema:pageStart: 156
+  - $id: urn:tractatus:edition:ogden-ramsey:en:6.241
+    source: sparqld:sources/gutenberg-1922-bilingual.pdf
+    schema:pageStart: 85
+  - $id: urn:tractatus:edition:spanish:es:6.241
+    equations: &proof |-
+      (\Omega^{\nu})^{\mu\prime}x = \Omega^{\nu \times \mu\prime}x \text{ Def.}
+      \Omega^{2 \times 2\prime}x = (\Omega^2)^{2\prime}x = (\Omega^2)^{1+1\prime}x = \Omega^{2\prime}\Omega^{2\prime}x = \Omega^{1+1\prime}\Omega^{1+1\prime}x
+      (\Omega'\Omega)'(\Omega'\Omega)'x = \Omega'\Omega'\Omega'\Omega'x = \Omega^{1+1+1+1\prime}x = \Omega^{4\prime}x
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 111
+  - $id: urn:tractatus:edition:italian:it:6.241
+    equations: *proof
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 109
+  - $id: urn:tractatus:edition:portuguese:pt:6.241
+    equations: *proof
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 106
+  - $id: urn:tractatus:edition:wikisource-spanish:es:6.241
+    format: text/markdown
+    introduction: |-
+      Por tanto la prueba de la proposición '$2 \mathrm{X} 2 = 4$' es como sigue:
+    issue: Superscripts missing in the saved text.
+    source: sparqld:sources/wikisource-spanish.html.txt
+  - $id: urn:tractatus:edition:spanish:es:6
+    introduction: |-
+      La forma general de la función de verdad es [math][\bar{p}, \bar{\xi}, N(\bar{\xi})][/math].
+      Esta es la forma general de la proposición.
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 96
+  - $id: urn:tractatus:edition:spanish:es:6.01
+    introduction: |-
+      La forma general de la operación [math]\Omega^{\prime}(\bar{\eta})[/math] es, por lo tanto:
+      [math][\bar{\xi}, N(\bar{\xi})]^{\prime}(\bar{\eta})(= [\bar{\eta}, \bar{\xi}, N(\bar{\xi})])[/math].
+      Esta es la forma más general de la transición de una proposición a otra.
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 97
+  - $id: urn:tractatus:edition:spanish:es:6.02
+    introduction: |-
+      Y así llegamos a los números: yo defino
+      [math]x = \Omega^{0\prime}x \text{ Def.}[/math]
+      y
+      [math]\Omega^{\prime}\Omega^{\nu\prime}x = \Omega^{\nu+1\prime}x \text{ Def.}[/math]
+      Así, según estas reglas de signos escribimos la serie
+      [math]x, \Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}\Omega^{\prime}x, \ldots[/math]
+      así:
+      [math]\Omega^{0\prime}x, \Omega^{0+1\prime}x, \Omega^{0+1+1\prime}x, \Omega^{0+1+1+1\prime}x, \ldots[/math]
+      Así escribo, en lugar de «[math][x, \xi, \Omega^{\prime}\xi][/math]»:
+      «[math][\Omega^{0\prime}x, \Omega^{\nu\prime}x, \Omega^{\nu+1\prime}x][/math]».
+      Y defino:
+      [math]0 + 1 = 1 \text{ Def.}[/math]
+      [math]0 + 1 + 1 = 2 \text{ Def.}[/math]
+      [math]0 + 1 + 1 + 1 = 3 \text{ Def.}[/math]
+      (etcétera).
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 97
+  - $id: urn:tractatus:edition:italian:it:6
+    introduction: |-
+      La forma generale della funzione di verità è: [math][\bar{p}, \bar{\xi}, N(\bar{\xi})][/math].
+      Questa è la forma generale della proposizione.
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 94
+  - $id: urn:tractatus:edition:italian:it:6.01
+    introduction: |-
+      La forma generale dell’operazione [math]\Omega^{\prime}(\bar{\eta})[/math] è quindi:
+      [math][\bar{\xi}, N(\bar{\xi})]^{\prime}(\bar{\eta})(= [\bar{\eta}, \bar{\xi}, N(\bar{\xi})])[/math].
+      Questa è la forma più generale del passaggio da una proposizione a un’altra.
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 95
+  - $id: urn:tractatus:edition:italian:it:6.02
+    introduction: |-
+      E così veniamo ai numeri: definisco
+      [math]x = \Omega^{0\prime}x \text{ Def.}[/math]
+      e
+      [math]\Omega^{\prime}\Omega^{\nu\prime}x = \Omega^{\nu+1\prime}x \text{ Def.}[/math]
+      Secondo questa regola segnica quindi scriviamo la serie
+      [math]x, \Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}\Omega^{\prime}x, \ldots[/math]
+      così:
+      [math]\Omega^{0\prime}x, \Omega^{0+1\prime}x, \Omega^{0+1+1\prime}x, \Omega^{0+1+1+1\prime}x, \ldots[/math]
+      Dunque, invece che «[math][x, \xi, \Omega^{\prime}\xi][/math]», scrivo:
+      «[math][\Omega^{0\prime}x, \Omega^{\nu\prime}x, \Omega^{\nu+1\prime}x][/math]».
+      E definisco:
+      [math]0 + 1 = 1 \text{ Def.}[/math]
+      [math]0 + 1 + 1 = 2 \text{ Def.}[/math]
+      [math]0 + 1 + 1 + 1 = 3 \text{ Def.}[/math]
+      (e così di seguito).
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 95
+  - $id: urn:tractatus:edition:portuguese:pt:6
+    introduction: |-
+      A forma geral da função de verdade é [math][\bar{p}, \bar{\xi}, N(\bar{\xi})][/math]
+      Esta é a forma geral da proposição.
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 91
+  - $id: urn:tractatus:edition:portuguese:pt:6.01
+    introduction: |-
+      A forma geral da operação [math]\Omega^{\prime}(\bar{\eta})[/math] é pois:
+      [math][\bar{\xi}, N(\bar{\xi})]^{\prime}(\bar{\eta})(= [\bar{\eta}, \bar{\xi}, N(\bar{\xi})])[/math].
+      Esta é a forma mais geral da transposição de uma proposição para outra.
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 92
+  - $id: urn:tractatus:edition:portuguese:pt:6.02
+    introduction: |-
+      Chegamos assim aos números. Defino:
+      [math]x = \Omega^{0\prime}x \text{ Def.}[/math]
+      e
+      [math]\Omega^{\prime}\Omega^{\nu\prime}x = \Omega^{\nu+1\prime}x \text{ Def.}[/math]
+      Segundo essa regra de signos, escrevemos pois a série:
+      [math]x, \Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}x, \Omega^{\prime}\Omega^{\prime}\Omega^{\prime}x, \ldots[/math]
+      como:
+      [math]\Omega^{0\prime}x, \Omega^{0+1\prime}x, \Omega^{0+1+1\prime}x, \Omega^{0+1+1+1\prime}x, \ldots[/math]
+      Em vez de “[math][x, \xi, \Omega^{\prime}\xi][/math]” escrevo, portanto,
+      “[math][\Omega^{0\prime}x, \Omega^{\nu\prime}x, \Omega^{\nu+1\prime}x][/math]”.
+      E defino:
+      [math]0 + 1 = 1 \text{ Def.}[/math]
+      [math]0 + 1 + 1 = 2 \text{ Def.}[/math]
+      [math]0 + 1 + 1 + 1 = 3 \text{ Def.}[/math]
+      (e assim por diante)
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 92
+  - $id: urn:tractatus:edition:spanish:es:6.001
+    introduction: |-
+      Esto no dice nada más que cada proposición es un resultado de la aplicación sucesiva de la operación [math]N(\bar{\xi})[/math] a las proposiciones elementales.
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 96
+  - $id: urn:tractatus:edition:portuguese:pt:6.001
+    introduction: |-
+      Isto nada mais diz do que: cada proposição resulta da aplicação sucessiva da operação [math]N(\bar{\xi})[/math] sôbre as proposições elementares.
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 92
+  - $id: urn:tractatus:edition:italian:it:6.001
+    introduction: |-
+      Questo non dice altro se non che ogni proposizione è un risultato dell’applicazione successiva dell’operazione [math]N(\bar{\xi})[/math] alle proposizioni elementari.
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 94
+  - $id: urn:tractatus:edition:wikisource-spanish:es:4.1252
+    issue: Some symbols or superscripts are unclear in the saved transcription.
+    source: sparqld:sources/wikisource-spanish.html.txt
+  - $id: urn:tractatus:edition:wikisource-spanish:es:5.101
+    issue: Some symbols or superscripts are unclear in the saved transcription.
+    source: sparqld:sources/wikisource-spanish.html.txt
+  - $id: urn:tractatus:edition:wikisource-spanish:es:5.5301
+    issue: Some symbols or superscripts are unclear in the saved transcription.
+    source: sparqld:sources/wikisource-spanish.html.txt
+  - $id: urn:tractatus:edition:wikisource-spanish:es:6.02
+    issue: Some symbols or superscripts are unclear in the saved transcription.
+    source: sparqld:sources/wikisource-spanish.html.txt
+  - $id: urn:tractatus:edition:spanish:es:4.442
+    introduction: |-
+      Es, por ejemplo, «[math]\begin{array}{ccc}\hline p & q & {}\\ \hline V & V & V\\ F & V & V\\ V & F & {}\\ F & F & V\\ \hline\end{array}[/math]» un signo proposicional.
+      La «raya de juicio» de Frege «[math]\vdash[/math]» carece por completo lógicamente de sentido, solo muestra en Frege (y Russell) que estos autores tienen las proposiciones así señaladas por verdaderas. «[math]\vdash[/math]» pertenece, por lo tanto, tan poco al armazón proposicional como, por así decirlo, el número de la proposición. Es imposible que una proposición pueda decir de sí misma que es verdadera). Si está establecido de una vez por todas el orden de las posibilidades de verdad en el esquema mediante una regla de combinación, entonces la última columna es por sí misma ya un término de las condiciones de verdad. Si escribimos esta columna en una fila, entonces el signo proposicional se vuelve: «[math](VV-V)(p, q)[/math]» o, más claramente, «[math](VVFV)(p, q)[/math]». (El número de posiciones en el paréntesis de la izquierda está determinado por el número de miembros en el de la derecha).
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 56
+  - $id: urn:tractatus:edition:italian:it:4.442
+    introduction: |-
+      Per esempio «[math]\begin{array}{ccc}\hline p & q & {}\\ \hline V & V & V\\ F & V & V\\ V & F & {}\\ F & F & V\\ \hline\end{array}[/math]» è un segno proposizionale.
+      (Il «segno di affermazione» di Frege «[math]\vdash[/math]» è logicamente del tutto privo di significato; in Frege (e Russell) esso indica solo che questi autori tengono per vere le proposizioni da esso contrassegnate. «[math]\vdash[/math]» non appartiene quindi alla struttura della proposizione più di quanto [le appartenga] per esempio il numero della proposizione. È impossibile che una proposizione dica di se stessa che è vera.) Se la sequenza di possibilità di verità nello schema è stabilita una volta per tutte mediante una regola di combinazione, allora l’ultima colonna da sola è già un’espressione delle condizioni di verità. Se riscriviamo questa colonna come riga, il segno proposizionale diviene: «[math](VV-V)(p, q)[/math]» o, più esplicitamente, «[math](VVFV)(p, q)[/math]». (Il numero dei posti nella parentesi a sinistra è determinato dal numero dei termini in quella a destra.)
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 54
+  - $id: urn:tractatus:edition:portuguese:pt:4.442
+    introduction: |-
+      Por exemplo: “[math]\begin{array}{ccc}\hline p & q & {}\\ \hline V & V & V\\ F & V & V\\ V & F & {}\\ F & F & V\\ \hline\end{array}[/math]” é um signo proposicional.
+      (O “traço de juízo” “[math]\vdash[/math]”, introduzido por Frege, do ponto de vista lógico carece inteiramente de denotação; indica em Frege (e Russell) que tais autores tomam como verdadeiras as proposições assim designadas. “[math]\vdash[/math]” pertence tão pouco à construção da proposição como, por exemplo, a numeração das proposições. Uma proposição não pode, de forma alguma, assertar de si mesma que é verdadeira.) Se as séries de possibilidades de verdade forem fixadas de vez no esquema, por meio de uma regra de combinação, a última coluna por si só já exprime as condições de verdade. Ao escrevermos esta coluna como série, o signo proposicional será o seguinte: “[math](VV-V)(p, q)[/math]”, ou de modo mais nítido “[math](VVFV)(p, q)[/math]”. (O número de posições no interior dos parênteses da esquerda está determinado pelo número de têrmos dos da direita.)
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 53
+  - $id: urn:tractatus:edition:spanish:es:5.101
+    format: text/markdown
+    introduction: |-
+      Las funciones de verdad de cada número de proposiciones elementales pueden ser escritas en un esquema del siguiente tipo:
+
+      ```text
+      $(VVVV)(p, q)$ | Tautología | (Si $p$, entonces $p$; y si $q$, entonces $q$). ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | en palabras | No ambos $p$ y $q$ ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | ” ” | Si $q$, entonces $p$ ($q \supset p$)
+      $(VVFV)(p, q)$ | ” ” | Si $p$, entonces $q$ ($p \supset q$)
+      $(VVVF)(p, q)$ | ” ” | $p$ o $q$ ($p \lor q$)
+      $(FFVV)(p, q)$ | ” ” | No $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | ” ” | No $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | ” ” | $p$ o $q$, pero no ambos. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | ” ” | Si $p$, entonces $q$; y si $q$, entonces $p$ ($p \equiv q$)
+      $(VFVF)(p, q)$ | ” ” | $p$
+      $(VVFF)(p, q)$ | ” ” | $q$
+      $(FFFV)(p, q)$ | ” ” | Ni $p$ ni $q$ ($\mathord{\thicksim}{p} \mathbin{.} \mathord{\thicksim}{q}$) o ($p \mathbin{|} q$)
+      $(FFVF)(p, q)$ | ” ” | $p$ y no $q$ ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | ” ” | $q$ y no $p$ ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | ” ” | $q$ y $p$ ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | Contradicción | ($p$ y no $p$; y $q$ y no $q$) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      A aquellas posibilidades de verdad de sus argumentos de verdad, las cuales confirman la proposición, quiero llamarlas sus *razones de verdad* [*Wahrheitsgründe*].
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 62
+  - $id: urn:tractatus:edition:italian:it:5.101
+    format: text/markdown
+    introduction: |-
+      Le funzioni di verità di un qualunque numero di proposizioni elementari possono essere inserite in uno schema fatto nel modo seguente:
+
+      ```text
+      $(VVVV)(p, q)$ | tautologia | (Se $p$, allora $p$; e se $q$, allora $q$.) ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | a parole: | Non sia $p$ che $q$. ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | » » | Se $q$, allora $p$. ($q \supset p$)
+      $(VVFV)(p, q)$ | » » | Se $p$, allora $q$. ($p \supset q$)
+      $(VVVF)(p, q)$ | » » | $p$ o $q$. ($p \lor q$)
+      $(FFVV)(p, q)$ | » » | Non $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | » » | Non $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | » » | $p$ o $q$, ma non sia $p$ che $q$. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | » » | Se $p$, allora $q$; e se $q$, allora $p$. ($p \equiv q$)
+      $(VFVF)(p, q)$ | » » | $p$
+      $(VVFF)(p, q)$ | » » | $q$
+      $(FFFV)(p, q)$ | » » | Né $p$ né $q$. ($\mathord{\thicksim}{p} \mathbin{.} \mathord{\thicksim}{q}$) o ($p \mathbin{|} q$)
+      $(FFVF)(p, q)$ | » » | $p$ e non $q$. ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | » » | $q$ e non $p$. ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | » » | $q$ e $p$. ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | contraddizione | ($p$ e non $p$; e $q$ e non $q$.) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      Chiamo *fondamenti di verità* di una proposizione quelle possibilità di verità degli argomenti di verità della proposizione che la rendono vera.
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 60
+  - $id: urn:tractatus:edition:portuguese:pt:5.101
+    format: text/markdown
+    introduction: |-
+      As funções de verdade de todos os números de proposições elementares inscrevem-se no seguinte esquema:
+
+      ```text
+      $(VVVV)(p, q)$ | Tautologia | (Se $p$, então $p$; e se $g$, então $q$.) ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | em palavras: | Não ambos $p$ e $q$. ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | em palavras: | Se $q$, então $p$. ($q \supset p$)
+      $(VVFV)(p, q)$ | em palavras: | Se $p$, então $q$. ($p \supset q$)
+      $(VVVF)(p, q)$ | em palavras: | $p$ ou $q$ ($p \lor q$)
+      $(FFVV)(p, q)$ | em palavras: | Não $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | em palavras: | Não $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | em palavras: | $p$ ou $q$ mas não ambos. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | em palavras: | Se $p$, então $q$; e se $q$, então $p$. ($p \equiv q$)
+      $(VFVF)(p, q)$ | em palavras: | $p$
+      $(VVFF)(p, q)$ | em palavras: | $q$
+      $(FFFV)(p, q)$ | em palavras: | $q$)
+      $(FFVF)(p, q)$ | em palavras: | $p$ e não $q$. ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | em palavras: | $q$ e não $p$. ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | em palavras: | $q$ e $p$ ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | Contradição | ($p$ e não $p$; e $q$ e não $g$.) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      A essas possibilidades de verdade de seus argumentos de verdade, que confirmam as proposições, chamo de seus *fundamentos de verdade*.
+    issue: The source prints “g” for “q” twice, and only “q)” in row (FFFV).
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 59

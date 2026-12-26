@@ -1,0 +1,26 @@
+PREFIX t: <urn:tractatus:>
+
+CONSTRUCT {
+  ?remark t:number ?number ; t:parent ?parent .
+}
+WHERE {
+  {
+    # Among proper prefixes, the lexicographic maximum is the longest.
+    SELECT ?remark ?number (MAX(?prefix) AS ?parentNumber) WHERE {
+      GRAPH <sparqld:editions/gutenberg-1922/de.yamlld> {
+        ?passage t:remark ?remark ; t:number ?number .
+        OPTIONAL {
+          ?parentPassage t:number ?prefix .
+          FILTER(STRSTARTS(?number, ?prefix) && STRLEN(?prefix) < STRLEN(?number))
+        }
+      }
+    }
+    GROUP BY ?remark ?number
+  }
+  OPTIONAL {
+    GRAPH <sparqld:editions/gutenberg-1922/de.yamlld> {
+      ?parentPassage t:number ?candidateNumber ; t:remark ?parent .
+    }
+    FILTER(?candidateNumber = ?parentNumber)
+  }
+}

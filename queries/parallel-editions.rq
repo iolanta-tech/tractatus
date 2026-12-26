@@ -1,0 +1,51 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+PREFIX dc: <http://purl.org/dc/terms/>
+
+SELECT DISTINCT ?remark ?number ?text ?edition ?language ?name ?label ?format ?file ?page ?noteNumber ?noteText
+       ?equations ?proofFile ?proofPage ?introduction ?issue ?primary WHERE {
+  # Align editions by remark identity. Keep unavailable slots for comparison.
+  {
+    SELECT DISTINCT ?remark ?number WHERE {
+      GRAPH ?outline { ?item t:remark ?remark ; t:number ?number . }
+    }
+  }
+  <urn:tractatus:reader> t:primary/t:key ?primary .
+  {
+    SELECT DISTINCT ?graph ?source ?name ?language ?defaultFormat ?file WHERE {
+      GRAPH ?graph {
+        ?source a t:Edition ; schema:name ?name ; t:passages ?sample .
+        ?sample schema:text ?sampleText .
+        OPTIONAL { ?source schema:encodingFormat ?defaultFormat ; dc:source ?file . }
+      }
+      BIND(LANG(?sampleText) AS ?language)
+    }
+  }
+  OPTIONAL {
+    <urn:tractatus:reader> ?role ?config .
+    ?config t:graph ?graph ; t:key ?key ; t:label ?label ; t:format ?encoding .
+  }
+  BIND(COALESCE(?key, STRAFTER(STR(?source), "urn:tractatus:edition:")) AS ?edition)
+  OPTIONAL {
+    GRAPH ?graph {
+      ?source t:passages ?passage .
+      ?passage t:remark ?remark ; schema:text ?text .
+      FILTER(STRLEN(REPLACE(STR(?text), "\\s", "")) > 0)
+      OPTIONAL { ?passage schema:pageStart ?page . }
+      OPTIONAL { ?passage t:notes ?note . ?note t:noteNumber ?noteNumber ; schema:text ?noteText . }
+    }
+    OPTIONAL {
+      GRAPH <sparqld:editions/reader.yamlld> {
+        <urn:tractatus:reader> t:presentation ?passage .
+        OPTIONAL { ?passage t:equations ?equations . }
+        OPTIONAL { ?passage schema:pageStart ?proofPage . }
+        OPTIONAL { ?passage dc:source ?proofFile . }
+        OPTIONAL { ?passage t:format ?passageFormat . }
+        OPTIONAL { ?passage t:introduction ?introduction . }
+        OPTIONAL { ?passage t:issue ?issue . }
+      }
+    }
+  }
+  BIND(COALESCE(?passageFormat, ?encoding, ?defaultFormat, "text/plain") AS ?format)
+}
+ORDER BY ?number ?edition ?noteNumber

@@ -1,0 +1,20 @@
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+
+SELECT ?remark ?number ?text ?edition ?noteNumber ?noteText WHERE {
+  <urn:tractatus:reader> t:primary ?config .
+  ?config t:graph ?graph ; t:key ?edition .
+  {
+    SELECT DISTINCT ?remark ?number WHERE {
+      GRAPH ?outline { ?item t:remark ?remark ; t:number ?number . }
+    }
+  }
+  OPTIONAL {
+    GRAPH ?graph {
+      ?passage t:remark ?remark ; schema:text ?text .
+      FILTER(STRLEN(REPLACE(STR(?text), "\\s", "")) > 0)
+      OPTIONAL { ?passage t:notes ?note . ?note t:noteNumber ?noteNumber ; schema:text ?noteText . }
+    }
+  }
+}
+ORDER BY STR(?number)

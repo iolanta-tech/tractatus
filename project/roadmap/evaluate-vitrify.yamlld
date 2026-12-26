@@ -1,0 +1,6 @@
+"@context": urn:tractatus:roadmap
+$id: urn:tractatus:task:evaluate-vitrify
+$type: pm:Task
+title: Evaluate Vitrify for source downloads
+status: open
+rdfs:comment: Compare Vitrify with the current Jeeves command for retrieving the Tractatus source materials.
