@@ -6,6 +6,7 @@ Install the browser once: playwright install --only-shell chromium
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 from threading import Thread
 import unittest
@@ -363,6 +364,162 @@ class ReadingPageTest(unittest.TestCase):
                 expect(self.page.locator(".md-header")).to_be_visible()
                 expect(self.page.locator(".edition-field")).to_have_count(0)
                 expect(self.page.locator(".md-header .md-logo")).to_be_visible()
+
+    def open_illustrated(self, device=DESKTOP):
+        self.open(f"?edition={ENGLISH}", device)
+        if device is PHONE:
+            self.page.locator('.md-header label[for="__drawer"]').tap()
+            self.page.locator(".md-sidebar--primary").get_by_role("link", name="Illustrated").tap()
+        else:
+            self.page.locator(".md-header").get_by_role("link", name="Illustrated").click()
+
+    def test_the_illustrated_page_has_the_text_and_the_plate(self):
+        for device in (DESKTOP, PHONE):
+            with self.subTest(width=device["viewport"]["width"]):
+                self.open_illustrated(device)
+                expect(self.page).to_have_url(f"{self.address}illustrated/?edition={ENGLISH}")
+                self.assertEqual(len(self.shown()), 526)
+                plate = self.remark("1").locator("img.plate")
+                plate.scroll_into_view_if_needed()
+                expect(plate).to_be_visible()
+                expect(plate).to_have_js_property("naturalWidth", 1122)
+                expect(self.page.locator("img.plate")).to_have_count(1)
+                expect(self.page.locator("article h1")).to_have_text("Tractatus Logico-Philosophicus")
+                illustrator = self.page.locator(".illustrator")
+                expect(illustrator).to_have_text("Illustrated by ChatGPT 6.3 with Anatoly Scherbakov")
+                expect(illustrator.get_by_role("link", name="Anatoly Scherbakov")).to_have_attribute("href", "https://yeti.sh/")
+                expect(illustrator.locator("svg")).to_be_visible()
+                self.assertLessEqual(
+                    self.page.evaluate("document.documentElement.scrollWidth"), device["viewport"]["width"]
+                )
+
+    def printed_pages(self):
+        """Print the page, give the size of each sheet, and keep the print styles on."""
+        size = rb"/MediaBox \[0 0 (\S+) (\S+)\]"
+        pages = re.findall(size, self.page.pdf(prefer_css_page_size=True))
+        self.page.emulate_media(media="print")
+        return [(float(width), float(height)) for width, height in pages]
+
+    def test_the_illustrated_page_prints_as_a_book(self):
+        self.open(f"illustrated/?edition={ENGLISH}")
+        pages = self.printed_pages()
+        self.assertGreater(len(pages), 50)
+        for width, height in pages:
+            self.assertAlmostEqual(width / height, 3 / 4, delta=0.01)
+        for part in (".md-header", ".md-sidebar--secondary", ".source-page"):
+            self.assertEqual(self.page.locator(f"{part}:visible").count(), 0, part)
+        opener = self.remark("1")
+        expect(opener).to_have_css("break-before", "page")
+        expect(opener).to_have_css("break-after", "page")
+        sheet, plate = (opener.locator(part).bounding_box() for part in (":scope", ".plate"))
+        words = opener.locator(".passage:visible").evaluate("""passage => {
+            const text = document.createRange();
+            text.selectNodeContents(passage);
+            const {y, height} = text.getBoundingClientRect();
+            return {y: y + scrollY, height};
+        }""")
+        sheet["y"] += self.page.evaluate("scrollY")
+        plate["y"] += self.page.evaluate("scrollY")
+        self.assertEqual(sheet, plate)
+        self.assertGreater(words["y"], sheet["y"] + 0.75 * sheet["height"])
+        self.assertLess(words["y"] + words["height"], sheet["y"] + sheet["height"])
+        size = "item => parseFloat(getComputedStyle(item).fontSize)"
+        words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "1.1")]
+        self.assertGreater(words[0], 1.5 * words[1])
+
+    def test_the_opening_plate_looks_the_same_on_screen_and_in_print(self):
+        self.open(f"illustrated/?edition={ENGLISH}")
+        opener = self.remark("1")
+        for media, width in (("screen", 1440), ("screen", 375), ("print", 1440)):
+            with self.subTest(media=media, width=width):
+                self.page.emulate_media(media=media)
+                self.page.set_viewport_size({"width": width, "height": 812})
+                sheet, number, words = (
+                    opener.locator(part).bounding_box() for part in (".plate", ".remark-number", ".passage:visible")
+                )
+                self.assertAlmostEqual(sheet["width"] / sheet["height"], 3 / 4, delta=0.01)
+                self.assertGreater(number["y"], sheet["y"] + 0.75 * sheet["height"])
+                self.assertLess(number["x"] + number["width"], words["x"])
+                self.assertGreater(number["x"], sheet["x"])
+                self.assertLess(words["x"] + words["width"], sheet["x"] + sheet["width"])
+                self.assertAlmostEqual(number["y"], words["y"], delta=1)
+                # Without this, a printer leaves out the background of the number.
+                expect(opener.locator(".remark-number")).to_have_css("print-color-adjust", "exact")
+
+    def test_the_button_prints_the_book(self):
+        self.open("illustrated/")
+        self.page.evaluate("() => { window.prints = 0; window.print = () => { window.prints += 1; }; }")
+        button = self.page.get_by_role("button", name="Print as a book")
+        expect(button.locator("svg")).to_be_visible()
+        button.click()
+        self.page.wait_for_function("window.prints === 1")
+        self.page.emulate_media(media="print")
+        expect(button).to_be_hidden()
+
+    def test_the_credits_of_each_edition_fit_on_the_printed_title_page(self):
+        # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
+        self.open("illustrated/")
+        self.page.set_viewport_size({"width": 529, "height": 740})
+        choice = self.page.locator("#reading-edition")
+        for edition in choice.locator("option").evaluate_all("options => options.map(option => option.value)"):
+            with self.subTest(edition=edition):
+                self.page.emulate_media(media="screen")
+                choice.select_option(edition)
+                self.page.emulate_media(media="print")
+                illustrator, top, bottom = self.page.evaluate("""() => {
+                    const text = document.createRange();
+                    text.selectNodeContents(document.querySelector(".edition-metadata"));
+                    const {top, bottom} = text.getBoundingClientRect();
+                    const illustrator = document.querySelector(".illustrator a").getBoundingClientRect().bottom;
+                    return [illustrator, top, bottom].map(edge => edge + scrollY);
+                }""")
+                self.assertGreater(top, illustrator)
+                self.assertLess(bottom, 740)
+
+    def test_the_illustrated_link_is_before_the_project_link(self):
+        for address in ("", "illustrated/"):
+            with self.subTest(address=address):
+                self.open(address)
+                names = self.page.locator(".header-link").evaluate_all(
+                    "links => links.map(link => link.ariaLabel || link.textContent)"
+                )
+                self.assertEqual(names, ["Illustrated", "Project"])
+
+    def test_the_illustrated_page_shares_the_reading_edition_with_the_home_page(self):
+        self.open_illustrated()
+        header = self.page.locator(".md-header")
+        expect(header.get_by_label("Compare with", exact=True)).to_have_count(0)
+        self.center("2.06")
+        top = self.top("2.06")
+        header.get_by_label("Reading edition", exact=True).select_option("german")
+        self.settle()
+        expect(self.remark("2.06").locator('.passage[data-edition="german"]')).to_be_visible()
+        expect(self.remark("2.06").locator(f'.passage[data-edition="{ENGLISH}"]')).to_be_hidden()
+        self.assert_place("2.06", top)
+        self.assertIn("?edition=german", self.page.url)
+        header.locator(".md-logo").click()
+        expect(self.page.locator("#reading-edition")).to_have_value("german")
+
+    def test_a_word_on_the_illustrated_page_does_not_react(self):
+        self.open(f"illustrated/?edition={ENGLISH}&term=wirklichkeit")
+        self.assertEqual(len(self.shown()), 526)
+        self.center("2.06")
+        point = self.word("2.06", "reality")
+        self.page.mouse.move(*point)
+        expect(self.page.locator("article")).not_to_have_class("over-term")
+        self.page.mouse.click(*point)
+        self.page.wait_for_timeout(600)
+        self.assertEqual(len(self.shown()), 526)
+        self.assertNotIn("term=", self.page.url)
+
+    def test_the_illustrated_page_finds_the_files_of_the_editions(self):
+        self.open("illustrated/")
+        addresses = self.page.locator("article").evaluate("""article => [...new Set(
+            [...article.querySelectorAll("a[href], img")].map(item => (item.href || item.src).split("#")[0]))]""")
+        own = [address for address in addresses if address.startswith(self.address)]
+        self.assertGreater(len(own), 5)
+        for address in own:
+            self.assertTrue(self.page.request.head(address).ok, address)
 
     def test_the_site_links_to_the_repository(self):
         address = 'a[href="https://github.com/iolanta-tech/tractatus"]'
