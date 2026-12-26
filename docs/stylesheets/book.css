@@ -23,6 +23,9 @@ article.md-typeset {
   color: #000;
   --line: 1.4;
   --text: 16pt;
+  --unit: 1.8mm;
+  /* A hair less than the page, so that rounding does not add an empty page. */
+  --sheet-height: 239.9mm;
   font: 16pt/1.4 "EB Garamond", "Tiro Devanagari Hindi", Georgia, serif;
   font-variant-numeric: oldstyle-nums;
 }
@@ -85,7 +88,8 @@ article.md-typeset {
 .md-typeset .remark-number { position: relative; top: .3mm; break-inside: avoid; }
 /* Each main proposition opens a page. */
 .remark[data-level="0"] { break-before: page; }
-.passage { overflow: visible; orphans: 2; widows: 2; text-align: justify; hyphens: auto; }
+.passage { overflow: visible; orphans: 2; widows: 2; }
+.remark:not([data-level="0"]) .passage { text-align: justify; hyphens: auto; }
 .md-typeset .passage p { margin: 0 0 1.4mm; }
 .md-typeset .passage p + p { text-indent: 1em; }
 .passage .transcription { white-space: pre-wrap; text-align: start; }
@@ -102,9 +106,6 @@ article.md-typeset {
 
 /* A main proposition with a plate has a page of its own, edge to edge. */
 .md-typeset .remark[data-level="0"]:has(.plate) {
-  --unit: 1.8mm;
-  /* A hair less than the page, so that rounding does not add an empty page. */
-  --sheet-height: 239.9mm;
   page: plate;
   break-before: page;
   break-after: page;
@@ -124,8 +125,6 @@ article.md-typeset {
 
 /* Several remarks on one plate have a page of their own too. */
 .sheet {
-  --unit: 1.8mm;
-  --sheet-height: 239.9mm;
   break-before: page;
   break-after: page;
   height: var(--sheet-height);
