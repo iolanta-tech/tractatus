@@ -48,6 +48,20 @@ class ConcordanceTest(unittest.TestCase):
         proposition = filters["satz"]["words"]["pears-mcguinness"]
         self.assertIn("elementary propositions", proposition["exclude"])
 
+    def test_phrase_is_a_term_and_an_occurrence_of_its_noun(self):
+        filters = self.concordance.filters()
+        phrase = filters["form-der-abbildung"]
+        self.assertEqual(phrase["german"], "Form der Abbildung")
+        self.assertEqual(
+            phrase["numbers"], ["2.15", "2.151", "2.17", "2.172", "2.181", "2.2", "2.22"]
+        )
+        self.assertEqual(phrase["words"]["pears-mcguinness"]["label"], "pictorial form")
+        self.assertEqual(phrase["words"]["ogden-ramsey"]["label"], "form of representation")
+        form = filters["form"]
+        self.assertLessEqual(set(phrase["numbers"]), set(form["numbers"]))
+        for words in form["words"].values():
+            self.assertEqual(words["exclude"], [])
+
     def test_index_includes_the_picture_theory_terms(self):
         self.assertLessEqual(
             {"bild", "sachlage", "satz", "sinn"}, set(self.concordance.filters())
