@@ -124,17 +124,17 @@ plates:
   "2.223":
     file: images/2.223.webp
     remarks: ["2.223", "2.224", "2.225"]
-    words_from: 76%
+    words_from: 73%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a hand that holds a sketch of the jetty with a boat tied to it. Beyond the sketch lies the real jetty, with no boat.
+    alt: Pencil drawing of a sketch that lies on a wooden plank by the water. It shows a jetty with a boat tied to it. Beyond the plank lies the real jetty, with no boat.
   "3":
     file: images/3.webp
     remarks: ["3"]
     words_from: 66%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a reader in profile at the window of a lake house, with closed eyes and an open book. Outside lies an empty jetty, and a small carved boat stands on the windowsill.
+    alt: Pencil drawing of a small wooden boat on an open book by a window, next to an empty chair. Outside, a faint boat of the same shape floats beside the jetty.
   "3.001":
     file: images/3.001.webp
     remarks: ["3.001", "3.01", "3.02"]
@@ -142,13 +142,20 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a small carved rowing boat on a windowsill. Beyond the glass, a faint wake crosses an empty lake.
+  "3.032":
+    file: images/3.032.webp
+    remarks: ["3.032", "3.0321"]
+    words_from: 62%
+    width: 1122
+    height: 1402
+    alt: Line drawing of an impossible figure. Three round prongs on the left become two square beams on the right, and the middle prong becomes the gap between them.
   "3.1":
     file: images/3.1.webp
     remarks: ["3.1", "3.11"]
     words_from: 64%
     width: 1122
     height: 1402
-    alt: Pencil drawing of an artist from behind, with a small wooden frame held at arm's length around a distant rowing boat, and a pencil lined up with a jetty.
+    alt: Pencil drawing of a small wooden frame on a tripod by the lake. A distant rowing boat lies inside the frame, and the jetty stays outside it.
   "3.1431":
     file: images/3.1431.webp
     remarks: ["3.1431"]
@@ -201,10 +208,10 @@ plates:
   "4":
     file: images/4.webp
     remarks: ["4", "4.001"]
-    words_from: 68%
+    words_from: 73%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a reader at a window by the lake, seen over the shoulder, who writes a short line in an open notebook with a fountain pen.
+    alt: Pencil drawing of an open notebook on a desk by a window on the lake, next to an empty chair. A fountain pen lies below a single line of writing.
   "4.01":
     file: images/4.01.webp
     remarks: ["4.01"]
@@ -235,7 +242,7 @@ plates:
     continued: true
     width: 1122
     height: 1402
-    alt: Pencil drawing of a hand that wipes one pane of a misted window with a cloth. Through the clear part, a jetty on the lake shows sharply.
+    alt: Pencil drawing of a misted window. Through a streak that was wiped clear on one pane, a jetty on the lake shows sharply.
   "4.12":
     file: images/4.12.webp
     remarks: ["4.12"]
@@ -308,7 +315,7 @@ plates:
     continued: true
     width: 1122
     height: 1402
-    alt: Pencil drawing of a clay urn full of black and white balls on a table by the lake. An open hand above it holds one white ball.
+    alt: Pencil drawing of a clay urn filled with black and white balls on a table by the lake. One white ball lies on the table next to it.
   "5.2":
     file: images/5.2.webp
     remarks: ["5.2"]
@@ -396,14 +403,14 @@ plates:
     words_from: 66%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a reader's own view down at two hands with an open, empty book, a pair of shoes and the boards of a jetty.
+    alt: Pencil drawing of what a reader on the jetty sees. An open blank book lies on a blanket over the knees, with two shoes and the lake beyond.
   "6":
     file: images/6.webp
     remarks: ["6"]
-    words_from: 70%
+    words_from: 71%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a strip of paper on a desk by a window. It is folded into a row of equal folds and ends in a long flat piece.
+    alt: Pencil drawing of a strip of paper on a desk by a window. It stands in a row of equal folds, and light passes under each one.
   "6.1":
     file: images/6.1.webp
     remarks: ["6.1", "6.11"]
