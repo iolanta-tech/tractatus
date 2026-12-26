@@ -303,6 +303,35 @@ class ReadingPageTest(unittest.TestCase):
         self.follow("2.06", "reality")
         self.assertEqual([field.bounding_box() for field in lists.all()], before)
 
+    def test_the_edition_credits_link_to_the_origin_and_no_raw_files(self):
+        self.open(f"?edition={ENGLISH}&compare=ogden-ramsey")
+        credits = self.page.locator(".edition-metadata [data-edition]")
+        addresses = {
+            credit.get_attribute("data-edition"): credit.locator("a").evaluate_all(
+                "links => links.map(link => link.getAttribute('href'))"
+            )
+            for credit in credits.all()
+        }
+        self.assertEqual(len(addresses), 8)
+        licensed = {"spanish", "wikisource-spanish", "italian", "portuguese", "hindi"}
+        for edition, links in addresses.items():
+            with self.subTest(edition=edition):
+                licenses = [link for link in links if "creativecommons.org" in link]
+                self.assertEqual(len(licenses), int(edition in licensed))
+                self.assertTrue([link for link in links if link.startswith("https://") and link not in licenses])
+                for link in links:
+                    self.assertNotRegex(link, r"\.(txt|tex|js)$")
+
+    def test_the_sources_page_lists_every_saved_file(self):
+        self.open("project/sources/")
+        sources = Path(__file__).resolve().parents[1] / "docs" / "sources"
+        links = self.page.locator("article td:first-child a")
+        names = sorted(links.all_text_contents())
+        self.assertEqual(names, sorted(path.name for path in sources.iterdir() if path.suffix != ".yamlld"))
+        for link in links.all():
+            address = link.evaluate("link => link.href")
+            self.assertTrue(self.page.request.head(address).ok, address)
+
     def test_the_project_page_is_in_the_navigation(self):
         self.open("")
         self.page.locator(".md-header").get_by_role("link", name="Project").click()
@@ -310,6 +339,7 @@ class ReadingPageTest(unittest.TestCase):
         menu = self.page.locator(".md-sidebar--primary")
         expect(menu.get_by_role("link", name="Roadmap")).to_be_visible()
         expect(menu.get_by_role("link", name="Decisions")).to_be_visible()
+        expect(menu.get_by_role("link", name="Sources")).to_be_visible()
 
     def test_the_phone_menu_opens_the_project_page(self):
         self.open("", PHONE)
