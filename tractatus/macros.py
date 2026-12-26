@@ -196,6 +196,8 @@ def _sheets(plates, numbers):
         start = numbers.index(number)
         if not remarks or remarks != numbers[start:start + len(remarks)]:
             raise ValueError(f"Plate {number} needs consecutive remarks, starting with {number}: {remarks}")
+        if not re.fullmatch(r"\d{1,2}(\.\d+)?%", str(plate.get("words_from"))):
+            raise ValueError(f"Plate {number} needs `words_from`, a percentage below 100%: {plate.get('words_from')}")
         shared = (set(plates) - {number} | taken) & set(remarks)
         if shared:
             raise ValueError(f"Plate {number} has remarks of another plate: {sorted(shared)}")
@@ -272,7 +274,8 @@ def define_env(env):
             level = _remark_level(number, grouped)
             fragment = remark_number
             if number in first:
-                output.append(f'<div class="sheet">{_plate(first[number])}')
+                share = float(first[number]["words_from"].removesuffix("%")) / 100
+                output.append(f'<div class="sheet" style="--words-from: {share:g}">{_plate(first[number])}')
             output.append(
                 f'<div class="remark" id="{fragment}" data-remark="{remark_number}" data-level="{level}">'
                 f'<span class="remark-legacy-anchor" id="remark-{remark_number}"></span>'
