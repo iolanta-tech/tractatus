@@ -8,9 +8,8 @@ import re
 import markdown
 from latex2mathml.converter import convert
 
-import markdown_math
-import pears_math
-import plain_math
+from tractatus.mathematics import markdown as markdown_math
+from tractatus.mathematics import pears_mcguinness, plain_text
 
 
 LANGUAGES = {"de": "Deutsch", "en": "English", "es": "Español", "hi": "हिन्दी", "it": "Italiano", "pt": "Português"}
@@ -113,7 +112,7 @@ def render_plain_lines(parser, text):
     for index, line in enumerate(plain_lines(text)):
         if index:
             parser.parts.append("<br>")
-        for part in re.split(r"(\[math\].*?\[/math\])", plain_math.convert_passage(line)):
+        for part in re.split(r"(\[math\].*?\[/math\])", plain_text.convert_passage(line)):
             if part.startswith("[math]") and part.endswith("[/math]"):
                 formula = part[6:-7]
                 if formula.startswith(r"\displaystyle{") and formula.endswith("}"):
@@ -152,7 +151,7 @@ def render_passage(entries, parser_class, note_prefix):
     text = row["introduction"].value if row["introduction"] else row["text"].value
     encoding = row["format"].value
     if encoding == "text/html":
-        parser.feed(pears_math.convert_passage(text))
+        parser.feed(pears_mcguinness.convert_passage(text))
         render_inline(parser)
     elif encoding == "text/markdown":
         for entry in entries:
