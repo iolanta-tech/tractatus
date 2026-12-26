@@ -16,6 +16,9 @@ tools.
 Check each change to the reading page against these cases. In each case, the
 reader keeps the place in the book and needs no knowledge of German.
 
+Show an element on the reading page only if it serves a listed use case, a
+license, or a known defect in a source.
+
 1. **Follow a word.** The reader is at 2.06 and sees “reality”. From the word
    itself, the reader gets every remark with *Wirklichkeit*, the German term
    behind it. 2.06 stays in view, among the results.
