@@ -159,7 +159,7 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 #term-clear svg { width: 1rem; height: 1rem; }
 #term-clear:hover { border-color: currentColor; }
 #term-clear:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
-#term-status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+#term-status, #copy-status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 59.9375em) {
   /* The settings need the width; the page heading shows the title. */
   .md-header__title:has(~ .reader-controls:not([hidden])) { display: none; }
@@ -203,6 +203,24 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 }
 .remark-legacy-anchor { position: absolute; }
 .remark-number { grid-column: 1; grid-row: 1; line-height: 1.44; }
+/* Below the number, where a finger can press each of them. */
+.copy-link {
+  display: none;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 1.3rem;
+  padding: .15rem;
+  border-radius: .2rem;
+  color: var(--md-default-fg-color--light);
+  cursor: pointer;
+}
+.filtered .copy-link { display: block; }
+.copy-link:is(:hover, :focus-visible) { color: var(--md-accent-fg-color); }
+.copy-link:focus-visible { outline: 2px solid currentColor; }
+.copy-link svg { display: block; width: .9rem; height: .9rem; }
 .passage { grid-column: 2; grid-row: 1; overflow-x: auto; }
 .passage > :first-child { margin-top: 0; }
 .passage > :last-child { margin-bottom: 0; }
