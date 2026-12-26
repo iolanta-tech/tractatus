@@ -13,7 +13,10 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["ruff>=0.17.6"]
+dev = [
+    "playwright>=1.66.1",
+    "ruff>=0.17.6",
+]
 
 [tool.ruff]
 include = ["jeeves/**/*.py"]
