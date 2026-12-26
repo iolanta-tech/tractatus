@@ -133,5 +133,20 @@ article.md-typeset {
   padding-inline: 20mm;
 }
 .sheet, .sheet .remark { page: plate; }
+/* Words that are too long for one page start on the plate and continue on plain
+   pages without a page number. Each page repeats the padding, in place of the
+   margins of a plain page. */
+.sheet.continued {
+  height: auto;
+  overflow: visible;
+  padding-block: 20mm 24mm;
+  box-decoration-break: clone;
+}
+.sheet.continued::before {
+  content: "";
+  display: block;
+  height: calc(var(--words-from) * var(--sheet-height) - 20mm);
+}
+.sheet.continued .remark::before { display: block; }
 .sheet .remark[data-level="0"] { break-before: auto; }
 .sheet .source-page { display: none; }
