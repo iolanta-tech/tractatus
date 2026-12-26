@@ -66,3 +66,9 @@ class ConcordanceTest(unittest.TestCase):
         self.assertLessEqual(
             {"bild", "sachlage", "satz", "sinn"}, set(self.concordance.filters())
         )
+
+    def test_propositional_sign_matches_the_same_remarks_in_each_edition(self):
+        numbers = self.concordance.occurrences["Satzzeichen"]
+        self.assertIn("3.12", numbers["german"])
+        self.assertEqual(numbers["pears-mcguinness"], numbers["german"])
+        self.assertEqual(numbers["ogden-ramsey"], numbers["german"])
