@@ -1,7 +1,8 @@
 (() => {
   const primary = document.querySelector("#reading-edition");
   if (!primary) return;
-  const controls = document.querySelector(".reader-controls");
+  const header = document.querySelector(".md-header");
+  const controls = header.querySelector(".reader-controls");
   const secondary = document.querySelector("#comparison-edition");
   const termClear = document.querySelector("#term-clear");
   const termStatus = document.querySelector("#term-status");
@@ -165,12 +166,12 @@
     article.classList.toggle("comparing", !!secondary.value);
   }
 
-  // Measure from the settings bar, which grows on a phone when a term is active.
+  // Measure from the header, which grows on a phone when a term is active.
   const offsetOf = remark => remark.querySelector(".remark-number").getBoundingClientRect().top -
-    controls.getBoundingClientRect().bottom;
+    header.getBoundingClientRect().bottom;
 
   function currentPlace() {
-    const edge = controls.getBoundingClientRect().bottom;
+    const edge = header.getBoundingClientRect().bottom;
     const origin = document.getElementById(history.state?.remark);
     if (origin && !origin.hidden) {
       const { top, bottom } = origin.getBoundingClientRect();
