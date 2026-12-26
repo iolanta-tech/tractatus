@@ -44,3 +44,23 @@ terms:
     german: [Form, Formen]
     pears: [form, forms]
     ogden: [form, forms]
+  - $id: term:Bild
+    $type: Term
+    german: [Bild, Bilde, Bilder, Bildes]
+    pears: [picture, pictures]
+    ogden: [picture, pictures]
+  - $id: term:Sachlage
+    $type: Term
+    german: [Sachlage, Sachlagen]
+    pears: [situation, situations]
+    ogden: [state of affairs, states of affairs]
+  - $id: term:Satz
+    $type: Term
+    german: [Satz, Satze, Satzes, Sätze, Sätzen]
+    pears: [proposition, propositions]
+    ogden: [proposition, propositions]
+  - $id: term:Sinn
+    $type: Term
+    german: [Sinn, Sinne, Sinnes]
+    pears: [sense, senses]
+    ogden: [sense, senses]
