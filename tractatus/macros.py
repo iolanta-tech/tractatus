@@ -15,7 +15,6 @@ from mkdocs.structure.toc import get_toc
 
 from tractatus.concordance import Concordance
 from tractatus.reader_editions import parallel_editions
-from tractatus.typescripts import Typescripts
 
 
 _ADR_STATUS = {
@@ -215,7 +214,6 @@ def define_env(env):
         editions, grouped, labels = parallel_editions(env, PassageHTML)
         env.conf.extra["editions"] = edition_groups(editions)
         env.conf.extra["term_filters"] = Concordance(env).filters()
-        typescripts = Typescripts(env)
         output = []
         for number, (reading, alternatives) in grouped.items():
             remark_number = escape(number)
@@ -229,7 +227,6 @@ def define_env(env):
             )
             output.append(reading)
             output.append(_table_anchors(number, alternatives))
-            output.append(typescripts.render(number))
             output.append("</div>")
         env.page.reading_toc = _reading_toc(labels)
         return "\n".join(output)
