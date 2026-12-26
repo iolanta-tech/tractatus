@@ -1,0 +1,7 @@
+Clone https://github.com/iolanta-tech/tractatus and install the sparqld skill in it:
+
+```sh
+npx skills add iolanta-tech/sparqld --skill sparqld -a claude-code -y
+```
+
+Then follow the skill to set up the tractatus folder as a queryable knowledge base. You may install sparqld and register the MCP server for that folder.
