@@ -11,6 +11,7 @@ nav:
       - project/index.md
       - Roadmap: project/roadmap/index.md
       - Decisions: project/decisions/index.md
+      - Sources: project/sources.md
 plugins:
   - macros:
       module_name: tractatus

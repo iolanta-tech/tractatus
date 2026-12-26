@@ -193,18 +193,21 @@ def define_env(env):
         return env.sparqld.query(query.read_text(encoding="utf-8"))
 
     @env.macro
-    def edition_metadata():
+    def source_files():
         catalog = Path(env.project_dir, "docs/sources/sources.yamlld")
-        sources = yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
+        return yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
+
+    @env.macro
+    def edition_metadata():
         template = Path(env.project_dir, "overrides/sources.html")
         icon_dir = Path(material.__file__).parent / "templates/.icons/simple"
         icons = {
             name: (icon_dir / f"{name}.svg").read_text(encoding="utf-8")
-            for name in ("html5", "creativecommons", "wikisource")
+            for name in ("creativecommons", "wikisource")
         }
         return Template(template.read_text(encoding="utf-8"), autoescape=True).render(
             icons=icons,
-            sources={item["$id"]: item for item in sources},
+            sources={item["$id"]: item for item in source_files()},
         )
 
     @env.macro
