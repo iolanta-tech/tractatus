@@ -219,6 +219,13 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 }
 .comparing .remark-number { justify-self: start; }
 .comparing .secondary { grid-column: 3; }
+.md-typeset .typescripts {
+  display: none;
+  grid-column: 2 / -1;
+  margin: .3rem 0 0;
+  font-size: .7rem;
+}
+.md-main:not(.filtered) .remark.selected > .typescripts { display: block; }
 @media (max-width: 44em) {
   .comparing .remark { grid-template-columns: max-content minmax(0, 1fr); column-gap: .4rem; }
   .comparing .secondary {
