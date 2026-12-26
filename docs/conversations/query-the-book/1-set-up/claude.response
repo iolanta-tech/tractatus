@@ -1,0 +1,26 @@
+The `tractatus` folder is set up and the server is registered and connected, but **I haven't confirmed that the data loads**: no query has been run against it.
+
+**Done**
+- Cloned the repository to `/srv/projects/tractatus`.
+- Installed the skill in `.claude/skills/sparqld`. The installer rated it Safe (Gen), 0 alerts (Socket) and Medium risk (Snyk).
+- Installed `sparqld` 0.1.10 with `cargo`, at `/srv/cargo/bin/sparqld`.
+- Kept the repository's own `sparqld.toml`, which serves `**/*.md` and `**/*.yamlld` under `docs/`.
+- Registered `sparqld-tractatus`, private to you and only for this folder. `claude mcp get` reports it as connected.
+
+**Not verified**
+The new server's `query` tool isn't available in this session. I tried to write a temporary script in `/tmp` to query the server directly, but that wasn't permitted, so I stopped there.
+
+**To finish the check**
+Start a new session in the folder:
+
+```sh
+cd /srv/projects/tractatus && claude
+```
+
+Then ask:
+
+> Using the sparqld-tractatus server, check the catalog for load errors, then run `docs/queries/remark.rq`.
+
+That query asks for remark 2 in each loaded edition, so you should get passages back with no load errors.
+
+To undo the registration, run `claude mcp remove sparqld-tractatus -s local` from the folder.
