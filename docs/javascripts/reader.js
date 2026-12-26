@@ -22,21 +22,28 @@
   controls.hidden = false;
 
   function updateTerms(selected) {
-    const entries = Object.entries(terms[primary.value] || {});
-    entries.sort(([, a], [, b]) => a.label.localeCompare(b.label));
+    const entries = Object.entries(terms).map(([slug, { german, numbers, words }]) => {
+      const label = words[primary.value]?.label ?? german;
+      return [slug, `${label === german ? german : `${label} · ${german}`} (${numbers.length})`];
+    });
+    entries.sort(([, a], [, b]) => a.localeCompare(b));
     filter.options.length = 1;
-    for (const [slug, { label, numbers }] of entries) {
-      filter.add(new Option(`${label} (${numbers.length})`, slug));
-    }
-    filter.value = entries.some(([slug]) => slug === selected) ? selected : "";
-    filter.options[0].textContent = entries.length ? "All propositions" : "Not indexed";
-    filter.disabled = !entries.length;
+    for (const [slug, label] of entries) filter.add(new Option(label, slug));
+    filter.value = Object.hasOwn(terms, selected) ? selected : "";
+  }
+
+  function termPattern({ forms, exclude }) {
+    // Consume longer terms first: "atomic fact" is not an occurrence of "fact".
+    const either = words => words.join("|").replaceAll(" ", "\\s+");
+    const longer = exclude.length ? `${either(exclude)}|` : "";
+    return new RegExp(`(?<![\\p{L}\\p{N}])(?:${longer}(${either(forms)}))(?![\\p{L}\\p{N}])`, "giu");
   }
 
   function highlight(passage, pattern, ranges) {
     const walker = document.createTreeWalker(passage, NodeFilter.SHOW_TEXT);
     for (let node; (node = walker.nextNode());) {
       for (const match of node.data.matchAll(pattern)) {
+        if (!match[1]) continue;
         const range = new Range();
         range.setStart(node, match.index);
         range.setEnd(node, match.index + match[0].length);
@@ -72,18 +79,17 @@
     for (const option of secondary.options) option.disabled = option.value === primary.value;
     const target = document.getElementById(location.hash.slice(1))?.closest("[data-remark]");
     if (selected && target && filter.value &&
-        !terms[primary.value][filter.value].numbers.includes(target.id)) {
+        !terms[filter.value].numbers.includes(target.id)) {
       filter.value = "";
     }
-    const term = terms[primary.value]?.[filter.value];
+    const term = terms[filter.value];
     const matches = term && new Set(term.numbers);
     const context = new URLSearchParams();
     setEditions(context);
     const contextPrefix = term ? "?" + context : "";
     const ranges = [];
-    const pattern = term && new RegExp(
-      `(?<![\\p{L}\\p{N}])(?:${term.forms.join("|")})(?![\\p{L}\\p{N}])`, "giu"
-    );
+    const patterns = new Map(Object.entries(term?.words ?? {})
+      .map(([edition, words]) => [edition, termPattern(words)]));
     for (const remark of remarks) {
       const passages = Array.from(remark.querySelectorAll(".passage"));
       const find = value => passages.find(passage => passage.dataset.edition === value);
@@ -100,7 +106,12 @@
       const number = remark.querySelector(".remark-number");
       number.setAttribute("aria-label", term ? `Read ${remark.id} in context` : `Remark ${remark.id}`);
       number.href = contextPrefix + "#" + remark.id;
-      if (term && !remark.hidden && first && CSS.highlights) highlight(first, pattern, ranges);
+      if (term && !remark.hidden && CSS.highlights) {
+        for (const passage of [first, second]) {
+          const pattern = patterns.get(passage?.dataset.edition);
+          if (pattern) highlight(passage, pattern, ranges);
+        }
+      }
     }
     if (CSS.highlights) CSS.highlights.set("term", new Highlight(...ranges));
     document.querySelector(".md-main").classList.toggle("filtered", !!term);
