@@ -404,6 +404,15 @@ class ReadingPageTest(unittest.TestCase):
                 for link in links:
                     self.assertNotRegex(link, r"\.(txt|tex|js)$")
 
+    def test_the_pears_mcguinness_credit_names_the_rights_holder_and_links_to_the_book(self):
+        self.open(f"?edition={ENGLISH}")
+        credit = self.page.locator(f'.edition-metadata [data-edition="{ENGLISH}"]')
+        self.assertTrue(credit.is_visible())
+        self.assertIn("Translated by D. F. Pears and B. F. McGuinness.", credit.inner_text())
+        self.assertIn("© 1961, 1974 Routledge & Kegan Paul.", credit.inner_text())
+        book = credit.get_by_role("link", name="Routledge edition")
+        self.assertRegex(book.get_attribute("href"), r"^https://www\.routledge\.com/.+/9780415254083$")
+
     def test_the_sources_page_lists_every_saved_file(self):
         self.open("project/decisions/use-published-editions/")
         sources = Path(__file__).resolve().parents[1] / "docs" / "sources"
