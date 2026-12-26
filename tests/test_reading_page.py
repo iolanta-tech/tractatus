@@ -14,9 +14,13 @@ import unittest
 from mkdocs.commands.build import build
 from mkdocs.config import load_config
 from playwright.sync_api import expect, sync_playwright
+import yaml
 
 ENGLISH = "pears-mcguinness"
 DESKTOP = {"viewport": {"width": 1440, "height": 900}}
+PLATES = yaml.safe_load(
+    (Path(__file__).resolve().parents[1] / "docs/illustrated/index.md").read_text(encoding="utf-8").split("---\n")[1]
+)["plates"]
 PHONE = {"viewport": {"width": 375, "height": 812}, "has_touch": True, "is_mobile": True}
 
 FIND_WORD = """(passage, word) => {
@@ -383,12 +387,14 @@ class ReadingPageTest(unittest.TestCase):
                 plate.scroll_into_view_if_needed()
                 expect(plate).to_be_visible()
                 expect(plate).to_have_js_property("naturalWidth", 1122)
-                expect(self.page.locator("img.plate")).to_have_count(5)
+                expect(self.page.locator("img.plate")).to_have_count(len(PLATES))
                 expect(self.page.locator("article h1")).to_have_text("Tractatus Logico-Philosophicus")
                 illustrator = self.page.locator(".illustrator")
-                expect(illustrator).to_have_text("Illustrated by Anatoly Scherbakov with ChatGPT 6.3")
+                expect(illustrator).to_have_text("Illustrated by Anatoly Scherbakov with ChatGPT 6.3 & Claude")
                 expect(illustrator.get_by_role("link", name="Anatoly Scherbakov")).to_have_attribute("href", "https://yeti.sh/")
-                expect(illustrator.locator("svg")).to_be_visible()
+                expect(illustrator.locator("svg")).to_have_count(2)
+                for logo in illustrator.locator("svg").all():
+                    expect(logo).to_be_visible()
                 self.assertLessEqual(
                     self.page.evaluate("document.documentElement.scrollWidth"), device["viewport"]["width"]
                 )
@@ -424,10 +430,11 @@ class ReadingPageTest(unittest.TestCase):
         self.assertGreater(words["y"], sheet["y"] + 0.75 * sheet["height"])
         self.assertLess(words["y"] + words["height"], sheet["y"] + sheet["height"])
         size = "item => parseFloat(getComputedStyle(item).fontSize)"
+        self.page.emulate_media(media="screen")
         for width, height in ((1440, 900), (720, 450), (812, 375), (375, 812), (320, 640)):
             with self.subTest(width=width, height=height):
                 self.page.set_viewport_size({"width": width, "height": height})
-                words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "3")]
+                words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "2.0121")]
                 self.assertGreater(words[0], 1.1 * words[1])
 
     def test_the_opening_plate_looks_the_same_on_screen_and_in_print(self):
@@ -450,13 +457,15 @@ class ReadingPageTest(unittest.TestCase):
                 expect(opener.locator(".remark-number")).to_have_css("print-color-adjust", "exact")
 
     def test_the_remarks_of_a_sheet_stand_on_its_calm_part_in_each_edition(self):
+        shared = [plate for plate in PLATES.values() if "remarks" in plate]
+        calm_parts = [float(plate["words_from"].removesuffix("%")) / 100 for plate in shared]
         self.open("illustrated/")
         sheets = self.page.locator(".sheet")
         self.assertEqual(
             sheets.evaluate_all(
                 "sheets => sheets.map(sheet => [...sheet.querySelectorAll('.remark')].map(remark => remark.id))"
             ),
-            [["1.1", "1.11", "1.12", "1.13"], ["1.2", "1.21"], ["2", "2.01"], ["2.011"]],
+            [plate["remarks"] for plate in shared],
         )
         choice = self.page.locator("#reading-edition")
         editions = choice.locator("option").evaluate_all("options => options.map(option => option.value)")
@@ -466,7 +475,7 @@ class ReadingPageTest(unittest.TestCase):
             for media, width in (("screen", 1440), ("screen", 375), ("print", 1440)):
                 self.page.emulate_media(media=media)
                 self.page.set_viewport_size({"width": width, "height": 812})
-                for sheet, calm in zip(sheets.all(), (0.55, 0.82, 0.81, 0.84), strict=True):
+                for sheet, calm in zip(sheets.all(), calm_parts, strict=True):
                     with self.subTest(edition=edition, media=media, width=width, calm=calm):
                         page, plate, first, last = sheet.evaluate("""sheet => [
                             sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
@@ -486,9 +495,12 @@ class ReadingPageTest(unittest.TestCase):
         for media in ("screen", "print"):
             with self.subTest(media=media):
                 self.page.emulate_media(media=media)
-                plate, plain, main = (self.remark(number).evaluate(look) for number in ("1.1", "2.012", "3"))
+                plate, plain = (self.remark(number).evaluate(look) for number in ("1.1", "2.0121"))
                 self.assertEqual(plate, plain)
-                self.assertEqual(plate, main)
+                opener, *others = (self.remark(number).evaluate(look) for number in "1234567")
+                for number, other in zip("234567", others):
+                    with self.subTest(number=number):
+                        self.assertEqual(opener, other)
 
     def test_a_number_stays_readable_under_the_pointer(self):
         self.open("illustrated/")
