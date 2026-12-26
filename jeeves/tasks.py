@@ -1,14 +1,10 @@
 """Development tasks for the Tractatus site."""
 
 from pathlib import Path
-from shutil import copyfileobj
-from tempfile import TemporaryDirectory
 from urllib.parse import quote as _quote
 from urllib.request import Request, urlopen as _urlopen
 
 import sh
-
-from jeeves.typescripts import ONTOLOGY, write_links
 
 _SOURCES = {
     "klagge-wittgenstein-lectures-revisited.pdf": "https://www.nordicwittgensteinreview.com/article/download/3550/4197/9027",
@@ -51,13 +47,3 @@ def fetch_sources() -> None:
             print(f"Failed {name}: {error}", flush=True)
     if failures:
         raise RuntimeError(f"{len(failures)} source downloads failed")
-
-
-def fetch_typescript_links() -> None:
-    """Extract the typescript links from the current Wittgenstein ontology (83 MB)."""
-    request = Request(ONTOLOGY, headers={"User-Agent": "TractatusReadingProject/0.1"})
-    with TemporaryDirectory() as directory:
-        ontology = Path(directory, "wittgenstein.owl")
-        with _urlopen(request, timeout=60) as response, ontology.open("wb") as target:
-            copyfileobj(response, target)
-        print(f"Wrote {write_links(ontology, Path(__file__).resolve().parent.parent / 'docs')}")

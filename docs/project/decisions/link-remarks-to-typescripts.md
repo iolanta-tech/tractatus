@@ -1,5 +1,5 @@
 ---
-title: Link each remark to the three typescripts
+title: Read the book without links to the typescripts
 status: decided
 date: 2026-12-26
 author: Anatoly Scherbakov
@@ -7,13 +7,13 @@ tags: [decision]
 hide: [toc]
 ---
 
-# Link each remark to the three typescripts
+# Read the book without links to the typescripts
 
 {{ adr_metadata(date, status) }}
 
 ## :material-text-box-outline: Context
 
-A reader who studies a remark may want to see it in Wittgenstein’s own typescripts. The site does not link any remark to a source document.
+A reader who studies a remark may want to see it in Wittgenstein’s own typescripts. For a short time on 2026-12-26, the site showed links to the typescripts under the selected remark. We then asked whether readers need them.
 
 [Bergen lists three typescripts of the book](https://wab.uib.no/wab_nachlass-table.page): Ts-202 (Engelmann, 1918), Ts-203 (Vienna, 1919) and Ts-204 (Gmunden, 1918).
 
@@ -30,6 +30,8 @@ A remark links to its passage in each typescript that has it: Ts-202 (525 remark
 - :material-plus: It shows a remark in each typescript that Bergen lists.
 - :material-plus: It covers 525 of 526 remarks.
 - :material-minus: A remark has links to up to three typescripts, which adds several links to it.
+- :material-minus: The transcriptions are in German, so they help little in a translation.
+- :material-minus: They serve none of the reader’s use cases for the site.
 
 ### One typescript, Ts-202
 
@@ -43,25 +45,26 @@ The ontology also has the Prototractatus manuscript, Ms-104 (873 passages), but 
 - :material-plus: It shows an earlier stage of the text.
 - :material-minus: Someone must map Prototractatus numbers to Tractatus numbers, as the Bergen file does not.
 
-### No source document
+### The typescripts as editions
 
-The site currently works this way.
+The reader selects a typescript in the edition lists, as with any other edition.
 
+- :material-plus: The reader compares a typescript with the book on the same page.
+- :material-minus: We found no license for the transcriptions; CC BY-NC 4.0 covers the ontology.
+- :material-minus: The wording is usually the same as in the book or nearly so, and the site does not mark differences.
+
+### No typescripts
+
+- :material-plus: The page shows only what the reader needs to read, compare & follow terms.
 - :material-plus: There is nothing to maintain.
 - :material-minus: The reader must search the Bergen site for a remark.
 
 ## :material-check-circle-outline: Decision
 
-Link to the three typescripts. A reader can then compare them, and the data already exists for all three.
+No typescripts for the time being. Perhaps no reader of the site needs them.
 
 ## :material-arrow-right-bold-outline: Consequences
 
-- The site links to Bergen and copies no transcription or facsimile.
-- Each link opens the transcription of the passage, so the reader can compare its wording with the German edition at once. The facsimile has no link.
-- Where the numbers differ, a link follows the text, not the number. The linked page then shows another number than the site.
-- One passage of Ts-204, numbered 6.011, has no remark in the book & no link.
-- The repository keeps an extract of the links only, not the whole ontology.
-- The site credits the Wittgenstein Archives. The extract records CC BY-NC 4.0 and may not be used commercially.
-- 4.0141 has no link.
-- The links work only while Bergen keeps its addresses.
-- How the page displays the links is a separate decision.
+- A remark shows no link to a typescript, and the repository keeps no extract of the ontology.
+- A reader who studies the typescripts uses the Bergen site.
+- If readers ask for the typescripts, [the removed links and their extractor](https://github.com/iolanta-tech/tractatus/pull/2) are a starting point, with the 19 corrected numbers.

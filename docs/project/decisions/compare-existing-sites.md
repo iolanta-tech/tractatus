@@ -125,7 +125,7 @@ The Iowa cells describe the [archived map of 2025-10-10](https://web.archive.org
 
 ### Bergen tools
 
-- :material-plus: Offers [transcriptions, facsimiles, semantic search, an ontology & SPARQL](https://wab.uib.no/wittgensteinonline.page) for the unpublished papers (Nachlass). Our site already [links to its transcriptions](link-remarks-to-typescripts.md).
+- :material-plus: Offers [transcriptions, facsimiles, semantic search, an ontology & SPARQL](https://wab.uib.no/wittgensteinonline.page) for the unpublished papers (Nachlass).
 - :material-plus: The ontology explorer finds passages by a German word & [keeps the search in its address](https://wab.uib.no/sfb/?q=Wirklichkeit).
 - :material-minus: Its tools page lists no reading edition of the book with translations.
 

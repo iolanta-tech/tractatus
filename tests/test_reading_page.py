@@ -243,7 +243,6 @@ class ReadingPageTest(unittest.TestCase):
         self.assertEqual(len(self.shown()), 526)
         self.assert_place("4.05", top)
         self.assertEqual(self.page.url, f"{self.address}?edition=german&compare={ENGLISH}#4.05")
-        self.assertEqual(list(self.typescripts()), ["4.05"])
         self.assertEqual(self.page.locator(".copy-link:visible").count(), 0)
         self.page.go_back()
         self.settle()
@@ -313,75 +312,22 @@ class ReadingPageTest(unittest.TestCase):
         self.assertGreaterEqual(self.top("2.06"), edge)
         self.assertGreater(self.word("2.06", "reality")[1], edge)
 
-    def typescripts(self):
-        """Give the visible typescript links of each remark."""
-        return self.page.locator(".typescripts").evaluate_all(
-            """lines => Object.fromEntries(lines.filter(line => line.checkVisibility()).map(
-                line => [line.parentElement.id, line.innerText]))"""
-        )
-
-    def test_a_remark_number_shows_its_typescripts(self):
-        line = "Ts-202 · Ts-203 · Ts-204"
+    def test_a_remark_number_works_with_the_keyboard(self):
         self.open(f"?edition={ENGLISH}")
-        self.assertEqual(self.typescripts(), {})
-        self.remark("2.06").locator(".remark-number").click()
-        self.assertEqual(self.typescripts(), {"2.06": line})
-        link = self.remark("2.06").get_by_role("link", name="Ts-202")
-        expect(link).to_have_attribute(
-            "href", "https://wab.uib.no/nachlass/bemerkung/Ts-202%2C3r%5B16%5D_linear.html"
-        )
         number = self.remark("2.061").locator(".remark-number")
         number.focus()
         number.press("Enter")
-        self.assertEqual(self.typescripts(), {"2.061": line})
         self.settle()
-        header = self.page.locator(".md-header").bounding_box()
-        self.assertGreaterEqual(self.top("2.061"), header["y"] + header["height"])
-        self.remark("4.0141").locator(".remark-number").click()
-        self.assertEqual(self.typescripts(), {})
+        self.assertTrue(self.page.url.endswith("#2.061"))
+        self.assertGreaterEqual(self.below_header("2.061"), 0)
 
-    def test_a_shared_address_shows_the_typescripts_below_both_editions(self):
-        for device in (DESKTOP, PHONE):
-            for anchor in ("2.06", "remark-2.06"):
-                with self.subTest(width=device["viewport"]["width"], anchor=anchor):
-                    self.open(f"?edition={ENGLISH}&compare=german#{anchor}", device)
-                    self.settle()
-                    self.assertEqual(list(self.typescripts()), ["2.06"])
-                    line = self.remark("2.06").locator(".typescripts").bounding_box()
-                    for edition in (ENGLISH, "german"):
-                        passage = self.remark("2.06").locator(f'.passage[data-edition="{edition}"]').bounding_box()
-                        self.assertGreaterEqual(line["y"], passage["y"] + passage["height"])
-
-    def test_a_plain_address_shows_the_typescripts(self):
-        self.open("#2.06")
-        self.settle()
-        self.assertEqual(list(self.typescripts()), ["2.06"])
-
-    def test_following_a_term_hides_the_typescripts_and_keeps_the_position(self):
+    def test_clearing_a_term_names_the_remark_where_the_reader_followed_it(self):
         self.open(f"?edition={ENGLISH}#2.06")
-        self.settle()
-        top = self.top("2.06")
-        self.follow("2.06", "reality")
-        self.assertEqual(self.typescripts(), {})
-        self.assert_place("2.06", top)
-        self.label.click()
-        self.settle()
-        self.assert_place("2.06", top)
-        self.remark("2.06").locator(".remark-number").click()
         self.center("4.05")
         self.follow("4.05", "Reality")
         self.label.click()
         self.settle()
-        shown = self.typescripts()
-        self.assertEqual(list(shown), ["4.05"])
         self.assertTrue(self.page.url.endswith("#4.05"))
-        self.page.reload()
-        self.settle()
-        self.assertEqual(self.typescripts(), shown)
-        self.follow("4.05", "Reality")
-        self.remark("4.05").locator(".remark-number").click()
-        self.settle()
-        self.assertEqual(list(self.typescripts()), ["4.05"])
 
     def test_the_header_has_the_edition_lists_on_the_reading_page_only(self):
         for device in (DESKTOP, PHONE):
