@@ -383,7 +383,7 @@ class ReadingPageTest(unittest.TestCase):
                 plate.scroll_into_view_if_needed()
                 expect(plate).to_be_visible()
                 expect(plate).to_have_js_property("naturalWidth", 1122)
-                expect(self.page.locator("img.plate")).to_have_count(1)
+                expect(self.page.locator("img.plate")).to_have_count(2)
                 expect(self.page.locator("article h1")).to_have_text("Tractatus Logico-Philosophicus")
                 illustrator = self.page.locator(".illustrator")
                 expect(illustrator).to_have_text("Illustrated by ChatGPT 6.3 with Anatoly Scherbakov")
@@ -424,7 +424,7 @@ class ReadingPageTest(unittest.TestCase):
         self.assertGreater(words["y"], sheet["y"] + 0.75 * sheet["height"])
         self.assertLess(words["y"] + words["height"], sheet["y"] + sheet["height"])
         size = "item => parseFloat(getComputedStyle(item).fontSize)"
-        words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "1.1")]
+        words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "1.2")]
         self.assertGreater(words[0], 1.5 * words[1])
 
     def test_the_opening_plate_looks_the_same_on_screen_and_in_print(self):
@@ -445,6 +445,30 @@ class ReadingPageTest(unittest.TestCase):
                 self.assertAlmostEqual(number["y"], words["y"], delta=1)
                 # Without this, a printer leaves out the background of the number.
                 expect(opener.locator(".remark-number")).to_have_css("print-color-adjust", "exact")
+
+    def test_four_remarks_stand_on_the_empty_half_of_the_pond_in_each_edition(self):
+        self.open("illustrated/")
+        sheet = self.page.locator(".sheet")
+        self.assertEqual(
+            sheet.locator(".remark").evaluate_all("remarks => remarks.map(remark => remark.id)"),
+            ["1.1", "1.11", "1.12", "1.13"],
+        )
+        choice = self.page.locator("#reading-edition")
+        editions = choice.locator("option").evaluate_all("options => options.map(option => option.value)")
+        for edition in editions:
+            self.page.emulate_media(media="screen")
+            choice.select_option(edition)
+            for media, width in (("screen", 1440), ("screen", 375), ("print", 1440)):
+                with self.subTest(edition=edition, media=media, width=width):
+                    self.page.emulate_media(media=media)
+                    self.page.set_viewport_size({"width": width, "height": 812})
+                    page, plate, first, last = sheet.evaluate("""sheet => [
+                        sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
+                        [...sheet.querySelectorAll(".remark")].at(-1),
+                    ].map(part => part.getBoundingClientRect().toJSON())""")
+                    self.assertAlmostEqual(plate["width"], page["width"], delta=1)
+                    self.assertGreater(first["top"], plate["top"] + 0.54 * plate["height"])
+                    self.assertLess(last["bottom"], page["bottom"])
 
     def test_the_button_prints_the_book(self):
         self.open("illustrated/")
@@ -474,6 +498,12 @@ class ReadingPageTest(unittest.TestCase):
                     return [illustrator, top, bottom].map(edge => edge + scrollY);
                 }""")
                 self.assertGreater(top, illustrator)
+                credit = self.page.locator(".edition-metadata [data-edition]:not([hidden])")
+                self.assertEqual(credit.locator(".site-file:visible").count(), 0)
+                self.assertGreater(credit.locator("a:visible").count(), 0)
+                for link in credit.locator("a:visible").all():
+                    address = link.evaluate("link => getComputedStyle(link, '::after').content")
+                    self.assertRegex(address, r'^": [a-z.]+[.](com|edu|org)/')
                 self.assertLess(bottom, 740)
 
     def test_the_illustrated_link_is_before_the_project_link(self):
