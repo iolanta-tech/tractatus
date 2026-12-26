@@ -8,8 +8,8 @@ import unittest
 
 from sparqld import Sparqld
 
-from docs_macros import PassageHTML
-from reader_editions import edition_rows, parallel_editions
+from tractatus.macros import PassageHTML
+from tractatus.reader_editions import edition_rows, parallel_editions
 
 
 class ParallelEditionTest(unittest.TestCase):
@@ -45,6 +45,10 @@ class ParallelEditionTest(unittest.TestCase):
         for number in ("3.1432", "5.101", "5.5", "6.02", "6.241"):
             self.assertNotIn("$", blocks[number][1])
             self.assertIn("<math ", rendered[number])
+        for edition in ("spanish", "italian", "portuguese"):
+            table = rendered["5.101"].split(f'data-edition="{edition}"')[1].split("</div>")[0]
+            self.assertEqual(table.count("<tr>"), 17, edition)
+            self.assertNotIn("transcription\"", table, edition)
         self.assertIn("bilingual.pdf#page=85", proof)
         self.assertIn("bilingual.pdf#page=156", proof)
         self.assertNotIn("[math]", proof)
