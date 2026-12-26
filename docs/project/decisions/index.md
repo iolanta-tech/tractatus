@@ -10,4 +10,4 @@ hide:
 - [Select remarks by the German term](select-remarks-by-german-term.md)
 - [Choose a term to follow by clicking it in the text](choose-term-to-follow.md)
 - [Link each remark to the three typescripts](link-remarks-to-typescripts.md)
-- [Show the typescript links …](show-typescript-links.md)
+- [Show the typescript links under the selected remark](show-typescript-links.md)
