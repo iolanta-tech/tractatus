@@ -33,57 +33,57 @@ The reader studies the text slowly and needs to follow a word, compare wording, 
   </tr>
   <tr markdown="span">
     <th class="chosen">[Our site](../../index.md)</th>
-    <td class="chosen">[:material-check:](../../index.md "Edition menu")</td>
-    <td class="chosen">[:material-check:](../../index.md "Edition menu")</td>
-    <td class="chosen">[:material-check:](../../index.md "Edition menu")</td>
+    <td class="chosen">[:white_check_mark:](../../index.md "Edition menu")</td>
+    <td class="chosen">[:white_check_mark:](../../index.md "Edition menu")</td>
+    <td class="chosen">[:white_check_mark:](../../index.md "Edition menu")</td>
     <td class="chosen">[Spanish, Italian, Portuguese, Hindi](../../index.md)</td>
-    <td class="chosen">[:material-check:](../../terms/concordance.yamlld "12 terms, in German, Ogden–Ramsey and Pears–McGuinness") 12 terms</td>
-    <td class="chosen">[:material-close:](../../index.md "No index page of terms")</td>
-    <td class="chosen">[:material-check:](../../index.md "A click on a remark’s number puts the remark in the address")</td>
+    <td class="chosen">[:white_check_mark:](../../terms/concordance.yamlld "12 terms, in German, Ogden–Ramsey and Pears–McGuinness") 12 terms</td>
+    <td class="chosen">[:x:](../../index.md "No index page of terms")</td>
+    <td class="chosen">[:white_check_mark:](../../index.md "A click on a remark’s number puts the remark in the address")</td>
     <td class="chosen">:white_check_mark: Chosen</td>
   </tr>
   <tr markdown="span">
     <th class="not-selected">[Klement’s edition](https://people.umass.edu/klement/tlp/)</th>
-    <td class="not-selected">[:material-check:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
-    <td class="not-selected">[:material-check:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
-    <td class="not-selected">[:material-check:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
-    <td class="not-selected">[:material-close:](https://people.umass.edu/klement/tlp/tlp.html "German and two English translations only")</td>
-    <td class="not-selected">[:material-close:](https://people.umass.edu/klement/tlp/tlp.html "Words in the text are not links")</td>
-    <td class="not-selected">[:material-check:](https://people.umass.edu/klement/tlp/tlp.html "Pears–McGuinness subject index, with German in brackets and links to remarks")</td>
-    <td class="not-selected">[:material-check:](https://people.umass.edu/klement/tlp/tlp.html#p2.06 "Stable anchors")</td>
+    <td class="not-selected">[:white_check_mark:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
+    <td class="not-selected">[:white_check_mark:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
+    <td class="not-selected">[:white_check_mark:](https://people.umass.edu/klement/tlp/tlp.html "One of three columns")</td>
+    <td class="not-selected">[:x:](https://people.umass.edu/klement/tlp/tlp.html "German and two English translations only")</td>
+    <td class="not-selected">[:x:](https://people.umass.edu/klement/tlp/tlp.html "Words in the text are not links")</td>
+    <td class="not-selected">[:white_check_mark:](https://people.umass.edu/klement/tlp/tlp.html "Pears–McGuinness subject index, with German in brackets and links to remarks")</td>
+    <td class="not-selected">[:white_check_mark:](https://people.umass.edu/klement/tlp/tlp.html#p2.06 "Stable anchors")</td>
     <td class="not-selected">:material-minus-circle-outline: Not selected</td>
   </tr>
   <tr markdown="span">
     <th class="not-selected">[Wittgenstein Project](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29)</th>
-    <td class="not-selected">[:material-check:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "One table column")</td>
-    <td class="not-selected">[:material-check:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "The one English column, labelled 'Ramsey translation'")</td>
-    <td class="not-selected">[:material-close:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "Not in the view")</td>
+    <td class="not-selected">[:white_check_mark:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "One table column")</td>
+    <td class="not-selected">[:white_check_mark:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "The one English column, labelled 'Ramsey translation'")</td>
+    <td class="not-selected">[:x:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "Not in the view")</td>
     <td class="not-selected">[French, Spanish, Italian, Portuguese, Hindi](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29)</td>
-    <td class="not-selected">[:material-close:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "Links in the text go only to remark numbers, notes and edition titles")</td>
-    <td class="not-selected">[:material-close:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "None on the page")</td>
-    <td class="not-selected">[:material-check:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29#2.06 "Each remark has an anchor")</td>
+    <td class="not-selected">[:x:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "Words in the text are not links")</td>
+    <td class="not-selected">[:x:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "None on the page")</td>
+    <td class="not-selected">[:x:](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29 "Remark numbers are plain text, and an address ending in #2.06 opens the top of the page")</td>
     <td class="not-selected">:material-minus-circle-outline: Not selected</td>
   </tr>
   <tr markdown="span">
     <th class="not-selected">[Iowa Tractatus Map](https://tractatus.lib.uiowa.edu/)</th>
-    <td class="not-selected">[:material-check:](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/ "Shown by default in a panel (archived copy)")</td>
-    <td class="not-selected">[:material-check:](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/ "Can be chosen in the panel (archived copy)")</td>
-    <td class="not-selected">[:material-check:](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/ "Can be chosen in the panel (archived copy)")</td>
-    <td class="not-selected">Not checked</td>
-    <td class="not-selected">Not checked</td>
-    <td class="not-selected">Not checked</td>
-    <td class="not-selected">Not checked</td>
+    <td class="not-selected">[:white_check_mark:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "In the edition menu (archived map)")</td>
+    <td class="not-selected">[:white_check_mark:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "In the edition menu (archived map)")</td>
+    <td class="not-selected">[:white_check_mark:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "In the edition menu (archived map)")</td>
+    <td class="not-selected">[:x:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "German and two English translations only")</td>
+    <td class="not-selected">[:x:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "Words in the text are not links")</td>
+    <td class="not-selected">[:x:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "None on the map")</td>
+    <td class="not-selected">[:white_check_mark:](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/ "Adding ?tlp=2.06 to the map’s address opens 2.06")</td>
     <td class="not-selected">:material-minus-circle-outline: Not selected</td>
   </tr>
   <tr markdown="span">
     <th class="not-selected">[Bergen tools](https://wab.uib.no/wittgensteinonline.page)</th>
-    <td class="not-selected">[:material-close:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
-    <td class="not-selected">[:material-close:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
-    <td class="not-selected">[:material-close:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
-    <td class="not-selected">[:material-close:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
-    <td class="not-selected">Not checked</td>
-    <td class="not-selected">Not checked</td>
-    <td class="not-selected">Not checked</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/nachlass/bemerkung/Ts-202%2C3r%5B16%5D_linear.html "German typescripts of the book, not the published text")</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/wittgensteinonline.page "The page offers no reading edition of the published book")</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/nachlass/bemerkung/Ts-202%2C3r%5B16%5D_linear.html "Words in a transcription are not links")</td>
+    <td class="not-selected">[:x:](https://wab.uib.no/wittgensteinonline.page "Its word lists cover the whole Nachlass, not the book")</td>
+    <td class="not-selected">[:white_check_mark:](https://wab.uib.no/nachlass/bemerkung/Ts-202%2C3r%5B16%5D_linear.html "Each typescript passage has its own page; this one is 2.06")</td>
     <td class="not-selected">:material-minus-circle-outline: Not selected</td>
   </tr>
   <tr markdown="span">
@@ -93,9 +93,9 @@ The reader studies the text slowly and needs to follow a word, compare wording, 
   </tr>
 </table>
 
-:material-check: offered · :material-close: not offered · “Not checked”: nobody verified it. Hover over an icon for the reason.
+:white_check_mark: offered · :x: not offered. Hover over an icon for the reason.
 
-The Iowa cells describe the [archived copy of 2026-12-08](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/). The map also lists many more Tractatus sites, which we did not test.
+The Iowa cells describe the [archived map of 2025-10-10](https://web.archive.org/web/20251010154055/https://tractatus.lib.uiowa.edu/map/), because the live server did not respond on 2026-12-26. Iowa’s [home page](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/) also lists many more Tractatus sites, which we did not test.
 
 ### Keep our own site
 
@@ -116,16 +116,17 @@ The Iowa cells describe the [archived copy of 2026-12-08](https://web.archive.or
 
 - :material-plus: Shows the most languages together, with [checkboxes to hide columns & tree views](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29).
 - :material-minus: A shared link [does not keep the choice of columns](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29).
+- :material-minus: A reader [cannot link to one remark in this view](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28multilingual_side-by-side_view%29). The project’s single-edition pages can, for example [2.06 in English](https://www.wittgensteinproject.org/w/index.php/Tractatus_Logico-Philosophicus_%28English%29#2.06).
 
 ### Iowa Tractatus Map
 
 - :material-plus: [Draws the numbering as a subway map](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/).
 - :material-plus: Has a parallel map of the Prototractatus, which [it calls the only such access on a Tractatus website](https://web.archive.org/web/20261208043151/http://tractatus.lib.uiowa.edu/).
-- :material-minus: On 2026-12-26 the live server timed out on repeated tries, so we could not test it.
 
 ### Bergen tools
 
 - :material-plus: Offers [transcriptions, facsimiles, semantic search, an ontology & SPARQL](https://wab.uib.no/wittgensteinonline.page) for the unpublished papers (Nachlass). Our site already [links to its transcriptions](link-remarks-to-typescripts.md).
+- :material-plus: The ontology explorer finds passages by a German word & [keeps the search in its address](https://wab.uib.no/sfb/?q=Wirklichkeit).
 - :material-minus: Its tools page lists no reading edition of the book with translations.
 
 ### Contribute our features to one of these projects
