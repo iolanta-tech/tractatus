@@ -13,7 +13,7 @@ hide: [toc]
 
 ## :material-text-box-outline: Context
 
-Each remark gets up to three typescript links, about 1,550 in total. All of them at once would disturb close reading. The reader must keep the place in the book, and selecting text must change nothing.
+Each remark gets links to up to three typescripts, about 1,570 links in total. All of them at once would disturb close reading. The reader must keep the place in the book, and selecting text must change nothing.
 
 A remark now shows its number and text, sometimes with notes or a link to a PDF page. The number links to the remark: a click puts the remark in the address and scrolls to it. While a term filters the page, the number opens the full text at that remark. A click on a word in the text follows a term, and a line at the top of the page says so.
 
@@ -38,7 +38,7 @@ A switch beside the edition menus shows the links under every remark.
 - :material-plus: A shared link can keep the choice.
 - :material-plus: The reader can still compare two editions.
 - :material-minus: The page has one control more.
-- :material-minus: While the switch is on, about 1,550 links stand between the remarks.
+- :material-minus: While the switch is on, about 1,570 links stand between the remarks.
 
 ### An icon beside each number
 
@@ -50,7 +50,7 @@ The icon opens the remark’s links.
 ### A line under every remark
 
 - :material-plus: There is nothing to discover.
-- :material-minus: It puts about 1,550 links between the remarks.
+- :material-minus: It puts about 1,570 links between the remarks.
 
 ## :material-check-circle-outline: Decision
 
@@ -61,4 +61,4 @@ Show the links under the remark that the reader selects. The text stays clean, a
 - The remark number keeps its current action.
 - The page explains the numbers in a line at the top, in every edition. The line about terms appears only for editions with a word index.
 - 4.0141 shows no links.
-- Whether a link opens the transcription or the facsimile is a separate decision.
+- A remark can have two passages in one typescript. The line shows both.
