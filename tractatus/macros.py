@@ -8,6 +8,7 @@ from itertools import count
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+from urllib.parse import unquote
 
 import material
 import yaml
@@ -175,9 +176,32 @@ def _table_anchors(number, context):
     )
 
 
+def _printed_address(url):
+    """Shorten a URL for paper: no scheme, and letters instead of percent codes, except for spaces."""
+    return unquote(url).replace(" ", "%20").removeprefix("https://").removeprefix("www.")
+
+
 def _from_subdirectory(html):
     """Point the site's own files, written relative to the home page, one level up."""
     return re.sub(r'(href|src)="(?=(?:sources|editions)/)', r'\1="../', html)
+
+
+def _sheets(plates, numbers):
+    """Map the first and last remark of each plate that several remarks share to the plate."""
+    first, last, taken = {}, {}, set()
+    for number, plate in plates.items():
+        remarks = plate.get("remarks")
+        if remarks is None:
+            continue
+        start = numbers.index(number)
+        if not remarks or remarks != numbers[start:start + len(remarks)]:
+            raise ValueError(f"Plate {number} needs consecutive remarks, starting with {number}: {remarks}")
+        shared = (set(plates) - {number} | taken) & set(remarks)
+        if shared:
+            raise ValueError(f"Plate {number} has remarks of another plate: {sorted(shared)}")
+        taken.update(remarks)
+        first[number] = last[remarks[-1]] = plate
+    return first, last
 
 
 def _plate(plate):
@@ -224,6 +248,7 @@ def define_env(env):
         }
         credits = Template(template.read_text(encoding="utf-8"), autoescape=True).render(
             icons=icons,
+            address=_printed_address,
             sources={item["$id"]: item for item in source_files()},
         )
         return credits if env.page.is_homepage else _from_subdirectory(credits)
@@ -240,11 +265,14 @@ def define_env(env):
         unknown = set(plates) - set(grouped)
         if unknown:
             raise ValueError(f"Plates for unknown remarks: {sorted(unknown)}")
+        first, last = _sheets(plates, list(grouped))
         output = []
         for number, (passage, alternatives) in grouped.items():
             remark_number = escape(number)
             level = _remark_level(number, grouped)
             fragment = remark_number
+            if number in first:
+                output.append(f'<div class="sheet">{_plate(first[number])}')
             output.append(
                 f'<div class="remark" id="{fragment}" data-remark="{remark_number}" data-level="{level}">'
                 f'<span class="remark-legacy-anchor" id="remark-{remark_number}"></span>'
@@ -253,9 +281,11 @@ def define_env(env):
             )
             output.append(passage)
             output.append(_table_anchors(number, alternatives))
-            if number in plates:
+            if number in plates and number not in first:
                 output.append(_plate(plates[number]))
             output.append("</div>")
+            if number in last:
+                output.append("</div>")
         env.page.reading_toc = _reading_toc(labels)
         return "\n".join(output)
 
