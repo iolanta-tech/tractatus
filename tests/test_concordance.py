@@ -6,7 +6,7 @@ import unittest
 
 from sparqld import Sparqld
 
-from concordance import Concordance
+from tractatus.concordance import Concordance
 
 
 class ConcordanceTest(unittest.TestCase):
@@ -22,24 +22,33 @@ class ConcordanceTest(unittest.TestCase):
         self.assertNotIn("2.01", facts["pears-mcguinness"])
         self.assertNotIn("2.01", facts["german"])
 
-    def test_filters_use_edition_specific_words_and_counts(self):
+    def test_german_term_selects_the_remarks(self):
         filters = self.concordance.filters()
+        self.assertIn("2", filters["tatsache"]["numbers"])
+        self.assertNotIn("2.01", filters["tatsache"]["numbers"])
+        self.assertIn("2.01", filters["sachverhalt"]["numbers"])
+        self.assertEqual(len(filters["tatsache"]["numbers"]), 36)
+
+    def test_words_are_specific_to_the_edition(self):
+        term = self.concordance.filters()["sachverhalt"]
+        self.assertEqual(term["german"], "Sachverhalt")
         for edition, label in {
             "german": "Sachverhalt",
             "pears-mcguinness": "state of affairs",
             "ogden-ramsey": "atomic fact",
         }.items():
-            term = filters[edition]["sachverhalt"]
-            self.assertEqual(term["label"], label)
-            self.assertIn(label, term["forms"])
-            self.assertEqual(
-                term["numbers"], sorted(self.concordance.occurrences["Sachverhalt"][edition])
-            )
+            self.assertEqual(term["words"][edition]["label"], label)
+            self.assertIn(label, term["words"][edition]["forms"])
 
-    def test_filter_preserves_proposition_numbers(self):
+    def test_longer_terms_are_excluded_from_shorter_ones(self):
         filters = self.concordance.filters()
-        german = filters["german"]
-        self.assertIn("2", german["tatsache"]["numbers"])
-        self.assertNotIn("2.01", german["tatsache"]["numbers"])
-        self.assertIn("2.01", german["sachverhalt"]["numbers"])
-        self.assertIn("2.03", filters["pears-mcguinness"]["gegenstand"]["numbers"])
+        fact = filters["tatsache"]["words"]
+        self.assertEqual(fact["ogden-ramsey"]["exclude"], ["atomic fact", "atomic facts"])
+        self.assertEqual(fact["pears-mcguinness"]["exclude"], [])
+        proposition = filters["satz"]["words"]["pears-mcguinness"]
+        self.assertIn("elementary propositions", proposition["exclude"])
+
+    def test_index_includes_the_picture_theory_terms(self):
+        self.assertLessEqual(
+            {"bild", "sachlage", "satz", "sinn"}, set(self.concordance.filters())
+        )
