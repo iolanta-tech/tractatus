@@ -27,26 +27,35 @@ class Concordance:
             self.words[term][edition].add(word)
 
     def label(self, term, edition):
-        if edition == "german":
-            return term
         return min(self.words[term][edition], key=lambda word: (len(word), word))
 
     def excluded(self, term, edition):
-        """List phrases of other terms that contain a word of this term."""
-        words = {word.lower() for word in self.words[term][edition]}
+        """List phrases of other terms that contain a word of this term.
+
+        Keep a phrase whose German contains this term: "Form der Abbildung" is
+        an occurrence of "Form", but "atomic fact" is not one of "Tatsache".
+        """
         return sorted(
             phrase
-            for other, editions in self.words.items()
-            if other != term
-            for phrase in editions.get(edition, ())
-            if words & set(phrase.lower().split())
+            for other in self.words
+            if other != term and not self.phrases(term, other, "german")
+            for phrase in self.phrases(term, other, edition)
         )
+
+    def phrases(self, term, other, edition):
+        """List phrases of the other term that contain a word of this term."""
+        words = {word.lower() for word in self.words[term][edition]}
+        return [
+            phrase
+            for phrase in self.words[other][edition]
+            if words & set(phrase.lower().split())
+        ]
 
     def filters(self):
         """Select remarks by the German term. Give each edition's own words."""
         return {
             term.lower(): {
-                "german": term,
+                "german": self.label(term, "german"),
                 "numbers": sorted(self.occurrences[term]["german"]),
                 "words": {
                     edition: {
