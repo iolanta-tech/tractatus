@@ -13,7 +13,7 @@ hide: [toc]
 
 ## :material-text-box-outline: Context
 
-A reader of the Tractatus could use an existing site. This record says why we keep our own, a reason we had not recorded before. We compare Klement’s edition, the Wittgenstein Project, the Iowa Tractatus Map and the Bergen tools. Our site shows editions side by side, remark by remark. A click on a term shows every remark that has the German word behind it; this covers 12 terms in three editions. We started the site on 2026-12-04.
+A reader of the Tractatus could use an existing site. This record says why we keep our own, a reason we had not recorded before. We compare Klement’s edition, the Wittgenstein Project, the Iowa Tractatus Map and the Bergen tools. Our site shows editions side by side, remark by remark. A click on a term shows every remark that has the German word behind it; this covers 13 terms in three editions. We started the site on 2026-12-04.
 
 The reader studies the text slowly and needs to follow a word, compare wording, cite & share, all without knowing German. A site must offer the Pears–McGuinness edition & give the reader a link to the remark they are reading, without editing the address by hand; without either, it is excluded.
 
@@ -37,7 +37,7 @@ The reader studies the text slowly and needs to follow a word, compare wording, 
     <td class="chosen">[:white_check_mark:](../../index.md "Edition menu")</td>
     <td class="chosen">[:white_check_mark:](../../index.md "Edition menu")</td>
     <td class="chosen">[Spanish, Italian, Portuguese, Hindi](../../index.md)</td>
-    <td class="chosen">[:white_check_mark:](../../terms/concordance.yamlld "12 terms, in German, Ogden–Ramsey and Pears–McGuinness") 12 terms</td>
+    <td class="chosen">[:white_check_mark:](../../terms/concordance.yamlld "13 terms, in German, Ogden–Ramsey and Pears–McGuinness") 13 terms</td>
     <td class="chosen">[:x:](../../index.md "No index page of terms")</td>
     <td class="chosen">[:white_check_mark:](../../index.md "A click on a remark’s number puts the remark in the address")</td>
     <td class="chosen">:white_check_mark: Chosen</td>
@@ -101,7 +101,7 @@ The Iowa cells describe the [archived map of 2025-10-10](https://web.archive.org
 
 - :material-plus: The reader follows a term from the text itself. The [address then carries](../../javascripts/reader.js) the edition, the compared edition, the term & the remark, so a shared link keeps them.
 - :material-minus: It compares two editions at a time.
-- :material-minus: Term following covers [only 12 terms, in German, Ogden–Ramsey & Pears–McGuinness](../../terms/concordance.yamlld); [Klement’s index](https://people.umass.edu/klement/tlp/tlp.html) covers many more subjects.
+- :material-minus: Term following covers [only 13 terms, in German, Ogden–Ramsey & Pears–McGuinness](../../terms/concordance.yamlld); [Klement’s index](https://people.umass.edu/klement/tlp/tlp.html) covers many more subjects.
 - :material-minus: We maintain it alone.
 - :material-minus: It repeats texts that others publish; our Spanish, Italian, Portuguese & Hindi texts include [copies from the Wittgenstein Project](../../sources/sources.yamlld).
 - :material-minus: [Reuse terms are not established](../../sources/sources.yamlld) for the Pears–McGuinness text, which we took from the Iowa map; our source record says the Iowa bundle includes copyrighted translations.
