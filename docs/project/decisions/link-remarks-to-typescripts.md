@@ -43,7 +43,8 @@ A remark links to its passage in each typescript that has it: Ts-202 (525 remark
 The ontology also has the Prototractatus manuscript, Ms-104 (873 passages), but under Prototractatus numbers.
 
 - :material-plus: It shows an earlier stage of the text.
-- :material-minus: Someone must map Prototractatus numbers to Tractatus numbers, as the Bergen file does not.
+- :material-plus: Under its own numbers, Bergen links 512 of the book’s 526 remarks to Ms-104 passages, through `variant` links from the passages of Ts-202, Ts-203 & Ts-204 (queried on 2026-12-26 at its SPARQL endpoint, `https://sparql.ub.uib.no/wab/query`).
+- :material-minus: These links have not been checked against the text.
 
 ### The typescripts as editions
 

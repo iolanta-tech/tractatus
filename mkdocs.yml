@@ -11,7 +11,10 @@ nav:
       - project/index.md
       - Roadmap: project/roadmap/index.md
       - Decisions: project/decisions/index.md
-      - Sources: project/sources.md
+      - Sources: project/decisions/use-published-editions.md
+extra:
+  status:
+    decided: Decided
 plugins:
   - macros:
       module_name: tractatus
