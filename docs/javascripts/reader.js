@@ -213,12 +213,6 @@
     if (place) restorePlace(place);
   }
 
-  // The address can change without a new :target, so mark the remark that it names.
-  function markSelected() {
-    const selected = document.getElementById(location.hash.slice(1))?.closest("[data-remark]");
-    for (const remark of remarks) remark.classList.toggle("selected", remark === selected);
-  }
-
   function save(changed, place = null) {
     const url = new URL(location.href);
     setEditions(url.searchParams);
@@ -228,7 +222,6 @@
     if ((changed === "term" && !place) || document.getElementById(url.hash.slice(1))?.hidden) url.hash = "";
     if (changed === "term" || changed === secondary) history.pushState(place, "", url);
     else history.replaceState(history.state, "", url);
-    markSelected();
     try {
       localStorage.setItem(key, JSON.stringify([primary.value]));
     } catch { /* Keep the selection for this page only. */ }
@@ -302,9 +295,7 @@
     pendingScroll = setTimeout(() => history.replaceState(currentPlace(), ""), 150);
   }, { passive: true });
 
-  window.addEventListener("hashchange", markSelected);
   window.addEventListener("popstate", event => {
-    markSelected();
     const params = new URL(location.href).searchParams;
     const term = params.get("term") || "";
     const edition = params.get("edition");
@@ -324,7 +315,6 @@
     }
   });
   render(initial.get("term"));
-  markSelected();
   // The address always names the edition, so a copied link opens the same one.
   save();
   controls.addEventListener("change", change);
