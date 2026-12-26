@@ -81,6 +81,8 @@ table[data-adr-comparison] .chosen { background: #edf7ed; }
 table[data-adr-comparison] .not-selected { background: #fff8e1; }
 [data-md-color-scheme="slate"] table[data-adr-comparison] .chosen { background: #17291e; }
 [data-md-color-scheme="slate"] table[data-adr-comparison] .not-selected { background: #332b16; }
+/* The link’s tooltip gives the reason; the icon’s own tooltip would hide it. */
+table[data-adr-comparison] a > .twemoji { pointer-events: none; }
 
 .reader-controls {
   display: flex;
