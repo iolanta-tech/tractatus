@@ -364,6 +364,19 @@ class ReadingPageTest(unittest.TestCase):
                 expect(self.page.locator(".edition-field")).to_have_count(0)
                 expect(self.page.locator(".md-header .md-logo")).to_be_visible()
 
+    def test_the_site_links_to_the_repository(self):
+        address = 'a[href="https://github.com/iolanta-tech/tractatus"]'
+        for page, named in (("", False), ("project/", True)):
+            with self.subTest(page=page):
+                self.open(page)
+                link = self.page.locator(".md-header").locator(address)
+                expect(link).to_be_visible()
+                expect(link.locator(".md-source__repository")).to_be_visible(visible=named)
+        self.open("", PHONE)
+        self.page.locator('.md-header label[for="__drawer"]').tap()
+        link = self.page.locator(".md-sidebar--primary").locator(address)
+        expect(link.locator(".md-source__repository")).to_be_visible()
+
     def test_the_term_label_does_not_move_the_edition_lists(self):
         self.open(f"?edition={ENGLISH}")
         lists = self.page.locator(".edition-field")

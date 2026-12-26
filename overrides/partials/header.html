@@ -53,5 +53,8 @@
         <a class="header-link" href="{{ section.children[0].url | url }}">{{ section.title }}</a>
       {% endfor %}
     {% endif %}
+    <div class="md-header__source">
+      {% include "partials/source.html" %}
+    </div>
   </nav>
 </header>
