@@ -50,7 +50,7 @@ plates:
     words_from: 66%
     width: 1122
     height: 1402
-    alt: Pencil drawing of an oar resting in the rowlock of a wooden boat, seen from above. Curved scuffs on the planks trace its sweep.
+    alt: Pencil drawing of a wooden oar that rests between two iron pins on the side of a rowing boat. Its blade reaches out over still water.
   "2.02":
     file: images/2.02.webp
     remarks: ["2.02", "2.0201", "2.021"]
@@ -135,6 +135,376 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a reader in profile at the window of a lake house, with closed eyes and an open book. Outside lies an empty jetty, and a small carved boat stands on the windowsill.
+  "3.001":
+    file: images/3.001.webp
+    remarks: ["3.001", "3.01", "3.02"]
+    words_from: 67%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a small carved rowing boat on a windowsill. Beyond the glass, a faint wake crosses an empty lake.
+  "3.1":
+    file: images/3.1.webp
+    remarks: ["3.1", "3.11"]
+    words_from: 64%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of an artist from behind, with a small wooden frame held at arm's length around a distant rowing boat, and a pencil lined up with a jetty.
+  "3.1431":
+    file: images/3.1431.webp
+    remarks: ["3.1431"]
+    words_from: 71%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two wooden chairs that face each other across a small table with an open book. Their long shadows cross the floor of a room by the lake.
+  "3.2":
+    file: images/3.2.webp
+    remarks: ["3.2", "3.201", "3.202"]
+    words_from: 66%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a composing stick with a row of metal type, seen from the side. Three spare pieces of type lie next to it on the wood.
+  "3.3":
+    file: images/3.3.webp
+    remarks: ["3.3"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a wooden beam with a square tenon, half inside the mortise of an oak post. A wood shaving lies below the joint.
+  "3.32":
+    file: images/3.32.webp
+    remarks: ["3.32", "3.321"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two identical iron rings on the wall of a boathouse. One ring is empty, and the other holds a bunch of old keys.
+  "3.33":
+    file: images/3.33.webp
+    remarks: ["3.33"]
+    words_from: 68%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of the corner of a wooden box. The square fingers of one side slide into the matching gaps of the other.
+  "3.4":
+    file: images/3.4.webp
+    remarks: ["3.4", "3.41"]
+    words_from: 70%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a pair of dividers that stands open on a chart of a lake with small islands. One point marks a place in the water, the other the shore.
+  "3.5":
+    file: images/3.5.webp
+    remarks: ["3.5"]
+    words_from: 64%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a small carved rowing boat on the open page of a handwritten book. A window behind it shows the lake and a jetty.
+  "4":
+    file: images/4.webp
+    remarks: ["4", "4.001"]
+    words_from: 68%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a reader at a window by the lake, seen over the shoulder, who writes a short line in an open notebook with a fountain pen.
+  "4.01":
+    file: images/4.01.webp
+    remarks: ["4.01"]
+    words_from: 74%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a gramophone with a flared horn and a record, next to a violin and its bow on a workbench by the lake.
+  "4.03":
+    file: images/4.03.webp
+    remarks: ["4.03", "4.031", "4.0311"]
+    words_from: 72%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two small rowing boats on open water, seen from above. A rope joins them bow to stern, and thin lines lead away from the first boat.
+  "4.063":
+    file: images/4.063.webp
+    remarks: ["4.063", "4.064"]
+    words_from: 62%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a small black spot of ink on a sheet of paper. An old glass dropper lies above it and casts a long shadow.
+  "4.112":
+    file: images/4.112.webp
+    remarks: ["4.112", "4.1121"]
+    words_from: 75%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a hand that wipes one pane of a misted window with a cloth. Through the clear part, a jetty on the lake shows sharply.
+  "4.12":
+    file: images/4.12.webp
+    remarks: ["4.12"]
+    words_from: 68%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of the inside of a steep triangular roof with a window on the lake. The light on the floor has the same triangular shape.
+  "4.2":
+    file: images/4.2.webp
+    remarks: ["4.2", "4.21", "4.211"]
+    words_from: 60%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two reeds that lean across each other in shallow water. Their reflections cross in the same way.
+  "4.3":
+    file: images/4.3.webp
+    remarks: ["4.3"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a boathouse with four pairs of shutters in a row. The first pair is closed, the second and the third have one shutter open, and the fourth is open.
+  "4.4":
+    file: images/4.4.webp
+    remarks: ["4.4", "4.41"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a boathouse with an open door on a snowy shore. A trail of footprints ends at the threshold, and a boat stands inside.
+  "4.46":
+    file: images/4.46.webp
+    remarks: ["4.46"]
+    words_from: 72%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a garden wall by the lake, with an open wooden gate next to an arch that is filled with bricks.
+  "4.5":
+    file: images/4.5.webp
+    remarks: ["4.5"]
+    words_from: 72%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of an old wooden screw press in a workshop by the lake. An empty sheet of paper lies flat under the raised plate.
+  "5":
+    file: images/5.webp
+    remarks: ["5"]
+    words_from: 68%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two oil lamps on a workbench by the lake at dusk. The light of one lamp meets the light of the other on the boards.
+  "5.13":
+    file: images/5.13.webp
+    remarks: ["5.13"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a set of wooden templates for boatbuilding, each one nested inside the next larger one, against a wall in side light.
+  "5.15":
+    file: images/5.15.webp
+    remarks: ["5.15"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two dice next to a tipped leather cup on the boards of a snowy jetty.
+  "5.154":
+    file: images/5.154.webp
+    remarks: ["5.154"]
+    words_from: 76%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a clay urn full of black and white balls on a table by the lake. An open hand above it holds one white ball.
+  "5.2":
+    file: images/5.2.webp
+    remarks: ["5.2"]
+    words_from: 75%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a hand plane on a long board by the lake. One curled shaving rises from it, and parallel tracks run along the wood.
+  "5.253":
+    file: images/5.253.webp
+    remarks: ["5.253", "5.254"]
+    words_from: 78%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of two mirrors that face each other beside a window. Their frames repeat in the glass, smaller and smaller.
+  "5.3":
+    file: images/5.3.webp
+    remarks: ["5.3"]
+    words_from: 76%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a workbench under a lamp, with a photographic negative of a bare tree next to its print. Dark and light change places between the two.
+  "5.4":
+    file: images/5.4.webp
+    remarks: ["5.4", "5.41"]
+    words_from: 71%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a wooden stamp with a leaf on it, next to an ink pad and a sheet of paper with three prints of the same leaf.
+  "5.47":
+    file: images/5.47.webp
+    remarks: ["5.47", "5.471", "5.4711"]
+    words_from: 78%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of an empty type case with many compartments of different sizes on a sloping table by the lake. Bare branches cast shadows on it.
+  "5.5":
+    file: images/5.5.webp
+    remarks: ["5.5"]
+    words_from: 70%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a candle that has just gone out. A thin line of smoke rises from the wick in front of a dark wooden wall.
+  "5.52":
+    file: images/5.52.webp
+    remarks: ["5.52"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of seven rowing boats in a small bay, seen from above. They lie at different angles, and bare trees stand around the shore.
+  "5.53":
+    file: images/5.53.webp
+    remarks: ["5.53"]
+    words_from: 67%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a rowing boat that touches its own reflection on still water, tied to a mooring post.
+  "5.5423":
+    file: images/5.5423.webp
+    remarks: ["5.5423"]
+    words_from: 71%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of an open wire cube with twelve equal edges. It hangs level on four threads in front of a window on the lake.
+  "5.55":
+    file: images/5.55.webp
+    remarks: ["5.55", "5.551"]
+    words_from: 75%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a fishing net on a snowy jetty. It hangs over the edge and disappears into dark water.
+  "5.6":
+    file: images/5.6.webp
+    remarks: ["5.6"]
+    words_from: 73%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a view through the open doors of a dark boathouse. The lake and the pale sky run into each other.
+  "5.633":
+    file: images/5.633.webp
+    remarks: ["5.633"]
+    words_from: 66%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a reader's own view down at two hands with an open, empty book, a pair of shoes and the boards of a jetty.
+  "6":
+    file: images/6.webp
+    remarks: ["6"]
+    words_from: 70%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a strip of paper on a desk by a window. It is folded into a row of equal folds and ends in a long flat piece.
+  "6.1":
+    file: images/6.1.webp
+    remarks: ["6.1", "6.11"]
+    words_from: 78%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a round embroidery hoop with plain, tightly stretched linen, in front of a window on the lake.
+  "6.12":
+    file: images/6.12.webp
+    remarks: ["6.12", "6.1201"]
+    words_from: 74%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a half-built rowing boat in a workshop. Its bare ribs show the shape of the hull.
+  "6.13":
+    file: images/6.13.webp
+    remarks: ["6.13"]
+    words_from: 80%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a steep triangular house behind the snowy shore of a lake, with its full reflection in the still water below.
+  "6.2":
+    file: images/6.2.webp
+    remarks: ["6.2", "6.21"]
+    words_from: 72%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a brass balance, level on a workbench by the lake. One large weight stands on the left pan and two smaller ones on the right.
+  "6.3":
+    file: images/6.3.webp
+    remarks: ["6.3"]
+    words_from: 76%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a wooden post with measuring marks in the rippled water near a snowy shore. A float is tied to it.
+  "6.341":
+    file: images/6.341.webp
+    remarks: ["6.341", "6.342"]
+    words_from: 74%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a wooden frame with a square net of threads over a sheet of paper with irregular ink spots, seen from above on a snowy shore.
+  "6.36311":
+    file: images/6.36311.webp
+    remarks: ["6.36311", "6.37"]
+    words_from: 62%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a lake between dark hills before sunrise. A thin strip of light lies under long clouds.
+  "6.4":
+    file: images/6.4.webp
+    remarks: ["6.4"]
+    words_from: 74%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a gold ring and an iron washer, next to each other on a rough wooden board in a beam of light.
+  "6.43":
+    file: images/6.43.webp
+    remarks: ["6.43", "6.431", "6.4311"]
+    words_from: 77%
+    continued: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of an open window on the lake at a low sun. An empty chair stands in front of it and casts a long shadow across the floor.
+  "6.44":
+    file: images/6.44.webp
+    remarks: ["6.44", "6.45"]
+    words_from: 64%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a small island with one triangular house and bare trees, and its whole reflection, alone on a calm lake.
+  "6.5":
+    file: images/6.5.webp
+    remarks: ["6.5"]
+    words_from: 71%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a long wooden bench on the shore, with an open book face down on it. Mist lies on the lake.
+  "6.522":
+    file: images/6.522.webp
+    remarks: ["6.522"]
+    words_from: 68%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a reading room with an empty armchair by a large window. Light from a small side window shows the dust in the air.
+  "6.54":
+    file: images/6.54.webp
+    remarks: ["6.54"]
+    words_from: 70%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of a view down from the edge of a high wooden floor. A ladder lies flat on the grass far below, and a faint path leads away to the lake.
+  "7":
+    file: images/7.webp
+    remarks: ["7"]
+    words_from: 62%
+    width: 1122
+    height: 1402
+    alt: Pencil drawing of almost empty paper. A few faint branches hang down in the upper left corner, and three thin strokes mark still water.
 ---
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Tiro+Devanagari+Hindi&amp;display=swap">
