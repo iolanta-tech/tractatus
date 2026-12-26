@@ -1,5 +1,6 @@
 """Render the English translation from the local sparqld graph."""
 
+from collections import defaultdict
 from datetime import date as date_type
 from html import escape
 from itertools import count
@@ -12,8 +13,8 @@ import yaml
 from jinja2 import Template
 from mkdocs.structure.toc import get_toc
 
-from reader_editions import parallel_editions
-from concordance import Concordance, hierarchy
+from tractatus.concordance import Concordance
+from tractatus.reader_editions import parallel_editions
 
 
 _ADR_STATUS = {
@@ -58,8 +59,19 @@ def _adr_metadata(date, status, prerequisite=None):
     return f'!!! {_ADR_STATUS_ADMONITION.get(key, "note")} "{" · ".join(parts)}"\n'
 
 
+def _children(numbers):
+    """Group remark numbers by their closest existing parent."""
+    children = defaultdict(list)
+    for number in numbers:
+        parent = number[:-1].rstrip(".")
+        while parent and parent not in numbers:
+            parent = parent[:-1].rstrip(".")
+        children[parent].append(number)
+    return children
+
+
 def _reading_toc(labels):
-    _, children = hierarchy(labels)
+    children = _children(labels)
     roots = children[""]
 
     def token(number, level):
@@ -82,12 +94,6 @@ def _remark_level(number, numbers):
         if number in numbers:
             level += 1
     return level
-
-
-def on_page_content(html, *, page, **kwargs):
-    if hasattr(page, "reading_toc"):
-        page.toc = page.reading_toc
-    return html
 
 
 class PassageHTML(HTMLParser):
