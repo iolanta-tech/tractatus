@@ -11,6 +11,31 @@ it slowly and returns to the same remarks. The reader wants to:
 Do not assume the reader will clone the repository or use its development
 tools.
 
+## Use cases
+
+Check each change to the reading page against these cases. In each case, the
+reader keeps the place in the book and needs no knowledge of German.
+
+1. **Follow a word.** The reader is at 2.06 and sees “reality”. From the word
+   itself, the reader gets every remark with *Wirklichkeit*, the German term
+   behind it. 2.06 stays in view, among the results.
+2. **Return.** After reading other results, the reader goes back to 2.06 in the
+   full text, at the same position on the screen.
+3. **Move to a related word.** Among the remarks with *Wirklichkeit*, the reader
+   sees “states of affairs” and follows that term instead. The previous
+   results are one step back.
+4. **Read a result in context.** The reader finds a remark among the results
+   and opens the full text at that remark.
+5. **Read an edition without a word index.** The reader compares it with an
+   indexed edition and follows a term from there. Both editions show the same
+   remarks.
+6. **Compare the wording.** The reader sees how two editions put the same
+   remark, side by side, with the followed term marked in each indexed edition.
+7. **Quote.** The reader selects and copies words of the text. Selection never
+   changes what the page shows.
+8. **Cite and share.** The reader copies a link that opens the same remark,
+   editions, and term.
+
 ## No commentary
 
 The site presents the text and does not interpret it. Add no commentary,
