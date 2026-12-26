@@ -73,7 +73,8 @@
     [slug, Object.fromEntries(Object.entries(words).map(([edition, entry]) => [edition, termPattern(entry)]))]));
 
   // A word leads to a term only where the German remark has the term, so the
-  // remark that the reader comes from is always among the results.
+  // remark that the reader comes from is always among the results. The longest
+  // term wins: "pictorial form" leads to its own remarks, not to those of "form".
   function termAt({ target, clientX: x, clientY: y }) {
     const passage = target.closest?.(".passage");
     if (!passage || target.closest("a, math")) return null;
@@ -82,16 +83,17 @@
     else node = document.caretRangeFromPoint?.(x, y)?.startContainer;
     if (node?.nodeType !== Node.TEXT_NODE || !passage.contains(node)) return null;
     const remark = passage.closest("[data-remark]");
+    let found = null;
     for (const [slug, { numbers }] of Object.entries(terms)) {
       const pattern = patterns[slug][passage.dataset.edition];
-      if (slug === active || !pattern || !numbers.includes(remark.id)) continue;
+      if (!pattern || !numbers.includes(remark.id)) continue;
       for (const range of termRanges(node, pattern)) {
         const inside = Array.from(range.getClientRects()).some(box =>
           x >= box.left && x <= box.right && y >= box.top && y <= box.bottom);
-        if (inside) return { slug, remark, range };
+        if (inside && !(found?.range.toString().length >= range.toString().length)) found = { slug, remark, range };
       }
     }
-    return null;
+    return found?.slug === active ? null : found;
   }
 
   function markUnderPointer(range) {
