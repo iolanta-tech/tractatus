@@ -44,6 +44,11 @@ terms:
     german: [Form, Formen]
     pears: [form, forms]
     ogden: [form, forms]
+  - $id: term:Form-der-Abbildung
+    $type: Term
+    german: Form der Abbildung
+    pears: pictorial form
+    ogden: form of representation
   - $id: term:Bild
     $type: Term
     german: [Bild, Bilde, Bilder, Bildes]
