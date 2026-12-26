@@ -190,3 +190,85 @@ presentation:
       (O “traço de juízo” “[math]\vdash[/math]”, introduzido por Frege, do ponto de vista lógico carece inteiramente de denotação; indica em Frege (e Russell) que tais autores tomam como verdadeiras as proposições assim designadas. “[math]\vdash[/math]” pertence tão pouco à construção da proposição como, por exemplo, a numeração das proposições. Uma proposição não pode, de forma alguma, assertar de si mesma que é verdadeira.) Se as séries de possibilidades de verdade forem fixadas de vez no esquema, por meio de uma regra de combinação, a última coluna por si só já exprime as condições de verdade. Ao escrevermos esta coluna como série, o signo proposicional será o seguinte: “[math](VV-V)(p, q)[/math]”, ou de modo mais nítido “[math](VVFV)(p, q)[/math]”. (O número de posições no interior dos parênteses da esquerda está determinado pelo número de têrmos dos da direita.)
     source: sparqld:sources/wittgenstein-project-portuguese.pdf
     schema:pageStart: 53
+  - $id: urn:tractatus:edition:spanish:es:5.101
+    format: text/markdown
+    introduction: |-
+      Las funciones de verdad de cada número de proposiciones elementales pueden ser escritas en un esquema del siguiente tipo:
+
+      ```text
+      $(VVVV)(p, q)$ | Tautología | (Si $p$, entonces $p$; y si $q$, entonces $q$). ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | en palabras | No ambos $p$ y $q$ ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | ” ” | Si $q$, entonces $p$ ($q \supset p$)
+      $(VVFV)(p, q)$ | ” ” | Si $p$, entonces $q$ ($p \supset q$)
+      $(VVVF)(p, q)$ | ” ” | $p$ o $q$ ($p \lor q$)
+      $(FFVV)(p, q)$ | ” ” | No $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | ” ” | No $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | ” ” | $p$ o $q$, pero no ambos. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | ” ” | Si $p$, entonces $q$; y si $q$, entonces $p$ ($p \equiv q$)
+      $(VFVF)(p, q)$ | ” ” | $p$
+      $(VVFF)(p, q)$ | ” ” | $q$
+      $(FFFV)(p, q)$ | ” ” | Ni $p$ ni $q$ ($\mathord{\thicksim}{p} \mathbin{.} \mathord{\thicksim}{q}$) o ($p \mathbin{|} q$)
+      $(FFVF)(p, q)$ | ” ” | $p$ y no $q$ ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | ” ” | $q$ y no $p$ ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | ” ” | $q$ y $p$ ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | Contradicción | ($p$ y no $p$; y $q$ y no $q$) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      A aquellas posibilidades de verdad de sus argumentos de verdad, las cuales confirman la proposición, quiero llamarlas sus *razones de verdad* [*Wahrheitsgründe*].
+    source: sparqld:sources/wittgenstein-project-spanish.pdf
+    schema:pageStart: 62
+  - $id: urn:tractatus:edition:italian:it:5.101
+    format: text/markdown
+    introduction: |-
+      Le funzioni di verità di un qualunque numero di proposizioni elementari possono essere inserite in uno schema fatto nel modo seguente:
+
+      ```text
+      $(VVVV)(p, q)$ | tautologia | (Se $p$, allora $p$; e se $q$, allora $q$.) ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | a parole: | Non sia $p$ che $q$. ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | » » | Se $q$, allora $p$. ($q \supset p$)
+      $(VVFV)(p, q)$ | » » | Se $p$, allora $q$. ($p \supset q$)
+      $(VVVF)(p, q)$ | » » | $p$ o $q$. ($p \lor q$)
+      $(FFVV)(p, q)$ | » » | Non $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | » » | Non $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | » » | $p$ o $q$, ma non sia $p$ che $q$. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | » » | Se $p$, allora $q$; e se $q$, allora $p$. ($p \equiv q$)
+      $(VFVF)(p, q)$ | » » | $p$
+      $(VVFF)(p, q)$ | » » | $q$
+      $(FFFV)(p, q)$ | » » | Né $p$ né $q$. ($\mathord{\thicksim}{p} \mathbin{.} \mathord{\thicksim}{q}$) o ($p \mathbin{|} q$)
+      $(FFVF)(p, q)$ | » » | $p$ e non $q$. ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | » » | $q$ e non $p$. ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | » » | $q$ e $p$. ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | contraddizione | ($p$ e non $p$; e $q$ e non $q$.) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      Chiamo *fondamenti di verità* di una proposizione quelle possibilità di verità degli argomenti di verità della proposizione che la rendono vera.
+    source: sparqld:sources/wittgenstein-project-italian.pdf
+    schema:pageStart: 60
+  - $id: urn:tractatus:edition:portuguese:pt:5.101
+    format: text/markdown
+    introduction: |-
+      As funções de verdade de todos os números de proposições elementares inscrevem-se no seguinte esquema:
+
+      ```text
+      $(VVVV)(p, q)$ | Tautologia | (Se $p$, então $p$; e se $g$, então $q$.) ($p \supset p \mathbin{.} q \supset q$)
+      $(FVVV)(p, q)$ | em palavras: | Não ambos $p$ e $q$. ($\mathord{\thicksim}{(p \mathbin{.} q)}$)
+      $(VFVV)(p, q)$ | em palavras: | Se $q$, então $p$. ($q \supset p$)
+      $(VVFV)(p, q)$ | em palavras: | Se $p$, então $q$. ($p \supset q$)
+      $(VVVF)(p, q)$ | em palavras: | $p$ ou $q$ ($p \lor q$)
+      $(FFVV)(p, q)$ | em palavras: | Não $q$. $\mathord{\thicksim}{q}$
+      $(FVFV)(p, q)$ | em palavras: | Não $p$. $\mathord{\thicksim}{p}$
+      $(FVVF)(p, q)$ | em palavras: | $p$ ou $q$ mas não ambos. ($p \mathbin{.} \mathord{\thicksim}{q} : \lor : q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFV)(p, q)$ | em palavras: | Se $p$, então $q$; e se $q$, então $p$. ($p \equiv q$)
+      $(VFVF)(p, q)$ | em palavras: | $p$
+      $(VVFF)(p, q)$ | em palavras: | $q$
+      $(FFFV)(p, q)$ | em palavras: | $q$)
+      $(FFVF)(p, q)$ | em palavras: | $p$ e não $q$. ($p \mathbin{.} \mathord{\thicksim}{q}$)
+      $(FVFF)(p, q)$ | em palavras: | $q$ e não $p$. ($q \mathbin{.} \mathord{\thicksim}{p}$)
+      $(VFFF)(p, q)$ | em palavras: | $q$ e $p$ ($q \mathbin{.} p$)
+      $(FFFF)(p, q)$ | Contradição | ($p$ e não $p$; e $q$ e não $g$.) ($p \mathbin{.} \mathord{\thicksim}{p} \mathbin{.} q \mathbin{.} \mathord{\thicksim}{q}$)
+      ```
+
+      A essas possibilidades de verdade de seus argumentos de verdade, que confirmam as proposições, chamo de seus *fundamentos de verdade*.
+    issue: The source prints “g” for “q” twice, and only “q)” in row (FFFV).
+    source: sparqld:sources/wittgenstein-project-portuguese.pdf
+    schema:pageStart: 59
