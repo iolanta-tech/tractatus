@@ -383,10 +383,10 @@ class ReadingPageTest(unittest.TestCase):
                 plate.scroll_into_view_if_needed()
                 expect(plate).to_be_visible()
                 expect(plate).to_have_js_property("naturalWidth", 1122)
-                expect(self.page.locator("img.plate")).to_have_count(2)
+                expect(self.page.locator("img.plate")).to_have_count(5)
                 expect(self.page.locator("article h1")).to_have_text("Tractatus Logico-Philosophicus")
                 illustrator = self.page.locator(".illustrator")
-                expect(illustrator).to_have_text("Illustrated by ChatGPT 6.3 with Anatoly Scherbakov")
+                expect(illustrator).to_have_text("Illustrated by Anatoly Scherbakov with ChatGPT 6.3")
                 expect(illustrator.get_by_role("link", name="Anatoly Scherbakov")).to_have_attribute("href", "https://yeti.sh/")
                 expect(illustrator.locator("svg")).to_be_visible()
                 self.assertLessEqual(
@@ -424,8 +424,11 @@ class ReadingPageTest(unittest.TestCase):
         self.assertGreater(words["y"], sheet["y"] + 0.75 * sheet["height"])
         self.assertLess(words["y"] + words["height"], sheet["y"] + sheet["height"])
         size = "item => parseFloat(getComputedStyle(item).fontSize)"
-        words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "1.2")]
-        self.assertGreater(words[0], 1.5 * words[1])
+        for width, height in ((1440, 900), (720, 450), (812, 375), (375, 812), (320, 640)):
+            with self.subTest(width=width, height=height):
+                self.page.set_viewport_size({"width": width, "height": height})
+                words = [self.remark(number).locator(".passage:visible").evaluate(size) for number in ("1", "3")]
+                self.assertGreater(words[0], 1.1 * words[1])
 
     def test_the_opening_plate_looks_the_same_on_screen_and_in_print(self):
         self.open(f"illustrated/?edition={ENGLISH}")
@@ -446,12 +449,14 @@ class ReadingPageTest(unittest.TestCase):
                 # Without this, a printer leaves out the background of the number.
                 expect(opener.locator(".remark-number")).to_have_css("print-color-adjust", "exact")
 
-    def test_four_remarks_stand_on_the_empty_half_of_the_pond_in_each_edition(self):
+    def test_the_remarks_of_a_sheet_stand_on_its_calm_part_in_each_edition(self):
         self.open("illustrated/")
-        sheet = self.page.locator(".sheet")
+        sheets = self.page.locator(".sheet")
         self.assertEqual(
-            sheet.locator(".remark").evaluate_all("remarks => remarks.map(remark => remark.id)"),
-            ["1.1", "1.11", "1.12", "1.13"],
+            sheets.evaluate_all(
+                "sheets => sheets.map(sheet => [...sheet.querySelectorAll('.remark')].map(remark => remark.id))"
+            ),
+            [["1.1", "1.11", "1.12", "1.13"], ["1.2", "1.21"], ["2", "2.01"], ["2.011"]],
         )
         choice = self.page.locator("#reading-edition")
         editions = choice.locator("option").evaluate_all("options => options.map(option => option.value)")
@@ -459,16 +464,54 @@ class ReadingPageTest(unittest.TestCase):
             self.page.emulate_media(media="screen")
             choice.select_option(edition)
             for media, width in (("screen", 1440), ("screen", 375), ("print", 1440)):
-                with self.subTest(edition=edition, media=media, width=width):
-                    self.page.emulate_media(media=media)
-                    self.page.set_viewport_size({"width": width, "height": 812})
-                    page, plate, first, last = sheet.evaluate("""sheet => [
-                        sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
-                        [...sheet.querySelectorAll(".remark")].at(-1),
-                    ].map(part => part.getBoundingClientRect().toJSON())""")
-                    self.assertAlmostEqual(plate["width"], page["width"], delta=1)
-                    self.assertGreater(first["top"], plate["top"] + 0.54 * plate["height"])
-                    self.assertLess(last["bottom"], page["bottom"])
+                self.page.emulate_media(media=media)
+                self.page.set_viewport_size({"width": width, "height": 812})
+                for sheet, calm in zip(sheets.all(), (0.55, 0.82, 0.81, 0.84), strict=True):
+                    with self.subTest(edition=edition, media=media, width=width, calm=calm):
+                        page, plate, first, last = sheet.evaluate("""sheet => [
+                            sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
+                            [...sheet.querySelectorAll(".remark")].at(-1),
+                        ].map(part => part.getBoundingClientRect().toJSON())""")
+                        self.assertAlmostEqual(plate["width"], page["width"], delta=1)
+                        self.assertAlmostEqual(first["top"], plate["top"] + calm * plate["height"], delta=2)
+                        self.assertLess(last["bottom"], page["bottom"])
+
+    def test_remarks_look_the_same_on_a_plate_and_on_a_plain_page(self):
+        self.open(f"illustrated/?edition={ENGLISH}")
+        look = """remark => [".remark-number", ".passage:not([hidden])"].map(part => {
+            const style = getComputedStyle(remark.querySelector(part));
+            return ["fontFamily", "fontSize", "fontWeight", "lineHeight", "color", "backgroundColor", "textAlign", "hyphens"]
+                .map(name => style[name]);
+        })"""
+        for media in ("screen", "print"):
+            with self.subTest(media=media):
+                self.page.emulate_media(media=media)
+                plate, plain, main = (self.remark(number).evaluate(look) for number in ("1.1", "2.012", "3"))
+                self.assertEqual(plate, plain)
+                self.assertEqual(plate, main)
+
+    def test_a_number_stays_readable_under_the_pointer(self):
+        self.open("illustrated/")
+        for number in ("1", "1.1", "2.012"):
+            with self.subTest(number=number):
+                badge = self.remark(number).locator(".remark-number")
+                badge.hover()
+                self.settle()
+                expect(badge).to_have_css("color", "rgb(252, 244, 230)")
+
+    def test_each_page_has_the_paper_color_of_the_pictures(self):
+        paper = "rgb(252, 244, 230)"
+        self.open("illustrated/")
+        for media in ("screen", "print"):
+            with self.subTest(media=media):
+                self.page.emulate_media(media=media)
+                expect(self.page.locator("body")).to_have_css("background-color", paper)
+                expect(self.page.locator(".sheet").first).to_have_css("background-color", paper)
+        margins = self.page.evaluate("""() => [...document.styleSheets]
+            .filter(sheet => sheet.href?.includes("book.css"))
+            .flatMap(sheet => [...sheet.cssRules])
+            .find(rule => rule instanceof CSSPageRule && !rule.selectorText).style.backgroundColor""")
+        self.assertEqual(margins, paper)
 
     def test_the_button_prints_the_book(self):
         self.open("illustrated/")
@@ -479,6 +522,22 @@ class ReadingPageTest(unittest.TestCase):
         self.page.wait_for_function("window.prints === 1")
         self.page.emulate_media(media="print")
         expect(button).to_be_hidden()
+
+    def test_the_table_of_truth_functions_fits_on_one_printed_page(self):
+        self.open("illustrated/")
+        choice = self.page.locator("#reading-edition")
+        editions = choice.locator("option").evaluate_all("options => options.map(option => option.value)")
+        tables = 0
+        for edition in editions:
+            self.page.emulate_media(media="screen")
+            choice.select_option(edition)
+            self.page.emulate_media(media="print")
+            self.page.evaluate("document.body.style.width = '140mm'")
+            for table in self.remark("5.101").locator(".passage:visible table").all():
+                with self.subTest(edition=edition):
+                    tables += 1
+                    self.assertLess(table.bounding_box()["height"], 196 / 25.4 * 96)
+        self.assertGreater(tables, 4)
 
     def test_the_credits_of_each_edition_fit_on_the_printed_title_page(self):
         # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
@@ -519,7 +578,9 @@ class ReadingPageTest(unittest.TestCase):
         self.open_illustrated()
         header = self.page.locator(".md-header")
         expect(header.get_by_label("Compare with", exact=True)).to_have_count(0)
-        self.center("2.06")
+        # The page holds the first remark under the header in place.
+        self.remark("2.06").evaluate("remark => remark.scrollIntoView({block: 'start'})")
+        self.settle()
         top = self.top("2.06")
         header.get_by_label("Reading edition", exact=True).select_option("german")
         self.settle()
