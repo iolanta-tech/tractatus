@@ -11,3 +11,4 @@ hide:
 - [Choose a term to follow by clicking it in the text](choose-term-to-follow.md)
 - [Read the book without links to the typescripts](link-remarks-to-typescripts.md)
 - [Read and compare the Tractatus with our own site](compare-existing-sites.md)
+- [Take the text from published editions only](use-published-editions.md)

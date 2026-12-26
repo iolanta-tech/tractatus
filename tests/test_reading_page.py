@@ -392,7 +392,7 @@ class ReadingPageTest(unittest.TestCase):
                     self.assertNotRegex(link, r"\.(txt|tex|js)$")
 
     def test_the_sources_page_lists_every_saved_file(self):
-        self.open("project/sources/")
+        self.open("project/decisions/use-published-editions/")
         sources = Path(__file__).resolve().parents[1] / "docs" / "sources"
         links = self.page.locator("article td:first-child a")
         names = sorted(links.all_text_contents())
