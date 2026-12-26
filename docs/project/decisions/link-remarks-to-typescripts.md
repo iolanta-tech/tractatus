@@ -19,21 +19,21 @@ A reader who studies a remark may want to see it in Wittgenstein’s own typescr
 
 The Wittgenstein Archives at the University of Bergen publish the [Wittgenstein ontology](https://wab.uib.no/wab_facets.page) (an [83 MB file](https://wab.uib.no/cost-a32_philospace/wittgenstein.owl), [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)), a work in progress since 2007. It says which typescript passage each numbered remark comes from. Each passage has a web page with a transcription and a page with a facsimile, for example the [transcription](https://wab.uib.no/nachlass/bemerkung/Ts-202%2C3r%5B16%5D_linear.html) and the [facsimile](http://wittgensteinsource.org/Ts-202%2C3r_f) for 2.06.
 
-The ontology covers 525 of the site’s 526 remarks; only 4.0141 has no entry. We compared 17 linked transcriptions (5 from Ts-202, 8 from Ts-203, 4 from Ts-204) with the site’s German text. All 17 opened and were for the right remark number. The wording was the same or nearly so. Formulas can differ: in 5.5321, the Ts-202 transcription lacks part of a formula that the site’s German text has.
+The ontology covers 525 of the site’s 526 remarks; only 4.0141 has no entry. The typescripts number some remarks differently from the book. For example, 2.131 is 2.132 in Ts-203. We compared the text of every transcription with the site’s German text & found 19 passages whose number in the ontology does not lead to the right remark. For the other passages, the wording is usually the same or nearly so. Formulas can differ: in 5.5321, the Ts-202 transcription lacks part of a formula that the site’s German text has.
 
 ## :material-arrow-decision-outline: Options
 
 ### The three typescripts
 
-A remark links to its passage in each typescript that has it: Ts-202 (523 remarks), Ts-203 (507) and Ts-204 (520).
+A remark links to its passage in each typescript that has it: Ts-202 (525 remarks), Ts-203 (511) and Ts-204 (524).
 
 - :material-plus: It shows a remark in each typescript that Bergen lists.
 - :material-plus: It covers 525 of 526 remarks.
-- :material-minus: It adds up to three links to each remark.
+- :material-minus: A remark has links to up to three typescripts, which adds several links to it.
 
 ### One typescript, Ts-202
 
-- :material-plus: It adds one link to each remark, with the highest coverage of any single typescript (523).
+- :material-plus: It adds one link to each remark, with the highest coverage of any single typescript (525).
 - :material-minus: It hides the differences between typescripts.
 
 ### The typescripts & the Prototractatus manuscript
@@ -57,6 +57,9 @@ Link to the three typescripts. A reader can then compare them, and the data alre
 ## :material-arrow-right-bold-outline: Consequences
 
 - The site links to Bergen and copies no transcription or facsimile.
+- Each link opens the transcription of the passage, so the reader can compare its wording with the German edition at once. The facsimile has no link.
+- Where the numbers differ, a link follows the text, not the number. The linked page then shows another number than the site.
+- One passage of Ts-204, numbered 6.011, has no remark in the book & no link.
 - The repository keeps an extract of the links only, not the whole ontology.
 - The site credits the Wittgenstein Archives. The extract records CC BY-NC 4.0 and may not be used commercially.
 - 4.0141 has no link.
