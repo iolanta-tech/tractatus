@@ -113,6 +113,29 @@ class ReadingPageTest(unittest.TestCase):
         self.assertNotIn("5.64", shown)
         self.assert_place("2.06", top)
 
+    def test_longest_term_under_the_pointer_wins(self):
+        self.open(f"?edition={ENGLISH}")
+        self.center("2.172")
+        self.follow("2.172", "form")
+        expect(self.label).to_have_text("Form der Abbildung (7)")
+        self.assertEqual(self.shown(), ["2.15", "2.151", "2.17", "2.172", "2.181", "2.2", "2.22"])
+        entries = self.page.evaluate("history.length")
+        self.page.mouse.click(*self.word("2.172", "form"))
+        self.settle()
+        expect(self.label).to_have_text("Form der Abbildung (7)")
+        self.assertEqual(self.page.evaluate("history.length"), entries)
+
+    def test_phrase_leads_to_its_term_only_where_the_german_has_it(self):
+        self.open("?edition=ogden-ramsey")
+        self.center("2.174")
+        self.follow("2.174", "form", "ogden-ramsey")
+        expect(self.label).to_have_text("Form (77)")
+        marked = self.remark("2.172").evaluate("""remark => Array.from(CSS.highlights.get("term"))
+            .filter(range => remark.contains(range.startContainer)).map(String)""")
+        self.assertEqual(marked, ["form"])
+        self.follow("2.172", "representation", "ogden-ramsey")
+        expect(self.label).to_have_text("Form der Abbildung (7)")
+
     def test_back_and_forward_restore_the_term_and_position(self):
         self.open(f"?edition={ENGLISH}")
         self.center("2.06")
