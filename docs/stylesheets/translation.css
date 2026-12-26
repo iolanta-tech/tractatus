@@ -40,6 +40,11 @@
 .remark .centered, .remark .centeredsqueeze { text-align: center; }
 .remark table { margin: 1em auto; border-collapse: collapse; }
 .remark td, .remark th { padding: 0.15em 0.5em; }
+.passage .md-typeset__scrollwrap { margin-inline: 0; }
+.passage .md-typeset__table { padding-inline: 0; }
+.md-typeset .passage table:not([class]) td { padding: .4em .5em; }
+/* Markdown tables require a header row; these tables have no headers. */
+.passage tr:not(:has(td, th:not(:empty))) { display: none; }
 
 .remark img { max-width: 100%; height: auto; }
 .remark .mathrel { padding: 0 0.25em; }
@@ -113,7 +118,7 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
   font-size: .6rem;
   line-height: .7rem;
 }
-.edition-field .md-icon { right: .3rem; top: .5rem; }
+.edition-field .md-icon { right: .3rem; top: .5rem; background: var(--md-default-bg-color); }
 .edition-field svg { width: 1rem; height: 1rem; }
 .edition-field select {
   appearance: none;
@@ -147,9 +152,14 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
   .reader-controls:not([hidden]) ~ .md-main .md-sidebar--secondary .md-sidebar__scrollwrap {
     max-height: calc(100vh - 7.75rem);
   }
+  /* Material marks an outline entry active once its remark is within the header
+     height plus 80% of this top margin. The margin covers the settings bar;
+     the negative margin keeps the page content in place. */
+  .reader-controls ~ .md-main { margin-top: -3rem; }
+  .reader-controls ~ .md-main > .md-main__inner { margin-top: 4.5rem; }
 }
 @media (min-width: 43.01em) {
-  .term-filter { margin-inline-end: 1.1rem; }
+  .term-filter { flex-basis: 17rem; margin-inline-end: 1.1rem; }
 }
 @supports (appearance: base-select) {
   .edition-field select, .edition-field select::picker(select) { appearance: base-select; }
@@ -222,6 +232,7 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
   display: grid;
   gap: .5rem 1rem;
 }
+.edition-metadata .md-icon svg { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; }
 .edition-metadata strong { color: var(--md-default-fg-color); }
 @media (min-width: 44.01em) {
   .comparing .edition-metadata {
@@ -242,4 +253,6 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 .passage math { font-family: math; }
 .passage[lang] { tab-size: 4; }
 .passage .transcription { white-space: pre; overflow-x: auto; }
-.passage math[display="block"] { overflow-x: auto; }
+.passage[data-edition="wikisource-spanish"] .transcription { white-space: pre-wrap; }
+/* Glyphs extend up to 2px past the MathML box; the padding holds them. */
+.passage math[display="block"] { overflow: auto hidden; padding-block: .15em; }
