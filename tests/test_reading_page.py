@@ -202,14 +202,14 @@ class ReadingPageTest(unittest.TestCase):
         self.assertEqual(len(self.shown()), 26)
         expect(self.remark("2.06").locator('.passage[data-edition="hindi"]')).to_be_visible()
 
-    def test_the_phone_settings_bar_does_not_cover_the_followed_word(self):
+    def test_the_phone_header_does_not_cover_the_followed_word(self):
         self.open(f"?edition={ENGLISH}#2.06", PHONE)
         self.settle()
         self.page.touchscreen.tap(*self.word("2.06", "reality"))
         expect(self.label).to_have_text("Wirklichkeit (26)")
         self.settle()
-        bar = self.page.locator(".reader-controls").bounding_box()
-        edge = bar["y"] + bar["height"]
+        header = self.page.locator(".md-header").bounding_box()
+        edge = header["y"] + header["height"]
         self.assertGreaterEqual(self.top("2.06"), edge)
         self.assertGreater(self.word("2.06", "reality")[1], edge)
 
@@ -235,8 +235,8 @@ class ReadingPageTest(unittest.TestCase):
         number.press("Enter")
         self.assertEqual(self.typescripts(), {"2.061": line})
         self.settle()
-        bar = self.page.locator(".reader-controls").bounding_box()
-        self.assertGreaterEqual(self.top("2.061"), bar["y"] + bar["height"])
+        header = self.page.locator(".md-header").bounding_box()
+        self.assertGreaterEqual(self.top("2.061"), header["y"] + header["height"])
         self.remark("4.0141").locator(".remark-number").click()
         self.assertEqual(self.typescripts(), {})
 
@@ -282,6 +282,49 @@ class ReadingPageTest(unittest.TestCase):
         self.remark("4.05").locator(".remark-number").click()
         self.settle()
         self.assertEqual(list(self.typescripts()), ["4.05"])
+
+    def test_the_header_has_the_edition_lists_on_the_reading_page_only(self):
+        for device in (DESKTOP, PHONE):
+            with self.subTest(width=device["viewport"]["width"]):
+                self.open("", device)
+                header = self.page.locator(".md-header")
+                expect(header.get_by_label("Reading edition", exact=True)).to_be_visible()
+                expect(header.get_by_label("Compare with", exact=True)).to_be_visible()
+                self.open("project/", device)
+                expect(self.page.locator(".md-header")).to_be_visible()
+                expect(self.page.locator(".edition-field")).to_have_count(0)
+                expect(self.page.locator(".md-header .md-logo")).to_be_visible()
+
+    def test_the_term_label_does_not_move_the_edition_lists(self):
+        self.open(f"?edition={ENGLISH}")
+        lists = self.page.locator(".edition-field")
+        before = [field.bounding_box() for field in lists.all()]
+        self.center("2.06")
+        self.follow("2.06", "reality")
+        self.assertEqual([field.bounding_box() for field in lists.all()], before)
+
+    def test_the_project_page_is_in_the_navigation(self):
+        self.open("")
+        self.page.locator(".md-header").get_by_role("link", name="Project").click()
+        expect(self.page).to_have_url(self.address + "project/")
+        menu = self.page.locator(".md-sidebar--primary")
+        expect(menu.get_by_role("link", name="Roadmap")).to_be_visible()
+        expect(menu.get_by_role("link", name="Decisions")).to_be_visible()
+
+    def test_the_phone_menu_opens_the_project_page(self):
+        self.open("", PHONE)
+        self.page.locator('.md-header label[for="__drawer"]').tap()
+        menu = self.page.locator(".md-sidebar--primary")
+        expect(menu.locator('.md-nav__link[for="__toc"]')).to_be_visible()
+        menu.get_by_role("link", name="Project").tap()
+        expect(self.page).to_have_url(self.address + "project/")
+
+    def test_the_phone_menu_omits_the_outline_while_a_term_is_followed(self):
+        self.open(f"?edition={ENGLISH}&term=wirklichkeit", PHONE)
+        self.page.locator('.md-header label[for="__drawer"]').tap()
+        menu = self.page.locator(".md-sidebar--primary")
+        expect(menu.get_by_role("link", name="Tractatus Logico-Philosophicus").last).to_be_visible()
+        expect(menu.locator('.md-nav__link[for="__toc"]')).to_be_hidden()
 
 
 if __name__ == "__main__":
