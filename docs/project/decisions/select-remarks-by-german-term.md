@@ -1,13 +1,13 @@
 ---
-title: Select remarks by …
-status: undecided
+title: Select remarks by the German term
+status: decided
 date: 2026-12-25
 author: Anatoly Scherbakov
 tags: [decision]
 hide: [toc]
 ---
 
-# Select remarks by …
+# Select remarks by the German term
 
 {{ adr_metadata(date, status) }}
 
@@ -33,12 +33,12 @@ The filter selects the remarks in which the reading edition has the word.
 - :material-minus: It mixes German terms, and the selection changes with the edition.
 - :material-minus: It needs a word index for each edition.
 
-## :material-thumb-up-outline: Recommendation
+## :material-check-circle-outline: Decision
 
-Select by the German term. The site currently works this way.
+Select by the German term.
 
 ## :material-arrow-right-bold-outline: Consequences
 
-- The menu shows the translator’s word beside the German term, for example “fact · Tatsache (36)”.
+- The label of the active term shows the German term, for example “Tatsache (36)”.
 - A selected remark has no highlight where the translator uses another word.
 - The index does not cover the Spanish, Italian, Portuguese and Hindi words, so those editions have no highlights.
