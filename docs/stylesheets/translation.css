@@ -139,6 +139,26 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
   outline: 2px solid var(--md-primary-fg-color);
   outline-offset: -2px;
 }
+#term-clear {
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+  height: 2rem;
+  padding: 0 .3rem 0 .6rem;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: .2rem;
+  background: #f6d382;
+  color: #252925;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+#term-clear[hidden] { display: none; }
+#term-clear .md-icon { height: 1rem; }
+#term-clear svg { width: 1rem; height: 1rem; }
+#term-clear:hover { border-color: currentColor; }
+#term-clear:focus-visible { outline: 2px solid var(--md-primary-fg-color); outline-offset: -2px; }
+#term-status { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 30em) {
   .reader-controls .md-grid { padding-inline: .3rem; gap: .25rem; font-size: .6rem; }
   .edition-field select { padding-inline: .3rem 1rem; }
@@ -157,9 +177,6 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
      the negative margin keeps the page content in place. */
   .reader-controls ~ .md-main { margin-top: -3rem; }
   .reader-controls ~ .md-main > .md-main__inner { margin-top: 4.5rem; }
-}
-@media (min-width: 43.01em) {
-  .term-filter { flex-basis: 17rem; margin-inline-end: 1.1rem; }
 }
 @supports (appearance: base-select) {
   .edition-field select, .edition-field select::picker(select) { appearance: base-select; }
@@ -215,14 +232,16 @@ table[data-adr-comparison] .not-selected { background: #fff8e1; }
 
 .md-typeset .remark[hidden], .filtered .md-sidebar--secondary { display: none; }
 ::highlight(term) { background-color: #f6d382; color: #252925; }
+::highlight(term-under-pointer) { text-decoration: underline; }
+.over-term .passage { cursor: pointer; }
 @media (max-width: 43em) {
   .reader-controls .md-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: .6rem;
   }
-  .reader-controls .edition-field:last-child { grid-column: 1 / -1; }
-  .md-typeset .remark { scroll-margin-top: 8.4rem; }
+  #term-clear { grid-column: 1 / -1; justify-content: space-between; }
+  .filtered .md-typeset .remark { scroll-margin-top: 8.4rem; }
 }
 
 .edition-metadata {
