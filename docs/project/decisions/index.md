@@ -12,3 +12,4 @@ hide:
 - [Read the book without links to the typescripts](link-remarks-to-typescripts.md)
 - [Read and compare the Tractatus with our own site](compare-existing-sites.md)
 - [Take the text from published editions only](use-published-editions.md)
+- [Let readers query the book with a coding agent](query-the-book.md)

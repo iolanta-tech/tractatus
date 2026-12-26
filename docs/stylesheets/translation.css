@@ -300,3 +300,19 @@ table[data-adr-comparison] a > .twemoji { pointer-events: none; }
 .passage[data-edition="wikisource-spanish"] .transcription { white-space: pre-wrap; }
 /* Glyphs extend up to 2px past the MathML box; the padding holds them. */
 .passage math[display="block"] { overflow: auto hidden; padding-block: .15em; }
+
+/* Recorded agent conversation. */
+.md-typeset .admonition.agent-user,
+.md-typeset .admonition.agent-claude {
+  border: .05rem solid var(--md-default-fg-color--lightest);
+  box-shadow: none;
+  font-size: inherit;
+}
+.md-typeset .admonition.agent-claude { border-inline-start: .2rem solid var(--md-primary-fg-color); }
+.md-typeset .agent-user > .admonition-title,
+.md-typeset .agent-claude > .admonition-title {
+  padding-inline-start: .6rem;
+  background: var(--md-default-fg-color--lightest);
+}
+.md-typeset .agent-user > .admonition-title::before,
+.md-typeset .agent-claude > .admonition-title::before { display: none; }

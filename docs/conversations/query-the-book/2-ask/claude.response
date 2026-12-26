@@ -1,0 +1,26 @@
+In the Ogden–Ramsey translation (the Gutenberg 1922 edition), two remarks say "reality" where the German has no "Wirklichkeit". In both, the German word is **"Realität"**.
+
+| Remark | German | Ogden–Ramsey |
+|---|---|---|
+| **5.5561** | "Die empirische **Realität** ist begrenzt durch die Gesamtheit der Gegenstände." … "Die Hierarchien sind, und müssen unabhängig von der **Realität** sein." | "Empirical **reality** is limited by the totality of objects." … "The hierarchies are and must be independent of **reality**." |
+| **5.64** | "… und es bleibt die ihm koordinierte **Realität**." | "… and there remains the **reality** co-ordinated with it." |
+
+This is the query I used:
+
+```sparql
+PREFIX t: <urn:tractatus:>
+PREFIX schema: <https://schema.org/>
+SELECT ?number ?de ?en WHERE {
+  GRAPH <sparqld:editions/gutenberg-1922/en.yamlld> {
+    ?p2 t:remark ?remark ; t:number ?number ; schema:text ?en .
+  }
+  GRAPH <sparqld:editions/gutenberg-1922/de.yamlld> {
+    ?p1 t:remark ?remark ; schema:text ?de .
+  }
+  FILTER(REGEX(REPLACE(STR(?en), "<[^>]+>", ""), "\\breality\\b", "i"))
+  FILTER(!CONTAINS(LCASE(STR(?de)), "wirklichkeit"))
+}
+ORDER BY ?number
+```
+
+The comparison is made remark by remark. A remark whose German has "Wirklichkeit" anywhere is left out, even if one of its "reality"s translated a different word. I also ran a second query for any remark with "Realität" in the German or "realities" in the English. It returned only 5.5561 and 5.64, so there is no such hidden case involving "Realität", and no plural form is missing.

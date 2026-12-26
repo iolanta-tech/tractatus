@@ -14,6 +14,7 @@ from jinja2 import Template
 from mkdocs.structure.toc import get_toc
 
 from tractatus.concordance import Concordance
+from tractatus.conversation import render_turn
 from tractatus.reader_editions import parallel_editions
 
 
@@ -195,6 +196,10 @@ def define_env(env):
     def source_files():
         catalog = Path(env.project_dir, "docs/sources/sources.yamlld")
         return yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
+
+    @env.macro
+    def agent_turn(conversation, turn):
+        return render_turn(Path(env.project_dir, "docs/conversations", conversation, turn))
 
     @env.macro
     def edition_metadata():

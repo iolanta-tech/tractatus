@@ -16,6 +16,7 @@ nav:
       - Roadmap: project/roadmap/index.md
       - Decisions: project/decisions/index.md
       - Sources: project/decisions/use-published-editions.md
+      - Reuse: project/reuse.md
 extra:
   status:
     decided: Decided
@@ -46,3 +47,4 @@ markdown_extensions:
 exclude_docs: |
   **/AGENTS.md
   /sources/iowa-map-bundle.js.txt
+  /conversations/
