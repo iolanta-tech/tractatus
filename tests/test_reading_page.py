@@ -485,6 +485,21 @@ class ReadingPageTest(unittest.TestCase):
                         self.assertAlmostEqual(first["top"], plate["top"] + calm * plate["height"], delta=2)
                         self.assertLess(last["bottom"], page["bottom"])
 
+    def test_a_long_remark_continues_from_its_plate_to_the_next_printed_page(self):
+        self.open(f"illustrated/?edition={ENGLISH}")
+        self.page.emulate_media(media="print")
+        continued = self.page.locator(".sheet.continued")
+        self.assertEqual(
+            continued.evaluate_all("sheets => sheets.map(sheet => sheet.querySelector('.remark').id)"),
+            [number for number, plate in PLATES.items() if plate.get("continued")],
+        )
+        for sheet in continued.all():
+            # Each page of the words has the margins of a plain page.
+            expect(sheet).to_have_css("box-decoration-break", "clone")
+            expect(sheet).to_have_css("overflow", "visible")
+            words, plate = (part.bounding_box() for part in (sheet, sheet.locator(".plate")))
+            self.assertGreater(words["height"], plate["height"])
+
     def test_remarks_look_the_same_on_a_plate_and_on_a_plain_page(self):
         self.open(f"illustrated/?edition={ENGLISH}")
         look = """remark => [".remark-number", ".passage:not([hidden])"].map(part => {
