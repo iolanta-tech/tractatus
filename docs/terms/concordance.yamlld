@@ -69,3 +69,8 @@ terms:
     german: [Sinn, Sinne, Sinnes]
     pears: [sense, senses]
     ogden: [sense, senses]
+  - $id: term:Satzzeichen
+    $type: Term
+    german: [Satzzeichen, Satzzeichens]
+    pears: propositional sign
+    ogden: [propositional sign, sign of a proposition]
