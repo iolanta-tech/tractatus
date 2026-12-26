@@ -1,13 +1,13 @@
 ---
-title: Link each remark to …
-status: undecided
+title: Link each remark to the three typescripts
+status: decided
 date: 2026-12-26
 author: Anatoly Scherbakov
 tags: [decision]
 hide: [toc]
 ---
 
-# Link each remark to …
+# Link each remark to the three typescripts
 
 {{ adr_metadata(date, status) }}
 
@@ -50,7 +50,7 @@ The site currently works this way.
 - :material-plus: There is nothing to maintain.
 - :material-minus: The reader must search the Bergen site for a remark.
 
-## :material-thumb-up-outline: Recommendation
+## :material-check-circle-outline: Decision
 
 Link to the three typescripts. A reader can then compare them, and the data already exists for all three.
 
