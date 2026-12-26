@@ -1,6 +1,7 @@
 /* Ink & Paper */
 :root {
   --md-primary-fg-color: #244b45;
+  --md-primary-fg-color--dark: #1b3a35;
   --md-default-bg-color: #faf8f1;
   --md-default-fg-color: #252925;
   --md-default-fg-color--light: #565e58;
@@ -104,8 +105,12 @@ table[data-adr-comparison] a > .twemoji { pointer-events: none; }
 .md-header:not(:has(.reader-controls)) .md-logo { display: block; }
 .header-link { display: none; margin-inline: auto .4rem; font-size: .7rem; opacity: .8; }
 .header-link:is(:hover, :focus-visible) { opacity: 1; }
+/* The reading settings need the width, so the home page shows only the icon. */
+.reader-controls ~ .md-header__source { width: auto; margin-inline: auto 0; }
+.reader-controls ~ .md-header__source .md-source__repository { display: none; }
 @media (min-width: 76.25em) {
   .header-link { display: block; }
+  .header-link ~ .md-header__source { margin-inline-start: 0; }
 }
 .edition-field {
   position: relative;
