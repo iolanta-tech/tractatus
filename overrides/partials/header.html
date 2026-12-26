@@ -14,7 +14,10 @@
   </label>
 {% endmacro %}
 
-{# Material's header, with the reading settings on the home page. #}
+{% set home = page and page.file.src_uri == "index.md" %}
+{% set illustrated = page and page.file.src_uri == "illustrated/index.md" %}
+
+{# Material's header, with the reading settings on the reading pages. #}
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
     <a href="{{ nav.homepage.url | url }}" title="{{ config.site_name | e }}" class="md-header__button md-logo" aria-label="{{ config.site_name | e }}" data-md-component="logo">
@@ -33,10 +36,11 @@
         </div>
       </div>
     </div>
-    {% if page and page.file.src_uri == "index.md" %}
+    {% if home or illustrated %}
       <section class="reader-controls" aria-label="Reading settings" hidden
-               data-terms='{{ config.extra.term_filters | tojson }}'>
+               {% if home %}data-terms='{{ config.extra.term_filters | tojson }}'{% endif %}>
         {{ edition_field("reading-edition", "Reading edition") }}
+        {% if home %}
         {{ edition_field("comparison-edition", "Compare with", true) }}
         <button id="term-clear" type="button" hidden>
           <span></span>
@@ -47,8 +51,11 @@
         <template id="copy-link">
           <button type="button" class="copy-link md-icon" title="Copy link">{% include ".icons/material/link-variant.svg" %}</button>
         </template>
+        {% endif %}
       </section>
-      {# The home page has no navigation sidebar, so wide screens need these links. #}
+      {# The reading pages have no navigation sidebar, so wide screens need these links. #}
+      <a class="header-link md-icon" href="{{ 'illustrated/' | url }}" title="Illustrated" aria-label="Illustrated"
+         {% if illustrated %}aria-current="page"{% endif %}>{% include ".icons/material/image-outline.svg" %}</a>
       {% for section in nav.items if section.is_section %}
         <a class="header-link" href="{{ section.children[0].url | url }}">{{ section.title }}</a>
       {% endfor %}
