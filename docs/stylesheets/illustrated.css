@@ -29,6 +29,34 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
 .md-typeset .remark-number b { font-weight: 400; }
 .passage { line-height: var(--line); }
 
+/* The main propositions are larger, with or without a plate. One unit is a hundredth of
+   the width of a plate. On a small screen, the words stay above the size of the other remarks. */
+article.md-typeset {
+  --unit: min(1cqi, max(.7vh, .22rem));
+  --sheet-height: calc(400 / 3 * var(--unit));
+  --words: max(4.3 * var(--unit), 1.15 * var(--text));
+  --words-line: calc(1.35 * var(--words));
+  --words-badge: max(7 * var(--unit), var(--words-line));
+}
+.md-typeset [data-level="0"] .remark-number {
+  width: var(--words-badge);
+  min-width: 0;
+  height: var(--words-badge);
+  margin-top: 0;
+  padding: 0;
+  border-radius: calc(var(--words-badge) / 6);
+  font-size: calc(5 / 7 * var(--words-badge));
+  line-height: var(--words-badge);
+}
+[data-level="0"] .passage {
+  /* The first line stands level with the badge. */
+  padding-top: calc((var(--words-badge) - var(--words-line)) / 2);
+  font-size: var(--words);
+  line-height: var(--words-line);
+  text-align: start;
+  hyphens: manual;
+}
+
 @media screen {
   .md-content__inner { container-type: inline-size; }
   article.md-typeset { --line: 1.5; --text: clamp(.95rem, .8rem + .6vw, 1.1rem); font-size: var(--text); }
@@ -40,8 +68,6 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
 /* Several remarks on one plate. The words start at a given share of its height,
    and the plate must be calm from there on. */
 .sheet {
-  --unit: min(1cqi, max(.7vh, .22rem));
-  --sheet-height: calc(400 / 3 * var(--unit));
   position: relative;
   box-sizing: border-box;
   width: calc(100 * var(--unit));
@@ -69,13 +95,8 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
 }
 
 /* A main proposition with a plate: the words stand on the plate, so the lowest
-   quarter of the plate must be calm. One unit is a hundredth of its width. */
+   quarter of the plate must be calm. */
 .md-typeset .remark[data-level="0"]:has(.plate) {
-  --unit: min(1cqi, max(.7vh, .22rem));
-  --sheet-height: calc(400 / 3 * var(--unit));
-  /* On a small screen the words grow past their share of the plate, to stay above the other remarks. */
-  --words: max(4.3 * var(--unit), 1.15 * var(--text));
-  --words-line: max(7 * var(--unit), 1.35 * var(--words));
   position: relative;
   display: grid;
   grid-template-columns: max-content fit-content(calc(80 * var(--unit)));
@@ -103,15 +124,7 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   float: none;
   grid-area: 1 / 1;
   align-self: start;
-  box-sizing: border-box;
-  width: var(--words-line);
-  min-width: 0;
-  height: var(--words-line);
   margin: calc(105 * var(--unit)) 0 0;
-  padding: 0;
-  border-radius: calc(1.2 * var(--unit));
-  font-size: calc(5 / 7 * var(--words-line));
-  line-height: var(--words-line);
 }
 [data-level="0"]:has(.plate) .passage:not([hidden]) {
   display: grid;
@@ -119,11 +132,6 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   grid-template-rows: subgrid;
   margin-top: calc(105 * var(--unit));
   overflow: visible;
-  color: #000;
-  font-size: var(--words);
-  line-height: var(--words-line);
-  text-align: start;
-  hyphens: manual;
 }
 .md-typeset [data-level="0"]:has(.plate) .passage > p { margin: 0; }
 [data-level="0"]:has(.plate) .source-page { display: none; }
