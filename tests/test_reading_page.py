@@ -191,6 +191,106 @@ class ReadingPageTest(unittest.TestCase):
         for edition in (ENGLISH, "german"):
             expect(remark.locator(f'.passage[data-edition="{edition}"]')).to_be_visible()
 
+    def below_header(self, number):
+        header = self.page.locator(".md-header").bounding_box()
+        return self.top(number) - header["y"] - header["height"]
+
+    def test_the_address_names_the_edition_from_the_first_visit(self):
+        self.open("#2.06")
+        self.assertTrue(self.page.url.endswith(f"?edition={ENGLISH}#2.06"))
+        number = self.remark("2.061").locator(".remark-number")
+        self.assertTrue(number.evaluate("link => link.href").endswith(f"?edition={ENGLISH}#2.061"))
+
+    def test_back_keeps_the_edition_that_the_reader_chose(self):
+        self.open("")
+        self.remark("1").locator(".remark-number").click()
+        self.page.locator("#reading-edition").select_option("german")
+        self.page.go_back()
+        self.settle()
+        expect(self.page.locator("#reading-edition")).to_have_value("german")
+        self.assertEqual(self.page.url, f"{self.address}?edition=german")
+
+    def test_a_result_link_opens_the_result_with_its_editions_and_term(self):
+        for device in (DESKTOP, PHONE):
+            with self.subTest(width=device["viewport"]["width"]):
+                self.open("?edition=german&compare=ogden-ramsey&term=wirklichkeit#2.06", device)
+                self.page.context.grant_permissions(["clipboard-read", "clipboard-write"])
+                self.page.get_by_role("button", name="Copy link to 4.05 in these results").click()
+                expect(self.page.locator("#copy-status")).to_have_text("Copied the link to 4.05")
+                link = self.page.evaluate("navigator.clipboard.readText()")
+                self.assertEqual(
+                    link, f"{self.address}?edition=german&compare=ogden-ramsey&term=wirklichkeit#4.05"
+                )
+                self.open(link.removeprefix(self.address), device)
+                self.settle()
+                expect(self.label).to_have_text("Wirklichkeit (26)")
+                expect(self.page.locator("#reading-edition")).to_have_value("german")
+                expect(self.page.locator("#comparison-edition")).to_have_value("ogden-ramsey")
+                for edition in ("german", "ogden-ramsey"):
+                    passage = self.remark("4.05").locator(f'.passage[data-edition="{edition}"]')
+                    expect(passage).to_be_visible()
+                self.assertGreaterEqual(self.below_header("4.05"), 0)
+                self.assertLess(self.below_header("4.05"), 60)
+
+    def test_a_result_opens_in_context_without_a_reload(self):
+        self.open(f"?edition=german&compare={ENGLISH}&term=wirklichkeit#2.06")
+        self.center("4.05")
+        top = self.top("4.05")
+        self.page.evaluate("window.samePage = true")
+        self.remark("4.05").locator(".remark-number").click()
+        self.settle()
+        self.assertTrue(self.page.evaluate("window.samePage"))
+        self.assertEqual(len(self.shown()), 526)
+        self.assert_place("4.05", top)
+        self.assertEqual(self.page.url, f"{self.address}?edition=german&compare={ENGLISH}#4.05")
+        self.assertEqual(list(self.typescripts()), ["4.05"])
+        self.assertEqual(self.page.locator(".copy-link:visible").count(), 0)
+        self.page.go_back()
+        self.settle()
+        expect(self.label).to_have_text("Wirklichkeit (26)")
+        self.assert_place("4.05", top)
+
+    def test_back_after_an_edition_change_keeps_the_reading_position(self):
+        self.open("")
+        self.center("4.05")
+        first = self.page.evaluate("history.state")
+        self.remark("4.06").locator(".remark-number").click()
+        self.center("5.5")
+        self.page.locator("#reading-edition").select_option("hindi")
+        self.page.go_back()
+        self.settle()
+        self.assertAlmostEqual(self.below_header(first["remark"]), first["offset"], delta=2)
+
+    def test_forward_returns_to_the_place_that_the_reader_scrolled_to(self):
+        self.open(f"?edition={ENGLISH}&term=wirklichkeit#2.06")
+        self.center("4.05")
+        self.remark("4.05").locator(".remark-number").click()
+        self.center("5.5")
+        top = self.top("5.5")
+        self.page.go_back()
+        self.settle()
+        self.page.go_forward()
+        self.settle()
+        expect(self.label).to_be_hidden()
+        self.assert_place("5.5", top)
+
+    def test_back_restores_the_comparison_with_the_edition_now_read(self):
+        self.open(f"?edition={ENGLISH}&compare=german")
+        self.center("2.06")
+        self.follow("2.06", "reality")
+        self.page.locator("#reading-edition").select_option("german")
+        self.page.go_back()
+        self.settle()
+        expect(self.page.locator("#reading-edition")).to_have_value("german")
+        expect(self.page.locator("#comparison-edition")).to_have_value(ENGLISH)
+
+    def test_a_modified_click_opens_the_context_in_another_tab(self):
+        self.open(f"?edition={ENGLISH}&term=wirklichkeit#2.06")
+        with self.page.context.expect_page() as opened:
+            self.remark("2.06").locator(".remark-number").click(modifiers=["ControlOrMeta"])
+        expect(opened.value).to_have_url(f"{self.address}?edition={ENGLISH}#2.06")
+        expect(self.label).to_have_text("Wirklichkeit (26)")
+
     def test_an_edition_without_an_index_follows_a_term_from_the_comparison(self):
         self.open("?edition=hindi")
         hint = self.page.locator("#term-hint")
