@@ -275,7 +275,8 @@ def define_env(env):
             fragment = remark_number
             if number in first:
                 share = float(first[number]["words_from"].removesuffix("%")) / 100
-                output.append(f'<div class="sheet" style="--words-from: {share:g}">{_plate(first[number])}')
+                kind = "sheet continued" if first[number].get("continued") else "sheet"
+                output.append(f'<div class="{kind}" style="--words-from: {share:g}">{_plate(first[number])}')
             output.append(
                 f'<div class="remark" id="{fragment}" data-remark="{remark_number}" data-level="{level}">'
                 f'<span class="remark-legacy-anchor" id="remark-{remark_number}"></span>'
