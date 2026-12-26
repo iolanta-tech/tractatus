@@ -22,14 +22,12 @@
              data-terms='{{ config.extra.term_filters | tojson }}'>
       <div class="md-grid">
         {{ edition_field("reading-edition", "Reading edition") }}
-        <label class="edition-field term-filter">
-          <span>Term</span>
-          <select id="term-filter" aria-label="Term">
-            <option value="">All propositions</option>
-          </select>
-          <span class="md-icon" aria-hidden="true">{% include ".icons/material/menu-down.svg" %}</span>
-        </label>
         {{ edition_field("comparison-edition", "Compare with", true) }}
+        <button id="term-clear" type="button" hidden>
+          <span></span>
+          <span class="md-icon" aria-hidden="true">{% include ".icons/material/close.svg" %}</span>
+        </button>
+        <p id="term-status" role="status"></p>
       </div>
     </section>
   {% endif %}
