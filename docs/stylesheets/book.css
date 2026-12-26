@@ -53,7 +53,10 @@ article.md-typeset {
 }
 .edition-metadata strong { color: #000; font-weight: 600; }
 .edition-metadata .md-icon { display: none; }
-.edition-metadata a[href*="creativecommons.org"]::after { content: " (" attr(href) ")"; }
+/* On paper, each source is a line with its address. */
+.edition-metadata :is(.site-file, .separator), .edition-metadata a ~ br { display: none; }
+.edition-metadata a[data-address] { display: block; overflow-wrap: anywhere; }
+.edition-metadata a[data-address]::after { content: ": " attr(data-address); }
 
 /* Text: the numbers stand in their own column, in one color. */
 .md-typeset .remark { display: block; position: relative; margin: 0 0 2.6mm; padding-inline-start: 19mm; }
@@ -101,3 +104,17 @@ article.md-typeset {
   font-size: 8.5pt;
   line-height: 1.25;
 }
+
+/* Several remarks on one plate have a page of their own too. */
+.sheet {
+  --unit: 1.8mm;
+  --sheet-height: 239.9mm;
+  break-before: page;
+  break-after: page;
+  height: var(--sheet-height);
+  margin: 0;
+  overflow: hidden;
+  font-size: calc(3.1 * var(--unit));
+}
+.sheet, .sheet .remark { page: plate; }
+.sheet .source-page { display: none; }
