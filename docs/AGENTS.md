@@ -9,7 +9,8 @@ it slowly and returns to the same remarks. The reader wants to:
 - filter remarks by term and follow a term through the book.
 
 Do not assume the reader will clone the repository or use its development
-tools.
+tools. The page “Reuse” is the exception: its reader clones the
+repository to query the data with a coding agent.
 
 ## Use cases
 
