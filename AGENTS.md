@@ -24,3 +24,14 @@ Typeset every inline and displayed formula in every edition with TeX.
 Preserve each edition's symbols, grouping, and line order. Keep saved sources
 intact. If notation is missing, record the gap in the reader graph and link
 to the source. Never supply a formula from another edition.
+
+## Worktrees
+
+Keep every worktree at `.worktrees/<name>` under the main checkout, on the
+branch `<name>`. A `/` in the branch name becomes `-` in the directory name.
+Do not use `claude` in the name. The `WorktreeCreate` hook in
+`.claude/settings.json` does this for `EnterWorktree` and `claude --worktree`.
+It reuses an existing branch at its current commit. For a worktree made by
+hand, run this from the main checkout:
+
+    git worktree add --no-track -b <name> .worktrees/<name> origin/main
