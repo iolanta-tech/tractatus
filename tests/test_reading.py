@@ -8,7 +8,8 @@ import unittest
 
 from sparqld import Sparqld
 
-from docs_macros import PassageHTML, define_env, on_page_content
+from tractatus.hooks import on_page_content
+from tractatus.macros import PassageHTML, define_env
 import yaml
 
 
