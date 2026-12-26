@@ -1,13 +1,13 @@
 ---
-title: Show the typescript links …
-status: undecided
+title: Show the typescript links under the selected remark
+status: decided
 date: 2026-12-26
 author: Anatoly Scherbakov
 tags: [decision]
 hide: [toc]
 ---
 
-# Show the typescript links …
+# Show the typescript links under the selected remark
 
 {{ adr_metadata(date, status, {"title": "Link each remark to the three typescripts", "url": "link-remarks-to-typescripts.md"}) }}
 
@@ -52,7 +52,7 @@ The icon opens the remark’s links.
 - :material-plus: There is nothing to discover.
 - :material-minus: It puts about 1,550 links between the remarks.
 
-## :material-thumb-up-outline: Recommendation
+## :material-check-circle-outline: Decision
 
 Show the links under the remark that the reader selects. The text stays clean, and the reader gets the links at the remark being studied.
 
