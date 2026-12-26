@@ -2,6 +2,7 @@
 
 from collections import defaultdict
 from datetime import date as date_type
+from functools import cache
 from html import escape
 from itertools import count
 from html.parser import HTMLParser
@@ -174,6 +175,18 @@ def _table_anchors(number, context):
     )
 
 
+def _from_subdirectory(html):
+    """Point the site's own files, written relative to the home page, one level up."""
+    return re.sub(r'(href|src)="(?=(?:sources|editions)/)', r'\1="../', html)
+
+
+def _plate(plate):
+    return (
+        f'<img class="plate" src="{escape(plate["file"], quote=True)}" alt="{escape(plate["alt"], quote=True)}"'
+        f' width="{int(plate["width"])}" height="{int(plate["height"])}">'
+    )
+
+
 def edition_groups(editions):
     groups = {}
     for key, label in editions.items():
@@ -209,18 +222,26 @@ def define_env(env):
             name: (icon_dir / f"{name}.svg").read_text(encoding="utf-8")
             for name in ("creativecommons", "wikisource")
         }
-        return Template(template.read_text(encoding="utf-8"), autoescape=True).render(
+        credits = Template(template.read_text(encoding="utf-8"), autoescape=True).render(
             icons=icons,
             sources={item["$id"]: item for item in source_files()},
         )
+        return credits if env.page.is_homepage else _from_subdirectory(credits)
 
-    @env.macro
-    def english_translation():
+    @cache
+    def editions_by_remark():
         editions, grouped, labels = parallel_editions(env, PassageHTML)
         env.conf.extra["editions"] = edition_groups(editions)
-        env.conf.extra["term_filters"] = Concordance(env).filters()
+        return grouped, labels
+
+    def reading(plates=None):
+        plates = plates or {}
+        grouped, labels = editions_by_remark()
+        unknown = set(plates) - set(grouped)
+        if unknown:
+            raise ValueError(f"Plates for unknown remarks: {sorted(unknown)}")
         output = []
-        for number, (reading, alternatives) in grouped.items():
+        for number, (passage, alternatives) in grouped.items():
             remark_number = escape(number)
             level = _remark_level(number, grouped)
             fragment = remark_number
@@ -230,8 +251,19 @@ def define_env(env):
                 f'<a class="remark-number" href="#{fragment}" aria-label="Remark {remark_number}">'
                 f'<b>{remark_number}</b></a> '
             )
-            output.append(reading)
+            output.append(passage)
             output.append(_table_anchors(number, alternatives))
+            if number in plates:
+                output.append(_plate(plates[number]))
             output.append("</div>")
         env.page.reading_toc = _reading_toc(labels)
         return "\n".join(output)
+
+    @env.macro
+    def illustrated_text():
+        return _from_subdirectory(reading(env.page.meta["plates"]))
+
+    @env.macro
+    def english_translation():
+        env.conf.extra["term_filters"] = Concordance(env).filters()
+        return reading()
