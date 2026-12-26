@@ -19,6 +19,7 @@ By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLo
   </div>
   Each color marks a level. Each child comments on its parent.
   <a href="sources/gutenberg-1922-bilingual.pdf#page=27">Wittgenstein’s note on numbering (PDF)</a>
+  <p id="term-hint" hidden>Click a term in the text, such as “<span></span>”, to see every remark that has it in the German.</p>
 </aside>
 
 {{ english_translation() }}
