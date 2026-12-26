@@ -10,18 +10,6 @@ EDITIONS = {
 }
 
 
-def hierarchy(numbers):
-    children = defaultdict(list)
-    parents = {}
-    for number in numbers:
-        parent = number[:-1].rstrip(".")
-        while parent and parent not in numbers:
-            parent = parent[:-1].rstrip(".")
-        parents[number] = parent
-        children[parent].append(number)
-    return parents, children
-
-
 class Concordance:
     def __init__(self, env):
         def query(name):
@@ -43,16 +31,32 @@ class Concordance:
             return term
         return min(self.words[term][edition], key=lambda word: (len(word), word))
 
+    def excluded(self, term, edition):
+        """List phrases of other terms that contain a word of this term."""
+        words = {word.lower() for word in self.words[term][edition]}
+        return sorted(
+            phrase
+            for other, editions in self.words.items()
+            if other != term
+            for phrase in editions.get(edition, ())
+            if words & set(phrase.lower().split())
+        )
+
     def filters(self):
+        """Select remarks by the German term. Give each edition's own words."""
         return {
-            edition: {
-                term.lower(): {
-                    "label": self.label(term, edition),
-                    "numbers": sorted(self.occurrences[term][edition]),
-                    "forms": sorted(self.words[term][edition]),
-                }
-                for term in self.words
-                if self.words[term][edition]
+            term.lower(): {
+                "german": term,
+                "numbers": sorted(self.occurrences[term]["german"]),
+                "words": {
+                    edition: {
+                        "label": self.label(term, edition),
+                        "forms": sorted(self.words[term][edition]),
+                        "exclude": self.excluded(term, edition),
+                    }
+                    for edition in EDITIONS.values()
+                    if self.words[term][edition]
+                },
             }
-            for edition in EDITIONS.values()
+            for term in list(self.words)
         }
