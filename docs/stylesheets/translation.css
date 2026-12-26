@@ -79,8 +79,14 @@
 
 table[data-adr-comparison] .chosen { background: #edf7ed; }
 table[data-adr-comparison] .not-selected { background: #fff8e1; }
+table[data-adr-comparison] .excl { background: #fdf0ee; }
+table[data-adr-comparison] .excl.hot { background: #f7d4cd; }
 [data-md-color-scheme="slate"] table[data-adr-comparison] .chosen { background: #17291e; }
 [data-md-color-scheme="slate"] table[data-adr-comparison] .not-selected { background: #332b16; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .excl { background: #261a19; }
+[data-md-color-scheme="slate"] table[data-adr-comparison] .excl.hot { background: #45231e; }
+/* The link’s tooltip gives the reason; the icon’s own tooltip would hide it. */
+table[data-adr-comparison] a > .twemoji { pointer-events: none; }
 
 .reader-controls {
   display: flex;
