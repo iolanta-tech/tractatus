@@ -1,22 +1,44 @@
 /* The look that the illustrated page and its printed book share. */
+/* The paper of the pictures. `book.css` repeats the color for the page margins. */
+:root { --paper: #fcf4e6; --md-default-bg-color: var(--paper); }
 article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgia, serif; }
 .md-typeset h1 { font-family: inherit; }
 .md-typeset h1, .md-typeset h1 + p, .md-typeset .illustrator, .edition-metadata { text-align: center; }
 .edition-metadata { justify-content: center; }
 .md-typeset .illustrator a { white-space: nowrap; }
 .md-typeset h1 .twemoji { display: none; }
-.md-typeset .remark-number { background: none !important; }
+
+/* One badge and one text style, on a plate and on a plain page. */
+.md-typeset .remark-number {
+  justify-self: start;
+  box-sizing: border-box;
+  min-width: 2.2em;
+  margin-top: calc((var(--line) - 1.35) / 1.7 * 1em);
+  padding: 0 .45em;
+  border-radius: .3em;
+  background: #6b5d4d !important;
+  color: var(--paper);
+  font-size: .85em;
+  font-variant-numeric: lining-nums;
+  line-height: calc(1.35 / .85);
+  text-align: center;
+  /* Browsers leave backgrounds out of the print unless told otherwise. */
+  print-color-adjust: exact;
+}
+.md-typeset a.remark-number:is(:hover, :focus) { color: var(--paper); }
+.md-typeset .remark-number b { font-weight: 400; }
+.passage { line-height: var(--line); }
 
 @media screen {
   .md-content__inner { container-type: inline-size; }
-  article.md-typeset { font-size: .95rem; }
+  article.md-typeset { --line: 1.5; --text: clamp(.95rem, .8rem + .6vw, 1.1rem); font-size: var(--text); }
   .md-typeset .print-book { margin: 1.2rem 0 2rem; text-align: center; }
   .md-typeset .print-book button { padding: .4em 1em; border-width: 1px; font-size: .8rem; cursor: pointer; }
-  .md-typeset .remark { grid-template-columns: 3.4rem minmax(0, 1fr); }
+  .md-typeset .remark { grid-template-columns: 3.6em minmax(0, 1fr); column-gap: .7em; }
 }
 
-/* Several remarks on one plate: the picture is at the top, and the lower half
-   of the plate must be empty for the words. */
+/* Several remarks on one plate. The words start at a given share of its height,
+   and the plate must be calm from there on. */
 .sheet {
   --unit: min(1cqi, max(.7vh, .22rem));
   --sheet-height: calc(400 / 3 * var(--unit));
@@ -25,12 +47,11 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   width: calc(100 * var(--unit));
   min-height: var(--sheet-height);
   margin: 0 auto 2rem;
-  padding: calc(74 * var(--unit)) calc(8 * var(--unit)) calc(7 * var(--unit));
+  padding: calc(var(--words-from) * var(--sheet-height)) calc(5 * var(--unit)) calc(2 * var(--unit));
   isolation: isolate;
-  background: #fae8d0;
-  color: #000;
-  font-size: max(3.1 * var(--unit), .9rem);
+  background: var(--paper);
 }
+.md-typeset .sheet .remark:first-of-type { margin-top: 0; }
 .md-typeset .sheet > .plate {
   position: absolute;
   z-index: -1;
@@ -42,33 +63,9 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   margin: 0;
   object-fit: cover;
 }
-.md-typeset .sheet .remark {
-  display: grid;
-  grid-template-columns: 2.9em minmax(0, 1fr);
-  column-gap: .8em;
-  margin: 0 0 .75em;
-  padding: 0;
-}
-.md-typeset .sheet .remark-number {
-  float: none;
-  box-sizing: border-box;
-  height: 1.7em;
-  margin: 0;
-  padding: 0;
-  border-radius: .3em;
-  background: #6b5d4d !important;
-  color: #f9ead2;
-  font-size: 1em;
-  font-variant-numeric: lining-nums;
-  line-height: 1.7em;
-  text-align: center;
-  print-color-adjust: exact;
-}
-.md-typeset .sheet .remark-number b { font-weight: 400; }
-.sheet .passage { padding-top: .15em; line-height: 1.4; text-align: start; hyphens: manual; }
 @media screen {
   /* On a narrow screen the words can run past the picture: it fades into the paper. */
-  .sheet > .plate { mask-image: linear-gradient(#000 75%, transparent); }
+  .sheet > .plate { mask-image: linear-gradient(#000 82%, transparent); }
 }
 
 /* A main proposition with a plate: the words stand on the plate, so the lowest
@@ -76,6 +73,9 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
 .md-typeset .remark[data-level="0"]:has(.plate) {
   --unit: min(1cqi, max(.7vh, .22rem));
   --sheet-height: calc(400 / 3 * var(--unit));
+  /* On a small screen the words grow past their share of the plate, to stay above the other remarks. */
+  --words: max(4.3 * var(--unit), 1.15 * var(--text));
+  --words-line: max(7 * var(--unit), 1.35 * var(--words));
   position: relative;
   display: grid;
   grid-template-columns: max-content fit-content(calc(80 * var(--unit)));
@@ -104,21 +104,15 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   grid-area: 1 / 1;
   align-self: start;
   box-sizing: border-box;
-  width: calc(7 * var(--unit));
-  height: calc(7 * var(--unit));
+  width: var(--words-line);
+  min-width: 0;
+  height: var(--words-line);
   margin: calc(105 * var(--unit)) 0 0;
   padding: 0;
   border-radius: calc(1.2 * var(--unit));
-  background: #6b5d4d !important;
-  color: #f9ead2;
-  font-size: calc(5 * var(--unit));
-  font-variant-numeric: lining-nums;
-  line-height: calc(7 * var(--unit));
-  text-align: center;
-  /* Browsers leave backgrounds out of the print unless told otherwise. */
-  print-color-adjust: exact;
+  font-size: calc(5 / 7 * var(--words-line));
+  line-height: var(--words-line);
 }
-[data-level="0"]:has(.plate) .remark-number b { font-weight: 400; }
 [data-level="0"]:has(.plate) .passage:not([hidden]) {
   display: grid;
   grid-area: 1 / 2 / span 2;
@@ -126,8 +120,8 @@ article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", Georgi
   margin-top: calc(105 * var(--unit));
   overflow: visible;
   color: #000;
-  font-size: calc(4.3 * var(--unit));
-  line-height: calc(7 * var(--unit));
+  font-size: var(--words);
+  line-height: var(--words-line);
   text-align: start;
   hyphens: manual;
 }
