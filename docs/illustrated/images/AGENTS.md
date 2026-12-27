@@ -4,12 +4,16 @@ Read the remarks together. Choose one visible relation that suggests the idea
 without a caption. Reuse the lake house, winter shore, window, desk, or boat
 when the same motif can carry a new idea.
 
-Use [1.webp](1.webp) as the definitive style reference, but do not send it with a
-request: its upside-down house then appears in the new drawing. Send a plain drawing
-and say “Take only the pencil technique and the paper. Do not copy the subject.” Draw on warm ivory
+Use a plain style reference such as the [walnut shell halves](3.04.webp).
+Reserve the upside-down house for remark 1. Never send its plate as a reference.
+Keep the upper corners free of hanging branches. Begin every prompt with the
+two sentences in the recipe below.
+
+Draw on warm ivory
 paper with fine, visible hand-drawn graphite strokes. Hatch selectively.
 Leave open paper around the subject. Keep scenes spare and unlettered.
-Exclude people and hands.
+Exclude people, hands and handprints. Check silhouettes for unintended shapes
+such as a noose, coffin or weapon.
 
 Draw shapes and shadows clearly. Suggest texture with a few strokes and let
 the paper show through. For a chair by an open window, use a few long pencil
@@ -29,9 +33,13 @@ drawing every knot and grain line.
   the words directly below it. The page itself supplies the blank paper.
 - **Full page, 1122 × 1402, only for a scene that runs from edge to edge** and dissolves
   into the page, such as [2.022.webp](2.022.webp). It needs `words_from`.
+- **Full page without words, 1122 × 1402**, for a plate with `own_page: true`. The scene
+  fills the whole page down to its foot. Leave out `words_from`.
 
-Never draw a small object on a large blank sheet. It loses detail in print, and the
-blank paper belongs to the layout. The longer the words, the lower the wide picture.
+Use an isolated object as an occasional pause. Give small objects a place in the
+book’s world. Show where they rest on a jetty, a sill or a workshop bench.
+When the words need most of the page, draw a low, wide strip of the scene.
+Let the page supply the blank paper.
 
 ## Compose and check
 
@@ -52,14 +60,16 @@ blank paper belongs to the layout. The longer the words, the lower the wide pict
 5. Check the editorial metadata in the plate entry. Verify the file path,
    dimensions, ordered `remarks`, and `words_from` where applicable.
    Describe the visible scene in `alt`. Keep the interpretation private.
+   Avoid `: ` and ` #` in unquoted YAML descriptions.
 
 ## Prompt recipe
 
-> Take only the pencil technique and the paper from the reference. Do not copy its
-> subject or composition. Fine hand-drawn graphite on warm ivory paper, selective
+> Take only the pencil technique and the paper from the reference. Do not copy its subject or its composition.
+> Fine hand-drawn graphite on warm ivory paper, selective
 > hatching. Draw shapes and shadows clearly. Suggest texture with a few
 > strokes and let the paper show through. From [viewpoint], show [objects
 > in one visible relation].
 > [Specify counts, light, and reflections.] [Wide: the drawing fills the frame and
-> fades softly at its edges.] [Full page: fade to blank ivory before [text start]
-> and keep the lower paper clear.] No lettering, people, or hands.
+> fades softly at the sides and bottom into ivory.] [Full page: fade to blank ivory before [text start]
+> and keep the lower paper clear.] No lettering, people, hands, handprints,
+> upside-down houses or branches hanging from corners.
