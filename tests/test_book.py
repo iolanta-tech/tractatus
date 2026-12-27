@@ -6,7 +6,7 @@ import unittest
 from playwright.sync_api import sync_playwright
 import typer
 
-from jeeves.book import _computer_fonts, _is_shrunk, print_book
+from jeeves.book import _computer_fonts, _is_shrunk, _pdf, print_book
 
 
 class BookTest(unittest.TestCase):
@@ -24,7 +24,7 @@ class BookTest(unittest.TestCase):
                         "<style>@page { size: 180mm 240mm; margin: 20mm }</style>"
                         f'<div style="width: {width}; background: red">words</div>'
                     )
-                    self.assertEqual(_is_shrunk(page.pdf(prefer_css_page_size=True, print_background=True)), shrunk)
+                    self.assertEqual(_is_shrunk(_pdf(page)), shrunk)
 
     def test_an_edition_becomes_a_book(self):
         with TemporaryDirectory() as directory:
