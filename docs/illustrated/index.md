@@ -815,10 +815,9 @@ plates:
   "4.461":
     file: images/4.461.webp
     remarks: ["4.461", "4.4611"]
-    words_from: 29%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two rings.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A strap passes through one of two iron rings on a stable door.
   "4.462":
     file: images/4.462.webp
     remarks: ["4.462", "4.463"]
@@ -855,10 +854,9 @@ plates:
   "4.51":
     file: images/4.51.webp
     remarks: ["4.51", "4.52", "4.53"]
-    words_from: 48%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of bent wire.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A wire bends in waves beside a vise in the light of a forge.
   "5":
     file: images/5.webp
     remarks: ["5"]
@@ -934,17 +932,15 @@ plates:
   "5.1362":
     file: images/5.1362.webp
     remarks: ["5.1362", "5.1363"]
-    words_from: 47%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a winding trail in snow.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A trail of paw prints fades into blowing snow before it reaches the trees.
   "5.14":
     file: images/5.14.webp
     remarks: ["5.14", "5.141", "5.142"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of ripples around a leaf.
+    width: 2024
+    height: 777
+    alt: Pencil drawing. Ripples spread around a leaf in a puddle between cobblestones.
   "5.143":
     file: images/5.143.webp
     remarks: ["5.143"]
@@ -961,10 +957,9 @@ plates:
   "5.151":
     file: images/5.151.webp
     remarks: ["5.151", "5.1511"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of marbles spilling from a bag.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Glass marbles have rolled from a striped pouch on a stone step.
   "5.152":
     file: images/5.152.webp
     remarks: ["5.152", "5.153"]
@@ -981,10 +976,9 @@ plates:
   "5.155":
     file: images/5.155.webp
     remarks: ["5.155"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a coin on edge.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. One coin stands on edge in a seam of the counter among flat coins in front of wicker baskets.
   "5.156":
     file: images/5.156.webp
     remarks: ["5.156"]
@@ -1001,10 +995,9 @@ plates:
   "5.21":
     file: images/5.21.webp
     remarks: ["5.21", "5.22", "5.23", "5.231"]
-    words_from: 46%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of folded paper gliders.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. One paper glider has begun to unfold beside another on a sunlit classroom floor.
   "5.232":
     file: images/5.232.webp
     remarks: ["5.232", "5.233"]
@@ -1014,10 +1007,9 @@ plates:
   "5.234":
     file: images/5.234.webp
     remarks: ["5.234", "5.2341"]
-    words_from: 53%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a plane and a shaving.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A long shaving curls beside an unfinished violin body in a workshop.
   "5.24":
     file: images/5.24.webp
     remarks: ["5.24", "5.241", "5.242"]
@@ -1065,10 +1057,9 @@ plates:
   "5.31":
     file: images/5.31.webp
     remarks: ["5.31", "5.32"]
-    words_from: 54%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of coiled rope.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A rope lies coiled on the cobbles at the foot of a stone well.
   "5.4":
     file: images/5.4.webp
     remarks: ["5.4", "5.41"]
@@ -1079,10 +1070,9 @@ plates:
   "5.42":
     file: images/5.42.webp
     remarks: ["5.42"]
-    words_from: 53%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of open scissors.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Open scissors lie on a length of cloth under a skylight.
   "5.43":
     file: images/5.43.webp
     remarks: ["5.43", "5.44", "5.441", "5.442"]
@@ -1093,10 +1083,9 @@ plates:
   "5.45":
     file: images/5.45.webp
     remarks: ["5.45"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of carving tools on a rack.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A rack of carving tools hangs above a partly carved flower on a wooden panel.
   "5.451":
     file: images/5.451.webp
     remarks: ["5.451", "5.452"]
@@ -1150,10 +1139,9 @@ plates:
   "5.4733":
     file: images/5.4733.webp
     remarks: ["5.4733"]
-    words_from: 37%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a toy sailing boat between books.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A toy sailboat sits between books on a shelf under a sloping roof.
   "5.474":
     file: images/5.474.webp
     remarks: ["5.474", "5.475", "5.476"]
@@ -1183,10 +1171,9 @@ plates:
   "5.51":
     file: images/5.51.webp
     remarks: ["5.51", "5.511"]
-    words_from: 54%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of an iron switch on a wall.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A switch on a brick wall stands at the entrance to a vaulted passage.
   "5.512":
     file: images/5.512.webp
     remarks: ["5.512"]
@@ -1223,10 +1210,9 @@ plates:
   "5.526":
     file: images/5.526.webp
     remarks: ["5.526"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a net on the shore.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A tennis net casts its shadow across an empty court at sunset.
   "5.5261":
     file: images/5.5261.webp
     remarks: ["5.5261", "5.5262"]
@@ -1243,10 +1229,9 @@ plates:
   "5.5301":
     file: images/5.5301.webp
     remarks: ["5.5301", "5.5302"]
-    words_from: 34%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two pine needles.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Two pine needles lie side by side on a flat rock near a cone in the morning mist.
   "5.5303":
     file: images/5.5303.webp
     remarks: ["5.5303"]
@@ -1256,10 +1241,9 @@ plates:
   "5.531":
     file: images/5.531.webp
     remarks: ["5.531", "5.532"]
-    words_from: 56%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of water droplets on a reed.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Two drops of dew hang from a blade of grass above a misty valley.
   "5.5321":
     file: images/5.5321.webp
     remarks: ["5.5321"]
@@ -1276,10 +1260,9 @@ plates:
   "5.54":
     file: images/5.54.webp
     remarks: ["5.54", "5.541"]
-    words_from: 34%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of one envelope inside another.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A small envelope peeks out of a larger one on a sorting counter beneath empty pigeonholes.
   "5.542":
     file: images/5.542.webp
     remarks: ["5.542"]
@@ -1289,10 +1272,9 @@ plates:
   "5.5421":
     file: images/5.5421.webp
     remarks: ["5.5421", "5.5422"]
-    words_from: 57%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a broken cup.
+    width: 2023
+    height: 777
+    alt: Pencil drawing. A broken teacup lies in a small spill on the kitchen floor beside a stool.
   "5.5423":
     file: images/5.5423.webp
     remarks: ["5.5423"]
@@ -1310,10 +1292,9 @@ plates:
   "5.552":
     file: images/5.552.webp
     remarks: ["5.552", "5.5521"]
-    words_from: 44%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a ruler on a snowy shore.
+    width: 2008
+    height: 783
+    alt: Pencil drawing. Snow covers part of an open folding ruler on a brick wall overlooking rolling fields.
   "5.553":
     file: images/5.553.webp
     remarks: ["5.553", "5.554", "5.5541", "5.5542"]
@@ -1323,10 +1304,9 @@ plates:
   "5.555":
     file: images/5.555.webp
     remarks: ["5.555", "5.556"]
-    words_from: 41%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a divided wooden case.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A few blocks remain in the compartments of a wooden drawer near a printing press.
   "5.5561":
     file: images/5.5561.webp
     remarks: ["5.5561"]
@@ -1356,10 +1336,9 @@ plates:
   "5.61":
     file: images/5.61.webp
     remarks: ["5.61"]
-    words_from: 43%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a lake through a porthole.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. An oval porthole frames a mountain peak above the clouds.
   "5.62":
     file: images/5.62.webp
     remarks: ["5.62", "5.621"]
@@ -1401,10 +1380,9 @@ plates:
   "6.001":
     file: images/6.001.webp
     remarks: ["6.001", "6.002", "6.01"]
-    words_from: 42%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a twisted paper band.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A broad belt twists between two pulleys in a sunlit textile mill.
   "6.02":
     file: images/6.02.webp
     remarks: ["6.02"]
@@ -1428,10 +1406,9 @@ plates:
   "6.111":
     file: images/6.111.webp
     remarks: ["6.111", "6.112"]
-    words_from: 38%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of interlocking rings.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A heavy chain stretches between stone posts across a cobbled courtyard.
   "6.113":
     file: images/6.113.webp
     remarks: ["6.113"]
@@ -1473,10 +1450,9 @@ plates:
   "6.123":
     file: images/6.123.webp
     remarks: ["6.123", "6.1231"]
-    words_from: 47%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a snowflake on wool.
+    width: 2023
+    height: 777
+    alt: Pencil drawing. A single snowflake rests on a knitted scarf draped over a fence.
   "6.1232":
     file: images/6.1232.webp
     remarks: ["6.1232"]
@@ -1499,10 +1475,9 @@ plates:
   "6.125":
     file: images/6.125.webp
     remarks: ["6.125", "6.1251"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a drawer containing string.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A strand of twine trails from an open drawer of tightly wound balls beside clay pots.
   "6.126":
     file: images/6.126.webp
     remarks: ["6.126", "6.1261"]
@@ -1513,10 +1488,9 @@ plates:
   "6.1262":
     file: images/6.1262.webp
     remarks: ["6.1262", "6.1263", "6.1264"]
-    words_from: 35%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a compass and straightedge.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Dividers rest on a curved line beside a straightedge in a yard of stone arches.
   "6.1265":
     file: images/6.1265.webp
     remarks: ["6.1265", "6.127", "6.1271"]
@@ -1552,10 +1526,9 @@ plates:
   "6.232":
     file: images/6.232.webp
     remarks: ["6.232", "6.2321"]
-    words_from: 47%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two parallel sticks.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. Two wooden rails run across the snow towards a barn.
   "6.2322":
     file: images/6.2322.webp
     remarks: ["6.2322", "6.2323"]
@@ -1591,10 +1564,9 @@ plates:
   "6.31":
     file: images/6.31.webp
     remarks: ["6.31", "6.32", "6.321"]
-    words_from: 43%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a ball on a ramp.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A wooden ball rests on a sloping track with skittles in the distance.
   "6.3211":
     file: images/6.3211.webp
     remarks: ["6.3211"]
@@ -1604,10 +1576,9 @@ plates:
   "6.33":
     file: images/6.33.webp
     remarks: ["6.33", "6.34"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a pendulum clock.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A pendulum clock hangs above a railway platform as a train approaches through mist.
   "6.341":
     file: images/6.341.webp
     remarks: ["6.341", "6.342"]
@@ -1618,10 +1589,9 @@ plates:
   "6.343":
     file: images/6.343.webp
     remarks: ["6.343", "6.3431", "6.3432"]
-    words_from: 52%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a net over pebbles.
+    width: 2022
+    height: 778
+    alt: Pencil drawing. A fishing net with cork floats drapes over pebbles at low tide.
   "6.35":
     file: images/6.35.webp
     remarks: ["6.35"]
@@ -1664,10 +1634,9 @@ plates:
   "6.371":
     file: images/6.371.webp
     remarks: ["6.371", "6.372", "6.373"]
-    words_from: 41%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a sailboat on still water.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. Wind bends the wheat below a windmill on a hill.
   "6.374":
     file: images/6.374.webp
     remarks: ["6.374"]
@@ -1696,10 +1665,9 @@ plates:
   "6.41":
     file: images/6.41.webp
     remarks: ["6.41"]
-    words_from: 50%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a ladder against a cabin.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A ladder leans against the open hayloft of a barn at sunset.
   "6.42":
     file: images/6.42.webp
     remarks: ["6.42", "6.421"]
@@ -1709,10 +1677,9 @@ plates:
   "6.422":
     file: images/6.422.webp
     remarks: ["6.422", "6.423"]
-    words_from: 30%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a stack of balanced stones.
+    width: 2024
+    height: 777
+    alt: Pencil drawing. Brass weights balance a sack on the other pan of a shop scale.
   "6.43":
     file: images/6.43.webp
     remarks: ["6.43", "6.431", "6.4311"]
@@ -1723,10 +1690,9 @@ plates:
   "6.4312":
     file: images/6.4312.webp
     remarks: ["6.4312", "6.432"]
-    words_from: 34%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a pocket watch on a jetty.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. An icicle drips next to a closed pocket watch on a stone ledge above a glacier.
   "6.4321":
     file: images/6.4321.webp
     remarks: ["6.4321"]
@@ -1770,10 +1736,9 @@ plates:
   "6.53":
     file: images/6.53.webp
     remarks: ["6.53"]
-    words_from: 56%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of an empty lectern and a blank board.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. Curved rows of benches face a bare lectern and a blank blackboard in an empty lecture theatre.
   "6.54":
     file: images/6.54.webp
     remarks: ["6.54"]
