@@ -26,7 +26,7 @@ article.md-typeset {
   --unit: 1.8mm;
   /* A hair less than the page, so that rounding does not add an empty page. */
   --sheet-height: 239.9mm;
-  font: 16pt/1.4 "EB Garamond", "Tiro Devanagari Hindi", Georgia, serif;
+  font: 16pt/1.4 "EB Garamond", "Tiro Devanagari Hindi", "Book Text Signs", Georgia, serif;
   font-variant-numeric: oldstyle-nums;
 }
 .md-typeset a { color: inherit; }
