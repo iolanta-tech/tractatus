@@ -10,6 +10,7 @@ import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
 from typing import Annotated
+import zlib
 
 import sh
 import typer
@@ -59,6 +60,20 @@ def _computer_fonts(pdf: bytes) -> list[str]:
     return sorted(name for name in names if not name.startswith(_OWN_FONTS))
 
 
+def _is_shrunk(pdf: bytes) -> bool:
+    """Tell whether the browser made the pages smaller, which it does when something is wider than its page."""
+    for stream in re.finditer(rb"(?<!end)stream\r?\n", pdf):
+        try:
+            start = zlib.decompressobj().decompress(pdf[stream.end():stream.end() + 4096], 400)
+        except zlib.error:
+            continue
+        # A page starts with its own scale. Then come its background and its contents, at 300 units for 96 pixels.
+        scales = re.findall(rb"\s(\d[\d.]*) 0 0 \1 \S+ \S+ cm", start)
+        if re.match(rb"\S+ 0 0 -\S+ \S+ \S+ cm\s", start) and any(float(scale) < 300 / 96 - 0.01 for scale in scales):
+            return True
+    return False
+
+
 def _print(address: str, edition: str) -> bytes:
     """Print one edition in a browser of its own, so that several can print at the same time."""
     from playwright.sync_api import sync_playwright
@@ -92,6 +107,8 @@ def print_book(
             raise typer.BadParameter(f"{', '.join(sorted(unknown))}. Choose from: {', '.join(known)}")
         chosen = editions or known
         for edition, pdf in zip(chosen, pool.map(partial(_print, address), chosen)):
+            if _is_shrunk(pdf):
+                raise RuntimeError(f"The pages of {edition} are shrunk: something is wider than its page.")
             target = directory / f"tractatus-{edition}.pdf"
             target.write_bytes(pdf)
             fonts = ", ".join(_computer_fonts(pdf))
