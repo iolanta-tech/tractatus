@@ -570,9 +570,9 @@ plates:
   "4.024":
     file: images/4.024.webp
     remarks: ["4.024"]
-    width: 1610
-    height: 723
-    alt: Pencil drawing. Seedlings emerge at one end of a tray of soil beside two upturned pots. A misty window lights the shelf.
+    width: 2079
+    height: 756
+    alt: Pencil drawing. Two ski tracks curve behind an outcrop of rock on a snowy slope.
   "4.025":
     file: images/4.025.webp
     remarks: ["4.025", "4.026", "4.027"]
@@ -839,6 +839,12 @@ plates:
     width: 2172
     height: 724
     alt: Pencil drawing. The teeth of two iron wheels mesh between the hubs on a wooden board.
+  "4.4661":
+    file: images/4.4661.webp
+    remarks: ["4.4661"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Two halves of a broken saucer lie a little apart on a tiled floor. A dark line follows the rim.
   "4.5":
     file: images/4.5.webp
     remarks: ["4.5"]
@@ -892,6 +898,12 @@ plates:
     width: 1660
     height: 948
     alt: Pencil drawing. Snowy stepping stones lead to a door that stands ajar. Lamplight falls across the threshold and glints on the water below.
+  "5.1241":
+    file: images/5.1241.webp
+    remarks: ["5.1241"]
+    width: 1729
+    height: 910
+    alt: Pencil drawing. Two tracks pass through separate arches in a stone wall and meet in the foreground. A village stands on the hillside beyond.
   "5.13":
     file: images/5.13.webp
     remarks: ["5.13"]
@@ -906,6 +918,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a lens over chain links.
+  "5.1311":
+    file: images/5.1311.webp
+    remarks: ["5.1311", "5.132", "5.133"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Three sheets hang across a lane. Their shadows fall on the cobbles between the houses.
   "5.134":
     file: images/5.134.webp
     remarks: ["5.134", "5.135", "5.136", "5.1361"]
@@ -926,6 +945,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of ripples around a leaf.
+  "5.143":
+    file: images/5.143.webp
+    remarks: ["5.143"]
+    width: 1706
+    height: 922
+    alt: Pencil drawing. From the stage, parted curtains reveal rows of empty seats and a balcony in a theatre.
   "5.15":
     file: images/5.15.webp
     remarks: ["5.15"]
@@ -940,6 +965,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of marbles spilling from a bag.
+  "5.152":
+    file: images/5.152.webp
+    remarks: ["5.152", "5.153"]
+    width: 2154
+    height: 730
+    alt: Pencil drawing. Drops of water form at the tips of two icicles on a snowy ledge above the mountains.
   "5.154":
     file: images/5.154.webp
     remarks: ["5.154"]
@@ -954,6 +985,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a coin on edge.
+  "5.156":
+    file: images/5.156.webp
+    remarks: ["5.156"]
+    width: 2098
+    height: 749
+    alt: Pencil drawing. A cobbled street disappears into fog between low walls. An iron gate stands on the left.
   "5.2":
     file: images/5.2.webp
     remarks: ["5.2"]
@@ -968,6 +1005,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of folded paper gliders.
+  "5.232":
+    file: images/5.232.webp
+    remarks: ["5.232", "5.233"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Three bells hang in order of size from a rail on a boat. Cliffs rise across the water.
   "5.234":
     file: images/5.234.webp
     remarks: ["5.234", "5.2341"]
@@ -975,18 +1018,36 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a plane and a shaving.
+  "5.24":
+    file: images/5.24.webp
+    remarks: ["5.24", "5.241", "5.242"]
+    width: 2149
+    height: 732
+    alt: Pencil drawing. A stamp lies on its side beside seven fish shapes pressed into clay.
   "5.25":
     file: images/5.25.webp
     remarks: ["5.25", "5.251"]
     width: 1902
     height: 827
     alt: Pencil drawing. Wooden hoops of different sizes lean against a workshop wall.
+  "5.252":
+    file: images/5.252.webp
+    remarks: ["5.252"]
+    width: 1659
+    height: 948
+    alt: Pencil drawing. A flight of locks descends between grassy banks towards a broad stretch of water.
   "5.2521":
     file: images/5.2521.webp
     remarks: ["5.2521"]
     width: 1635
     height: 962
     alt: Pencil drawing. Five smooth stones lie in order of size on a wet plank by the reeds.
+  "5.2522":
+    file: images/5.2522.webp
+    remarks: ["5.2522", "5.2523"]
+    width: 2079
+    height: 756
+    alt: Pencil drawing. A row of wooden posts stretches into the mist along a wet road past stacks of timber.
   "5.253":
     file: images/5.253.webp
     remarks: ["5.253", "5.254"]
@@ -1022,6 +1083,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of open scissors.
+  "5.43":
+    file: images/5.43.webp
+    remarks: ["5.43", "5.44", "5.441", "5.442"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Rows of rafters cross the beams above sacks in a granary. Stripes of sunlight fall on the sacks.
   "5.45":
     file: images/5.45.webp
     remarks: ["5.45"]
@@ -1029,18 +1097,37 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of carving tools on a rack.
+  "5.451":
+    file: images/5.451.webp
+    remarks: ["5.451", "5.452"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A pair of boots stands on a corner bench beneath a row of empty pegs. Rain streaks the window.
   "5.453":
     file: images/5.453.webp
     remarks: ["5.453"]
     width: 1635
     height: 962
     alt: Pencil drawing. Twine trails across a workbench from a wooden spool. A float hangs on the wall, and a jetty extends into the lake outside.
+  "5.454":
+    file: images/5.454.webp
+    remarks: ["5.454", "5.4541"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A bell hangs under the eaves of a shed and casts a shadow on the boards beside it.
   "5.46":
     file: images/5.46.webp
     remarks: ["5.46"]
     width: 1659
     height: 948
     alt: Pencil drawing. A magnifying glass enlarges the frost crystals on a sheet of glass.
+  "5.461":
+    file: images/5.461.webp
+    remarks: ["5.461", "5.4611"]
+    width: 1922
+    height: 818
+    alt: Pencil drawing. One broad band of cloth holds three sacks together on a shelf.
   "5.47":
     file: images/5.47.webp
     remarks: ["5.47", "5.471", "5.4711"]
@@ -1054,6 +1141,12 @@ plates:
     width: 2021
     height: 778
     alt: Pencil drawing. A compass rests with one point at the centre of a circle and the other on its rim.
+  "5.4731":
+    file: images/5.4731.webp
+    remarks: ["5.4731", "5.4732", "5.47321"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A straight thread stretches between two pins. A tangle of loose thread lies beside it.
   "5.4733":
     file: images/5.4733.webp
     remarks: ["5.4733"]
@@ -1061,6 +1154,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a toy sailing boat between books.
+  "5.474":
+    file: images/5.474.webp
+    remarks: ["5.474", "5.475", "5.476"]
+    width: 1817
+    height: 866
+    alt: Pencil drawing. Parallel strings stretch from a row of tuning pins across the frame of a piano.
   "5.5":
     file: images/5.5.webp
     remarks: ["5.5"]
@@ -1075,6 +1174,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing. Five envelopes stand in a row beneath a round attic window. The middle envelope is open.
+  "5.502":
+    file: images/5.502.webp
+    remarks: ["5.502", "5.503"]
+    width: 1983
+    height: 793
+    alt: Pencil drawing. Three brass candle snuffers with long handles lie on a shelf beside a folded cloth.
   "5.51":
     file: images/5.51.webp
     remarks: ["5.51", "5.511"]
@@ -1088,6 +1193,13 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. A dark feather and a pale feather float beside the jetty.
+  "5.513":
+    file: images/5.513.webp
+    remarks: ["5.513", "5.514", "5.515", "5.5151"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. The shadows of a stone balustrade cross a flight of steps and reach the landing below.
   "5.52":
     file: images/5.52.webp
     remarks: ["5.52"]
@@ -1102,6 +1214,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a butterfly net by a jetty.
+  "5.524":
+    file: images/5.524.webp
+    remarks: ["5.524", "5.525"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Two round dishes stand side by side. One holds clay balls and the other is empty.
   "5.526":
     file: images/5.526.webp
     remarks: ["5.526"]
@@ -1109,6 +1227,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a net on the shore.
+  "5.5261":
+    file: images/5.5261.webp
+    remarks: ["5.5261", "5.5262"]
+    width: 2138
+    height: 736
+    alt: Pencil drawing. Two shafts of light fall across the paving at night beside a low stone kerb.
   "5.53":
     file: images/5.53.webp
     remarks: ["5.53"]
@@ -1123,6 +1247,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of two pine needles.
+  "5.5303":
+    file: images/5.5303.webp
+    remarks: ["5.5303"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A single channel winds past three stones on the sand and out to sea.
   "5.531":
     file: images/5.531.webp
     remarks: ["5.531", "5.532"]
@@ -1136,6 +1266,13 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. Two clear glass bottles stand on a sill overlooking the lake.
+  "5.533":
+    file: images/5.533.webp
+    remarks: ["5.533", "5.534", "5.535", "5.5351", "5.5352"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A shaft of light from a high window falls between rows of pews and makes a pattern across the aisle.
   "5.54":
     file: images/5.54.webp
     remarks: ["5.54", "5.541"]
@@ -1143,6 +1280,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of one envelope inside another.
+  "5.542":
+    file: images/5.542.webp
+    remarks: ["5.542"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A spoon in a glass on a train table appears to bend at the surface of the water.
   "5.5421":
     file: images/5.5421.webp
     remarks: ["5.5421", "5.5422"]
@@ -1171,6 +1314,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a ruler on a snowy shore.
+  "5.553":
+    file: images/5.553.webp
+    remarks: ["5.553", "5.554", "5.5541", "5.5542"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Three metal rods meet at a brass hub on a foundry floor. A furnace glows behind them.
   "5.555":
     file: images/5.555.webp
     remarks: ["5.555", "5.556"]
@@ -1178,6 +1327,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a divided wooden case.
+  "5.5561":
+    file: images/5.5561.webp
+    remarks: ["5.5561"]
+    width: 1610
+    height: 977
+    alt: Pencil drawing. A swallow flies above an empty cage on a terrace. Moonlight falls on the hills and the water beyond.
   "5.5562":
     file: images/5.5562.webp
     remarks: ["5.5562", "5.5563"]
@@ -1185,6 +1340,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a tree before a forest.
+  "5.557":
+    file: images/5.557.webp
+    remarks: ["5.557", "5.5571"]
+    width: 1942
+    height: 809
+    alt: Pencil drawing. Light from a skylight catches the edges of glass pieces in a shallow tray.
   "5.6":
     file: images/5.6.webp
     remarks: ["5.6"]
@@ -1199,6 +1360,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a lake through a porthole.
+  "5.62":
+    file: images/5.62.webp
+    remarks: ["5.62", "5.621"]
+    width: 1817
+    height: 866
+    alt: Pencil drawing. The open flaps of a tent frame a meadow under the stars. A glow rises between two hills.
   "5.63":
     file: images/5.63.webp
     remarks: ["5.63", "5.631", "5.632"]
@@ -1245,6 +1412,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing. Four wooden hoops lie one inside another on a workshop floor. A rowing boat rests on trestles near a tall window.
+  "6.021":
+    file: images/6.021.webp
+    remarks: ["6.021", "6.022", "6.03", "6.031"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A strip of folded paper extends from a box across a desk. The folds grow wider towards the right.
   "6.1":
     file: images/6.1.webp
     remarks: ["6.1", "6.11"]
@@ -1259,6 +1432,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of interlocking rings.
+  "6.113":
+    file: images/6.113.webp
+    remarks: ["6.113"]
+    width: 1706
+    height: 922
+    alt: Pencil drawing. Sunlight catches the keystone of an arch above a stone cellar floor.
   "6.12":
     file: images/6.12.webp
     remarks: ["6.12", "6.1201"]
@@ -1272,12 +1451,25 @@ plates:
     width: 1634
     height: 963
     alt: Pencil drawing. Three dominoes lie end to end on a boat seat. The numbers of dots match at both joins.
+  "6.1203":
+    file: images/6.1203.webp
+    remarks: ["6.1203", "6.121"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. An inkblot spreads symmetrically on either side of a crease in a sheet of paper. A screw press stands behind it.
   "6.122":
     file: images/6.122.webp
     remarks: ["6.122", "6.1221"]
     width: 1881
     height: 836
     alt: Pencil drawing. A pebble holds tracing paper over the right half of a boat drawing. The lines show through the paper.
+  "6.1222":
+    file: images/6.1222.webp
+    remarks: ["6.1222", "6.1223", "6.1224"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A thick braid passes through the buckle of a leather strap on a trunk in an attic.
   "6.123":
     file: images/6.123.webp
     remarks: ["6.123", "6.1231"]
@@ -1285,12 +1477,25 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a snowflake on wool.
+  "6.1232":
+    file: images/6.1232.webp
+    remarks: ["6.1232"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Rainwater pours from a tiled roof into a barrel. Rings spread across a puddle on the paving.
   "6.1233":
     file: images/6.1233.webp
     remarks: ["6.1233"]
     width: 1610
     height: 977
     alt: Pencil drawing. A coil of rope lies flat on the jetty beside a boat. A frayed end extends across the boards.
+  "6.124":
+    file: images/6.124.webp
+    remarks: ["6.124"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Wooden scaffolding surrounds a tall brick chimney. A stack of bricks stands at its foot.
   "6.125":
     file: images/6.125.webp
     remarks: ["6.125", "6.1251"]
@@ -1298,6 +1503,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a drawer containing string.
+  "6.126":
+    file: images/6.126.webp
+    remarks: ["6.126", "6.1261"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Water falls from one wooden trough to the next between the rocks and splashes into a pool.
   "6.1262":
     file: images/6.1262.webp
     remarks: ["6.1262", "6.1263", "6.1264"]
@@ -1305,6 +1517,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a compass and straightedge.
+  "6.1265":
+    file: images/6.1265.webp
+    remarks: ["6.1265", "6.127", "6.1271"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A ring of rounded stones encloses a pool with a fountain at its centre.
   "6.13":
     file: images/6.13.webp
     remarks: ["6.13"]
@@ -1325,6 +1543,12 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. A counting frame stands beside a closed book. Each of its three wires carries four beads.
+  "6.23":
+    file: images/6.23.webp
+    remarks: ["6.23", "6.231"]
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A tall narrow jug and a low round jug stand together on a stone sill.
   "6.232":
     file: images/6.232.webp
     remarks: ["6.232", "6.2321"]
@@ -1332,6 +1556,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of two parallel sticks.
+  "6.2322":
+    file: images/6.2322.webp
+    remarks: ["6.2322", "6.2323"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Two dark semicircles form a single disc where the cupboard doors meet.
   "6.233":
     file: images/6.233.webp
     remarks: ["6.233", "6.2331", "6.234", "6.2341"]
@@ -1344,6 +1574,13 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. A stone balances two weights on a pair of scales.
+  "6.241":
+    file: images/6.241.webp
+    remarks: ["6.241"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Four pears stand in two pairs on a cloth above an empty wicker basket.
   "6.3":
     file: images/6.3.webp
     remarks: ["6.3"]
@@ -1358,6 +1595,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a ball on a ramp.
+  "6.3211":
+    file: images/6.3211.webp
+    remarks: ["6.3211"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Meltwater winds around a boulder and falls over a ledge.
   "6.33":
     file: images/6.33.webp
     remarks: ["6.33", "6.34"]
@@ -1379,6 +1622,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a net over pebbles.
+  "6.35":
+    file: images/6.35.webp
+    remarks: ["6.35"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A colander rests on its side by an open window. Spots of sunlight punctuate its shadow.
   "6.36":
     file: images/6.36.webp
     remarks: ["6.36", "6.361"]
@@ -1386,6 +1635,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of clockwork gears.
+  "6.3611":
+    file: images/6.3611.webp
+    remarks: ["6.3611"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. Sand falls through an hourglass beside a tap dripping into a stone basin.
   "6.36111":
     file: images/6.36111.webp
     remarks: ["6.36111", "6.362"]
@@ -1412,12 +1668,24 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a sailboat on still water.
+  "6.374":
+    file: images/6.374.webp
+    remarks: ["6.374"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A parcel tied with string sits on a dry doorstep as rain falls beyond it.
   "6.375":
     file: images/6.375.webp
     remarks: ["6.375"]
     width: 1774
     height: 887
     alt: Pencil drawing. A ball casts a shadow in a patch of sunlight on the floor.
+  "6.3751":
+    file: images/6.3751.webp
+    remarks: ["6.3751"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Pale and dark panes of leaded glass form a fan on a wooden bench.
   "6.4":
     file: images/6.4.webp
     remarks: ["6.4"]
@@ -1432,6 +1700,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a ladder against a cabin.
+  "6.42":
+    file: images/6.42.webp
+    remarks: ["6.42", "6.421"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A mountain path passes a cairn as the sun rises over the ridge.
   "6.422":
     file: images/6.422.webp
     remarks: ["6.422", "6.423"]
@@ -1480,6 +1754,12 @@ plates:
     width: 1902
     height: 827
     alt: Pencil drawing. A ribbon trails from a closed book on a table beside an empty chair.
+  "6.521":
+    file: images/6.521.webp
+    remarks: ["6.521"]
+    width: 1635
+    height: 962
+    alt: Pencil drawing. A butterfly flies above the shore beside an empty chrysalis on a grass stem.
   "6.522":
     file: images/6.522.webp
     remarks: ["6.522"]
