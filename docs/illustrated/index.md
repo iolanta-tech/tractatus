@@ -561,6 +561,18 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. A track curves across the snow towards a cabin with lit windows, seen through a round opening in a stone wall.
+  "4.023":
+    file: images/4.023.webp
+    remarks: ["4.023"]
+    width: 2172
+    height: 702
+    alt: Pencil drawing. A map rests on a rock above a winding river. The same footbridge crosses the bend on the map and in the valley.
+  "4.024":
+    file: images/4.024.webp
+    remarks: ["4.024"]
+    width: 1610
+    height: 723
+    alt: Pencil drawing. Seedlings emerge at one end of a tray of soil beside two upturned pots. A misty window lights the shelf.
   "4.025":
     file: images/4.025.webp
     remarks: ["4.025", "4.026", "4.027"]
@@ -586,12 +598,25 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. A woollen mitten lies beside its own impression in the snow on a jetty.
+  "4.0411":
+    file: images/4.0411.webp
+    remarks: ["4.0411", "4.0412"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A stereoscope stands on an optician’s counter. Two photographs of the same mountain sit side by side beyond its eyepieces.
   "4.05":
     file: images/4.05.webp
     remarks: ["4.05", "4.06", "4.061"]
     width: 1774
     height: 887
     alt: Pencil drawing. A stone weighs down one pan of a balance. The empty pan hangs higher.
+  "4.062":
+    file: images/4.062.webp
+    remarks: ["4.062", "4.0621"]
+    width: 2172
+    height: 708
+    alt: Pencil drawing. A flower cut into a wooden mould rises in relief on a biscuit beside it. A rolling pin lies behind them.
   "4.063":
     file: images/4.063.webp
     remarks: ["4.063", "4.064"]
@@ -605,6 +630,12 @@ plates:
     width: 1860
     height: 846
     alt: Pencil drawing. A paper disc lies beside a matching hole in a sheet of card. The grid beneath shows through the hole.
+  "4.1":
+    file: images/4.1.webp
+    remarks: ["4.1", "4.11", "4.111"]
+    width: 1796
+    height: 876
+    alt: Pencil drawing. Seven mineral specimens rest in a tray with eight compartments. The second compartment in the lower row is empty.
   "4.112":
     file: images/4.112.webp
     remarks: ["4.112", "4.1121"]
@@ -631,6 +662,12 @@ plates:
     width: 1705
     height: 922
     alt: Pencil drawing. Sunlight through a window casts the grid of its bars across the floor of an empty room.
+  "4.1211":
+    file: images/4.1211.webp
+    remarks: ["4.1211", "4.1212", "4.1213"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A dark thread runs from a shuttle between the taut threads of a loom just above the woven cloth.
   "4.122":
     file: images/4.122.webp
     remarks: ["4.122"]
@@ -638,12 +675,25 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing. A dark pebble lies in clear ice. A line of bubbles follows its lower edge, and reeds rise from the snow nearby.
+  "4.1221":
+    file: images/4.1221.webp
+    remarks: ["4.1221", "4.123", "4.124"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A river winds through a mountain valley. Each ridge looks paler than the one in front of it.
   "4.1241":
     file: images/4.1241.webp
     remarks: ["4.1241", "4.125", "4.1251"]
     width: 1774
     height: 887
     alt: Pencil drawing. A forked twig stands in a hole in the workbench and casts a forked shadow across the wood.
+  "4.1252":
+    file: images/4.1252.webp
+    remarks: ["4.1252"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Stone steps wind round the outside of a tower beneath a curved iron rail.
   "4.126":
     file: images/4.126.webp
     remarks: ["4.126"]
@@ -651,6 +701,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing. A round fishing net hangs on the wall above two floats on a shelf. A wooden bucket stands on the stone floor.
+  "4.127":
+    file: images/4.127.webp
+    remarks: ["4.127", "4.1271"]
+    width: 1635
+    height: 962
+    alt: Pencil drawing. A violin rests on a bench beside an open case. The lining follows the outline of the violin.
   "4.1272":
     file: images/4.1272.webp
     remarks: ["4.1272"]
@@ -658,6 +714,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing. Three drawers stand open at different depths in a workshop cabinet.
+  "4.12721":
+    file: images/4.12721.webp
+    remarks: ["4.12721", "4.1273", "4.1274", "4.128"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A stone viaduct crosses a ravine above a stream. Its arches recede into mist along a curve.
   "4.2":
     file: images/4.2.webp
     remarks: ["4.2", "4.21", "4.211"]
@@ -677,12 +740,25 @@ plates:
     width: 1635
     height: 962
     alt: Pencil drawing. A wooden toy locomotive pulls an empty wagon past an open nursery door. Light falls across the rug beyond.
+  "4.241":
+    file: images/4.241.webp
+    remarks: ["4.241", "4.242", "4.243"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A path of broad slabs and a path of small cobbles meet at a well. A pail rests on its stone rim.
   "4.25":
     file: images/4.25.webp
     remarks: ["4.25", "4.26"]
     width: 1774
     height: 887
     alt: Pencil drawing. Light from a boathouse window falls on the lake. The shutters of the next window are closed.
+  "4.27":
+    file: images/4.27.webp
+    remarks: ["4.27", "4.28"]
+    width: 1752
+    height: 898
+    alt: Pencil drawing. Four oven chambers stand in a row. The first is shut, the second holds one loaf, the third is empty and the fourth holds two loaves.
   "4.3":
     file: images/4.3.webp
     remarks: ["4.3"]
@@ -710,12 +786,25 @@ plates:
     width: 2172
     height: 724
     alt: Pencil drawing. Playing cards lie in a fan on a train table. A single diamond shows on the top card. A light glows in the dark window.
+  "4.431":
+    file: images/4.431.webp
+    remarks: ["4.431"]
+    width: 1983
+    height: 793
+    alt: Pencil drawing. A sieve spans a wooden bin. Stones remain on the mesh and a mound of fine sand collects below.
   "4.44":
     file: images/4.44.webp
     remarks: ["4.44", "4.441"]
     width: 1774
     height: 887
     alt: Pencil drawing. Three oil lamps stand on a sill above the lake at dusk. Only the lamp on the right burns.
+  "4.442":
+    file: images/4.442.webp
+    remarks: ["4.442", "4.45"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A path climbs a rocky headland to a lighthouse. A beam of light cuts across the fog above breaking waves.
   "4.46":
     file: images/4.46.webp
     remarks: ["4.46"]
@@ -730,6 +819,13 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of two rings.
+  "4.462":
+    file: images/4.462.webp
+    remarks: ["4.462", "4.463"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A shaft of sunlight reaches the straw on a barn floor. One cup stands upright in the shade and another sits upside down in the light.
   "4.464":
     file: images/4.464.webp
     remarks: ["4.464", "4.465"]
@@ -737,6 +833,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of light through a shutter.
+  "4.466":
+    file: images/4.466.webp
+    remarks: ["4.466"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. The teeth of two iron wheels mesh between the hubs on a wooden board.
   "4.5":
     file: images/4.5.webp
     remarks: ["4.5"]
@@ -764,6 +866,13 @@ plates:
     width: 1774
     height: 887
     alt: Pencil drawing. Three bowls rest on a shelf. A fourth stands on the table below.
+  "5.02":
+    file: images/5.02.webp
+    remarks: ["5.02", "5.1"]
+    own_page: true
+    width: 1122
+    height: 1402
+    alt: Pencil drawing. A bag spills coffee beans beside a hand mill. Ground coffee fills its open drawer above a shelf of earthenware.
   "5.101":
     file: images/5.101.webp
     remarks: ["5.101"]
