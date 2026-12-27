@@ -1,6 +1,6 @@
 import unittest
 
-from tractatus.macros import _sheets
+from tractatus.macros import _place, _sheets
 
 
 class PlatesTest(unittest.TestCase):
@@ -12,6 +12,24 @@ class PlatesTest(unittest.TestCase):
         for height in (None, 0.55, "abc", "-5%", "150%"):
             with self.subTest(height=height), self.assertRaisesRegex(ValueError, "Plate 1.1 .*words_from"):
                 _sheets({"1.1": {"remarks": ["1.1"], "words_from": height}}, ["1", "1.1"])
+
+    def test_words_above_a_drawing_end_below_their_start(self):
+        for end in (None, 0.27, "150%", "8%", "5%"):
+            with self.subTest(end=end), self.assertRaisesRegex(ValueError, "Plate 1.1 .*words_to"):
+                _sheets({"1.1": {"remarks": ["1.1"], "words_from": "8%", "words_to": end}}, ["1", "1.1"])
+
+    def test_words_above_a_drawing_cannot_continue(self):
+        plate = {"remarks": ["1.1"], "words_from": "8%", "words_to": "27%", "continued": True}
+        with self.assertRaisesRegex(ValueError, "Plate 1.1 .*continue"):
+            _sheets({"1.1": plate}, ["1", "1.1"])
+
+    def test_the_words_follow_a_wide_drawing(self):
+        plate = {"remarks": ["1.1"], "width": 1500, "height": 600}
+        self.assertEqual(_sheets({"1.1": plate}, ["1", "1.1"])[0], {"1.1": plate})
+        start, drawing = _place(plate)
+        self.assertAlmostEqual(drawing, 0.3)
+        self.assertAlmostEqual(start, 0.33)
+        self.assertAlmostEqual(_place(plate | {"words_from": "40%"})[0], 0.4)
 
 
 if __name__ == "__main__":
