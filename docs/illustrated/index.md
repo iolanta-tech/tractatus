@@ -1405,6 +1405,6 @@ By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLo
 
 {{ edition_metadata() }}
 
-<p class="print-book" markdown><button class="md-button" type="button" onclick="loadPrintFonts().then(() => print())">:material-printer: Print as a book</button></p>
+<p class="download-book" markdown><a id="download-book" class="md-button" href="https://github.com/iolanta-tech/tractatus/releases/download/book/tractatus-pears-mcguinness.pdf">:material-download: Download as a PDF book</a></p>
 
 {{ illustrated_text() }}
