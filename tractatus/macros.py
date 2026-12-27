@@ -186,6 +186,19 @@ def _from_subdirectory(html):
     return re.sub(r'(href|src)="(?=(?:sources|editions)/)', r'\1="../', html)
 
 
+def _share(percentage):
+    return float(percentage.removesuffix("%")) / 100
+
+
+def _place(plate):
+    """Tell where the words of a shared plate start, and how high a wide drawing is, as shares of the page."""
+    if plate.get("width", 0) <= plate.get("height", 0):
+        return _share(plate["words_from"]), None
+    # The page has the shape 3:4, and the drawing has its full width.
+    height = plate["height"] / plate["width"] * 3 / 4
+    return (_share(plate["words_from"]) if "words_from" in plate else height + 0.03), height
+
+
 def _sheets(plates, numbers):
     """Map the first and last remark of each plate that several remarks share to the plate."""
     first, last, taken = {}, {}, set()
@@ -196,8 +209,18 @@ def _sheets(plates, numbers):
         start = numbers.index(number)
         if not remarks or remarks != numbers[start:start + len(remarks)]:
             raise ValueError(f"Plate {number} needs consecutive remarks, starting with {number}: {remarks}")
-        if not re.fullmatch(r"\d{1,2}(\.\d+)?%", str(plate.get("words_from"))):
+        wide = plate.get("width", 0) > plate.get("height", 0)
+        if not (wide and "words_from" not in plate) and not re.fullmatch(
+            r"\d{1,2}(\.\d+)?%", str(plate.get("words_from"))
+        ):
             raise ValueError(f"Plate {number} needs `words_from`, a percentage below 100%: {plate.get('words_from')}")
+        if "words_to" in plate and not (
+            re.fullmatch(r"\d{1,2}(\.\d+)?%", str(plate["words_to"]))
+            and _share(plate["words_from"]) < _share(plate["words_to"])
+        ):
+            raise ValueError(f"Plate {number} needs `words_to`, a percentage above `words_from`: {plate['words_to']}")
+        if "words_to" in plate and plate.get("continued"):
+            raise ValueError(f"Plate {number} has its words above the drawing, so they cannot continue on the next page")
         shared = (set(plates) - {number} | taken) & set(remarks)
         if shared:
             raise ValueError(f"Plate {number} has remarks of another plate: {sorted(shared)}")
@@ -274,9 +297,17 @@ def define_env(env):
             level = _remark_level(number, grouped)
             fragment = remark_number
             if number in first:
-                share = float(first[number]["words_from"].removesuffix("%")) / 100
-                kind = "sheet continued" if first[number].get("continued") else "sheet"
-                output.append(f'<div class="{kind}" style="--words-from: {share:g}">{_plate(first[number])}')
+                plate = first[number]
+                kind = "sheet continued" if plate.get("continued") else "sheet"
+                start, drawing = _place(plate)
+                place = f"--words-from: {start:g}"
+                if drawing:
+                    kind += " wide"
+                    place += f"; --drawing: {drawing:g}"
+                if "words_to" in plate:
+                    kind += " words-above"
+                    place += f"; --words-to: {_share(plate['words_to']):g}"
+                output.append(f'<div class="{kind}" style="{place}">{_plate(plate)}')
             output.append(
                 f'<div class="remark" id="{fragment}" data-remark="{remark_number}" data-level="{level}">'
                 f'<span class="remark-legacy-anchor" id="remark-{remark_number}"></span>'
