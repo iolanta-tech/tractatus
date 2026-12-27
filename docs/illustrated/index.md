@@ -224,10 +224,9 @@ plates:
   "2.2":
     file: images/2.2.webp
     remarks: ["2.2", "2.201"]
-    words_from: 74%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a framed picture that leans against a plain wall. The picture shows the jetty from above, with the boat tied to its middle arm.
+    width: 1561
+    height: 1008
+    alt: Pencil drawing. A framed picture leans against the wall on a chest beside a scarf. In the picture a rowing boat is tied to the middle arm of a jetty.
   "2.202":
     file: images/2.202.webp
     remarks: ["2.202", "2.203", "2.21", "2.22"]
@@ -266,24 +265,21 @@ plates:
   "3.03":
     file: images/3.03.webp
     remarks: ["3.03", "3.031"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a diagonal string across a wooden frame.
+    width: 1681
+    height: 936
+    alt: Pencil drawing. A single thread runs diagonally between opposite corners of an empty wooden frame in an attic. Sunlight enters through a round vent.
   "3.032":
     file: images/3.032.webp
     remarks: ["3.032", "3.0321"]
-    words_from: 62%
-    width: 1122
-    height: 1402
-    alt: Line drawing of an impossible figure. Three round prongs on the left become two square beams on the right, and the middle prong becomes the gap between them.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A pencil lies across the edge of a sheet on a table. In the drawing three round prongs on the left become two square beams on the right. The middle prong ends in the gap between them.
   "3.04":
     file: images/3.04.webp
     remarks: ["3.04", "3.05"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two halves of a walnut shell.
+    width: 1682
+    height: 935
+    alt: Pencil drawing. Two halves of a walnut shell lie open on a kitchen table. A bowl of whole walnuts stands near the window.
   "3.1":
     file: images/3.1.webp
     remarks: ["3.1", "3.11"]
@@ -294,10 +290,9 @@ plates:
   "3.12":
     file: images/3.12.webp
     remarks: ["3.12"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of bird tracks in snow.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A trail of bird tracks crosses fresh snow past fallen apples towards a woven fence in a misty orchard.
   "3.13":
     file: images/3.13.webp
     remarks: ["3.13"]
@@ -307,10 +302,9 @@ plates:
   "3.14":
     file: images/3.14.webp
     remarks: ["3.14", "3.141", "3.142"]
-    words_from: 48%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a pine cone, a pebble and a feather.
+    width: 1859
+    height: 846
+    alt: Pencil drawing. A pine cone, a pebble and a striped feather lie on a flat rock beside a stream.
   "3.143":
     file: images/3.143.webp
     remarks: ["3.143"]
@@ -327,10 +321,9 @@ plates:
   "3.1432":
     file: images/3.1432.webp
     remarks: ["3.1432", "3.144"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a weather vane on a roof.
+    width: 1683
+    height: 935
+    alt: Pencil drawing. An arrow on a weather vane points to the right above a tiled roof. Smoke from two chimneys blows to the left.
   "3.2":
     file: images/3.2.webp
     remarks: ["3.2", "3.201", "3.202"]
@@ -347,10 +340,9 @@ plates:
   "3.23":
     file: images/3.23.webp
     remarks: ["3.23"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a magnifying glass over a rope.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A magnifying glass enlarges the twisted strands of a rope beside a folded sail.
   "3.24":
     file: images/3.24.webp
     remarks: ["3.24"]
@@ -385,10 +377,9 @@ plates:
   "3.31":
     file: images/3.31.webp
     remarks: ["3.31", "3.311", "3.312"]
-    words_from: 29%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a gap in a row of blocks.
+    width: 2172
+    height: 640
+    alt: Pencil drawing. A gap the width of one block interrupts a row of wooden blocks beside a stack of books.
   "3.313":
     file: images/3.313.webp
     remarks: ["3.313", "3.314"]
@@ -398,10 +389,9 @@ plates:
   "3.315":
     file: images/3.315.webp
     remarks: ["3.315", "3.316"]
-    words_from: 34%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a branching tree.
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A bare tree divides into two large limbs above a snowy field. Smaller trees stand along the horizon.
   "3.317":
     file: images/3.317.webp
     remarks: ["3.317", "3.318"]
@@ -430,10 +420,9 @@ plates:
   "3.325":
     file: images/3.325.webp
     remarks: ["3.325", "3.326", "3.327"]
-    words_from: 38%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of keys hanging from a rack.
+    width: 2061
+    height: 763
+    alt: Pencil drawing. Five keys hang from hooks beside an open door. Railway tracks run past the empty platform outside.
   "3.328":
     file: images/3.328.webp
     remarks: ["3.328"]
@@ -450,10 +439,9 @@ plates:
   "3.331":
     file: images/3.331.webp
     remarks: ["3.331", "3.332"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of nested wooden boxes.
+    width: 1706
+    height: 922
+    alt: Pencil drawing. Three wooden crates fit one inside another on straw beside an orchard stall. Apples lie in front of them.
   "3.333":
     file: images/3.333.webp
     remarks: ["3.333", "3.334"]
@@ -463,10 +451,9 @@ plates:
   "3.34":
     file: images/3.34.webp
     remarks: ["3.34", "3.341"]
-    words_from: 43%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of paper and wooden boats.
+    width: 2003
+    height: 785
+    alt: Pencil drawing. A folded paper boat and a wooden toy sailboat float side by side in a puddle along a kerb.
   "3.3411":
     file: images/3.3411.webp
     remarks: ["3.3411", "3.342"]
@@ -553,10 +540,9 @@ plates:
   "4.014":
     file: images/4.014.webp
     remarks: ["4.014"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a gramophone and record.
+    width: 1728
+    height: 910
+    alt: Pencil drawing. A needle touches the record on a gramophone beside empty sleeves on a ballroom floor. Rain falls outside the open doors.
   "4.0141":
     file: images/4.0141.webp
     remarks: ["4.0141", "4.015"]
@@ -572,17 +558,15 @@ plates:
   "4.02":
     file: images/4.02.webp
     remarks: ["4.02", "4.021", "4.022"]
-    words_from: 51%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a cabin seen through a circular opening.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A track curves across the snow towards a cabin with lit windows, seen through a round opening in a stone wall.
   "4.025":
     file: images/4.025.webp
     remarks: ["4.025", "4.026", "4.027"]
-    words_from: 38%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a seedling emerging from a seed.
+    width: 2117
+    height: 743
+    alt: Pencil drawing. Rain falls on a bean sprouting beside an overturned flowerpot. Drops cling to the edges of two leaves.
   "4.03":
     file: images/4.03.webp
     remarks: ["4.03", "4.031", "4.0311"]
@@ -593,10 +577,9 @@ plates:
   "4.0312":
     file: images/4.0312.webp
     remarks: ["4.0312", "4.032"]
-    words_from: 47%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of beads on a string.
+    width: 1839
+    height: 855
+    alt: Pencil drawing. A strand of glass beads runs between two spools across folded cloth by a window.
   "4.04":
     file: images/4.04.webp
     remarks: ["4.04", "4.041"]
@@ -619,10 +602,9 @@ plates:
   "4.0641":
     file: images/4.0641.webp
     remarks: ["4.0641"]
-    words_from: 46%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a paper disc beside a circular opening.
+    width: 1860
+    height: 846
+    alt: Pencil drawing. A paper disc lies beside a matching hole in a sheet of card. The grid beneath shows through the hole.
   "4.112":
     file: images/4.112.webp
     remarks: ["4.112", "4.1121"]
@@ -633,10 +615,9 @@ plates:
   "4.1122":
     file: images/4.1122.webp
     remarks: ["4.1122", "4.113", "4.114", "4.115", "4.116"]
-    words_from: 29%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a fence beside the lake.
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A fence with two rails follows the grassy shore of the lake into fog.
   "4.12":
     file: images/4.12.webp
     remarks: ["4.12"]
@@ -647,10 +628,9 @@ plates:
   "4.121":
     file: images/4.121.webp
     remarks: ["4.121"]
-    words_from: 53%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a window lattice and its shadow.
+    width: 1705
+    height: 922
+    alt: Pencil drawing. Sunlight through a window casts the grid of its bars across the floor of an empty room.
   "4.122":
     file: images/4.122.webp
     remarks: ["4.122"]
@@ -688,17 +668,15 @@ plates:
   "4.22":
     file: images/4.22.webp
     remarks: ["4.22", "4.221", "4.2211", "4.23"]
-    words_from: 32%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a row of wooden blocks.
+    width: 2172
+    height: 640
+    alt: Pencil drawing. Six wooden blocks touch in a row on a table. Each has a different shape cut into its top. A strip of paper curls behind them.
   "4.24":
     file: images/4.24.webp
     remarks: ["4.24"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a wooden train.
+    width: 1635
+    height: 962
+    alt: Pencil drawing. A wooden toy locomotive pulls an empty wagon past an open nursery door. Light falls across the rug beyond.
   "4.25":
     file: images/4.25.webp
     remarks: ["4.25", "4.26"]
@@ -729,10 +707,9 @@ plates:
   "4.411":
     file: images/4.411.webp
     remarks: ["4.411", "4.42", "4.43"]
-    words_from: 34%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a fan of cards.
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Playing cards lie in a fan on a train table. A single diamond shows on the top card. A light glows in the dark window.
   "4.44":
     file: images/4.44.webp
     remarks: ["4.44", "4.441"]
