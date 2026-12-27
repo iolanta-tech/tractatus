@@ -19,8 +19,25 @@ These rules cover the pages of the book. For the drawings, read
 5. **Vary the view.** Before you add a plate, compare it with its neighbours. Change
    the distance, the angle, or the subject, unless the repetition is the idea.
 6. **Keep words with their drawing.** A plate shows the remarks that it belongs to,
-   on the same page. Only a remark that is too long for one page continues on
-   the next one.
+   on the same page. A drawing with a page of its own stands directly before them.
+7. **Keep each remark on one page.** A remark must not break between two pages when
+   it fits on one. See [Page breaks](#page-breaks).
+
+## Page breaks
+
+The print stylesheet moves a remark that does not fit to the next page. You choose
+the plates so that this leaves few gaps. Judge by the edition with the longest words.
+
+- **A long remark with a plate:** set `own_page: true`. In print, the drawing gets a
+  page of its own and the remark starts on the next page. Let the drawing fill that
+  page and leave out `words_from`. On a screen the words then follow the drawing.
+- **A remark that almost fits:** make the drawing lower until all the words fit below it.
+- **Too many remarks on a plate:** end `remarks` earlier and give the next remark
+  a plate of its own.
+- **A page left mostly empty:** put a plate at the remark that moved to the next page, or
+  add a remark to the plate before it. Do not close the gap with a broken remark.
+- **A remark longer than a page:** some editions have a few of them, such as 6.341.
+  Only these can break. Their words start at the top of a page.
 
 ## Wide drawings
 
@@ -40,5 +57,5 @@ The plate for 2.012 is the example: it follows 2.011, the same cleat without the
 ## Check
 
 Run `j print-book` to print every edition into `books/`, or `j print-book german` for
-one. Look at the changed plate and both its neighbours in the PDF. Check the page on
-a narrow screen too.
+one. Look at the changed plate and both its neighbours in the PDF. Look for a page
+that starts in the middle of a remark. Check the page on a narrow screen too.
