@@ -13,6 +13,7 @@
   const article = document.querySelector("article");
   const remarks = Array.from(document.querySelectorAll("[data-remark]"));
   const credits = document.querySelector(".edition-metadata");
+  const download = document.querySelector("#download-book");
   const available = new Set(Array.from(primary.options, option => option.value));
   const terms = JSON.parse(controls.dataset.terms ?? "{}");
   const key = "tractatus.editions";
@@ -129,6 +130,7 @@
     }
     const firstCredit = credits.querySelector(`[data-edition="${primary.value}"]`);
     if (firstCredit && firstCredit !== credits.firstElementChild) credits.prepend(firstCredit);
+    if (download) download.href = new URL(`tractatus-${primary.value}.pdf`, download.href).href;
     for (const option of secondary.options) option.disabled = option.value === primary.value;
     const target = document.getElementById(location.hash.slice(1))?.closest("[data-remark]");
     if (selected && target && active && !terms[active].numbers.includes(target.id)) active = "";

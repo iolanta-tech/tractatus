@@ -16,7 +16,7 @@
 
 html, body { background: var(--paper); print-color-adjust: exact; }
 .md-header, .md-sidebar, .md-footer, .md-skip, .headerlink, .copy-link,
-.source-page, .print-book, .footnote-backref, h1 .twemoji { display: none !important; }
+.source-page, .download-book, .footnote-backref, h1 .twemoji { display: none !important; }
 .md-main__inner, .md-content, .md-content__inner { display: block; max-width: none; margin: 0; padding: 0 !important; }
 .md-content__inner::before { display: none; }
 article.md-typeset {

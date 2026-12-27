@@ -68,8 +68,8 @@ article.md-typeset {
 @media screen {
   .md-content__inner { container-type: inline-size; }
   article.md-typeset { --line: 1.5; --text: clamp(.95rem, .8rem + .6vw, 1.1rem); font-size: var(--text); }
-  .md-typeset .print-book { margin: 1.2rem 0 2rem; text-align: center; }
-  .md-typeset .print-book button { padding: .4em 1em; border-width: 1px; font-size: .8rem; cursor: pointer; }
+  .md-typeset .download-book { margin: 1.2rem 0 2rem; text-align: center; }
+  .md-typeset .download-book a { padding: .4em 1em; border-width: 1px; font-size: .8rem; }
   .md-typeset .remark { grid-template-columns: 3.6em minmax(0, 1fr); column-gap: .7em; }
 }
 
