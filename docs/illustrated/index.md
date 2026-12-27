@@ -119,7 +119,7 @@ plates:
     file: images/2.0233.webp
     remarks: ["2.0233", "2.02331"]
     words_from: 59%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of two pale pebbles side by side in shallow water. They have the same size and shape.
@@ -456,7 +456,7 @@ plates:
     file: images/4.002.webp
     remarks: ["4.002"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a coat hanging on a peg.
@@ -499,7 +499,7 @@ plates:
     file: images/4.03.webp
     remarks: ["4.03", "4.031", "4.0311"]
     words_from: 72%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of two small rowing boats on open water, seen from above. A rope joins them bow to stern, and thin lines lead away from the first boat.
@@ -528,7 +528,7 @@ plates:
     file: images/4.063.webp
     remarks: ["4.063", "4.064"]
     words_from: 62%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a small black spot of ink on a sheet of paper. An old glass dropper lies above it and casts a long shadow.
@@ -543,7 +543,7 @@ plates:
     file: images/4.112.webp
     remarks: ["4.112", "4.1121"]
     words_from: 75%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a misted window. Through a streak that was wiped clear on one pane, a jetty on the lake shows sharply.
@@ -572,7 +572,7 @@ plates:
     file: images/4.122.webp
     remarks: ["4.122"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a pebble in ice.
@@ -587,7 +587,7 @@ plates:
     file: images/4.126.webp
     remarks: ["4.126"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a hoop with netting.
@@ -595,7 +595,7 @@ plates:
     file: images/4.1272.webp
     remarks: ["4.1272"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of open wooden drawers.
@@ -638,7 +638,7 @@ plates:
     file: images/4.31.webp
     remarks: ["4.31"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of two switches.
@@ -667,7 +667,7 @@ plates:
     file: images/4.46.webp
     remarks: ["4.46"]
     words_from: 72%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a garden wall by the lake, with an open wooden gate next to an arch that is filled with bricks.
@@ -689,7 +689,7 @@ plates:
     file: images/4.5.webp
     remarks: ["4.5"]
     words_from: 72%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of an old wooden screw press in a workshop by the lake. An empty sheet of paper lies flat under the raised plate.
@@ -718,7 +718,7 @@ plates:
     file: images/5.101.webp
     remarks: ["5.101"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a divided chest with pebbles.
@@ -789,7 +789,7 @@ plates:
     file: images/5.154.webp
     remarks: ["5.154"]
     words_from: 76%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a clay urn filled with black and white balls on a table by the lake. One white ball lies on the table next to it.
@@ -846,7 +846,7 @@ plates:
     file: images/5.3.webp
     remarks: ["5.3"]
     words_from: 76%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a workbench under a lamp, with a photographic negative of a bare tree next to its print. Dark and light change places between the two.
@@ -896,7 +896,7 @@ plates:
     file: images/5.47.webp
     remarks: ["5.47", "5.471", "5.4711"]
     words_from: 78%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of an empty type case with many compartments of different sizes on a sloping table by the lake. Bare branches cast shadows on it.
@@ -925,7 +925,7 @@ plates:
     file: images/5.501.webp
     remarks: ["5.501"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a row of envelopes.
@@ -1010,7 +1010,7 @@ plates:
     file: images/5.5423.webp
     remarks: ["5.5423"]
     words_from: 71%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of an open wire cube with twelve equal edges. It hangs level on four threads in front of a window on the lake.
@@ -1018,7 +1018,7 @@ plates:
     file: images/5.55.webp
     remarks: ["5.55", "5.551"]
     words_from: 75%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a fishing net on a snowy jetty. It hangs over the edge and disappears into dark water.
@@ -1103,7 +1103,7 @@ plates:
     file: images/6.02.webp
     remarks: ["6.02"]
     words_from: 29%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of nested hoops.
@@ -1125,7 +1125,7 @@ plates:
     file: images/6.12.webp
     remarks: ["6.12", "6.1201"]
     words_from: 74%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a half-built rowing boat in a workshop. Its bare ribs show the shape of the hull.
@@ -1238,7 +1238,7 @@ plates:
     file: images/6.341.webp
     remarks: ["6.341", "6.342"]
     words_from: 74%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of a wooden frame with a square net of threads over a sheet of paper with irregular ink spots, seen from above on a snowy shore.
@@ -1316,7 +1316,7 @@ plates:
     file: images/6.43.webp
     remarks: ["6.43", "6.431", "6.4311"]
     words_from: 77%
-    continued: true
+    own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing of an open window on the lake at a low sun. An empty chair stands in front of it and casts a long shadow across the floor.
