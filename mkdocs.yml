@@ -14,7 +14,6 @@ nav:
   - illustrated/index.md
   - Project:
       - project/index.md
-      - Roadmap: project/roadmap/index.md
       - Decisions: project/decisions/index.md
       - Sources: project/decisions/use-published-editions.md
       - Reuse: project/reuse.md
@@ -40,11 +39,7 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.superfences
 exclude_docs: |
   **/AGENTS.md
   /sources/iowa-map-bundle.js.txt
