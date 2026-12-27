@@ -22,6 +22,12 @@ These rules cover the pages of the book. For the drawings, read
    on the same page. Only a remark that is too long for one page continues on
    the next one.
 
+## Wide drawings
+
+A picture file that is wider than high holds only the drawing. The layout puts it
+at the top of the page, across the full width, and starts the words 3% of the page
+below it. Leave out `words_from`. Set it only to move the words further down.
+
 ## Words above a drawing
 
 In the plate entry in [index.md](index.md), `words_from` is the height where the
@@ -33,5 +39,6 @@ The plate for 2.012 is the example: it follows 2.011, the same cleat without the
 
 ## Check
 
-Print every edition and look at the changed plate and both its neighbours. Check the
-page on a narrow screen too.
+Run `j print-book` to print every edition into `books/`, or `j print-book german` for
+one. Look at the changed plate and both its neighbours in the PDF. Check the page on
+a narrow screen too.
