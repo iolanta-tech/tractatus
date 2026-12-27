@@ -193,7 +193,8 @@ def _share(percentage):
 def _place(plate):
     """Tell where the words of a shared plate start, and how high a wide drawing is, as shares of the page."""
     if plate.get("width", 0) <= plate.get("height", 0):
-        return _share(plate["words_from"]), None
+        # Without `words_from`, the drawing fills its page and the words follow it.
+        return (_share(plate["words_from"]) if "words_from" in plate else 1.03), None
     # The page has the shape 3:4, and the drawing has its full width.
     height = plate["height"] / plate["width"] * 3 / 4
     return (_share(plate["words_from"]) if "words_from" in plate else height + 0.03), height
@@ -209,18 +210,19 @@ def _sheets(plates, numbers):
         start = numbers.index(number)
         if not remarks or remarks != numbers[start:start + len(remarks)]:
             raise ValueError(f"Plate {number} needs consecutive remarks, starting with {number}: {remarks}")
+        if "words_to" in plate and plate.get("own_page"):
+            raise ValueError(f"Plate {number} has its words above the drawing, so it cannot have a page of its own")
         wide = plate.get("width", 0) > plate.get("height", 0)
-        if not (wide and "words_from" not in plate) and not re.fullmatch(
+        if not ((wide or plate.get("own_page")) and "words_from" not in plate) and not re.fullmatch(
             r"\d{1,2}(\.\d+)?%", str(plate.get("words_from"))
         ):
             raise ValueError(f"Plate {number} needs `words_from`, a percentage below 100%: {plate.get('words_from')}")
         if "words_to" in plate and not (
             re.fullmatch(r"\d{1,2}(\.\d+)?%", str(plate["words_to"]))
+            and "words_from" in plate
             and _share(plate["words_from"]) < _share(plate["words_to"])
         ):
             raise ValueError(f"Plate {number} needs `words_to`, a percentage above `words_from`: {plate['words_to']}")
-        if "words_to" in plate and plate.get("continued"):
-            raise ValueError(f"Plate {number} has its words above the drawing, so they cannot continue on the next page")
         shared = (set(plates) - {number} | taken) & set(remarks)
         if shared:
             raise ValueError(f"Plate {number} has remarks of another plate: {sorted(shared)}")
@@ -293,7 +295,7 @@ def define_env(env):
             fragment = remark_number
             if number in first:
                 plate = first[number]
-                kind = "sheet continued" if plate.get("continued") else "sheet"
+                kind = "sheet own-page" if plate.get("own_page") else "sheet"
                 start, drawing = _place(plate)
                 place = f"--words-from: {start:g}"
                 if drawing:
