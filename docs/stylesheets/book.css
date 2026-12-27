@@ -140,6 +140,7 @@ article.md-typeset {
 /* Words that are too long to stand below their drawing start on the next page. The
    drawing has a page of its own. */
 .sheet.own-page { display: contents; }
+.sheet.own-page::after { display: none; }
 .sheet.own-page .remark { page: text; }
 .sheet.own-page .remark::before { display: block; }
 .md-typeset .sheet.own-page > .plate {
