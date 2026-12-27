@@ -48,10 +48,9 @@ plates:
   "2.0121":
     file: images/2.0121.webp
     remarks: ["2.0121"]
-    words_from: 30%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a wooden rowing boat suspended against blank paper. A short rope hangs from the bow and ends in a loop.
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A rowing boat hangs in the air above the lake. A frayed rope trails from the bow, and a shadow lies on the water below.
   "2.0122":
     file: images/2.0122.webp
     remarks: ["2.0122", "2.0123"]
@@ -111,15 +110,13 @@ plates:
   "2.0231":
     file: images/2.0231.webp
     remarks: ["2.0231", "2.0232"]
-    words_from: 53%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a glass prism on a windowsill. A faint fan of colour spreads across the wood.
+    width: 1831
+    height: 859
+    alt: Pencil drawing of a narrow beam of sunlight passing through a slit in a closed shutter. A glass prism bends the light into a small fan of colour on the sill.
   "2.0233":
     file: images/2.0233.webp
     remarks: ["2.0233", "2.02331"]
-    words_from: 59%
-    own_page: true
+    words_from: 50%
     width: 1122
     height: 1402
     alt: Pencil drawing of two pale pebbles side by side in shallow water. They have the same size and shape.
@@ -147,10 +144,9 @@ plates:
   "2.033":
     file: images/2.033.webp
     remarks: ["2.033", "2.034"]
-    words_from: 48%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two chains on a jetty, one bent and one straight.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Two short chains lie on jetty boards, each fastened at one end. The upper chain curves and the lower one runs straight.
   "2.04":
     file: images/2.04.webp
     remarks: ["2.04", "2.05"]
@@ -175,10 +171,9 @@ plates:
   "2.131":
     file: images/2.131.webp
     remarks: ["2.131", "2.14", "2.141"]
-    words_from: 46%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a paper lake with small stones and a model boat.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A rowing boat floats on the lake. Across its seats lies a drawing of the same boat with a smaller drawing inside it.
   "2.15":
     file: images/2.15.webp
     remarks: ["2.15", "2.151", "2.1511"]
@@ -196,10 +191,9 @@ plates:
   "2.1514":
     file: images/2.1514.webp
     remarks: ["2.1514", "2.1515"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a plumb line hanging from a roof beam.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A plumb line hangs from a beam above a nail on the workbench. A jetty extends into the lake beyond.
   "2.16":
     file: images/2.16.webp
     remarks: ["2.16", "2.161"]
@@ -214,20 +208,24 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a wire pyramid casting a triangular shadow.
+  "2.173":
+    file: images/2.173.webp
+    remarks: ["2.173", "2.174"]
+    width: 1635
+    height: 962
+    alt: Pencil drawing. An empty wooden frame stands on a windowsill. An island lies within the frame as seen from the room.
   "2.18":
     file: images/2.18.webp
     remarks: ["2.18", "2.181"]
-    words_from: 68%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a workbench with a sheet of paper on it. The sheet shows a rowing boat from above, and a pencil and a wood shaving lie on its edge.
+    width: 1586
+    height: 992
+    alt: Pencil drawing. Three boats lie at a jetty, two together and one apart. Three knots in a cord on the boards have the same spacing.
   "2.182":
     file: images/2.182.webp
     remarks: ["2.182", "2.19"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of an island framed by an empty frame on a jetty.
+    width: 1635
+    height: 962
+    alt: Pencil drawing. A cord lies across a sketch of three boats. Each knot rests on a drawn boat.
   "2.2":
     file: images/2.2.webp
     remarks: ["2.2", "2.201"]
@@ -305,6 +303,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of bird tracks in snow.
+  "3.13":
+    file: images/3.13.webp
+    remarks: ["3.13"]
+    width: 1817
+    height: 866
+    alt: Pencil drawing. Sunlight falls inside an empty wooden box on a workbench. A boat rests on supports behind it.
   "3.14":
     file: images/3.14.webp
     remarks: ["3.14", "3.141", "3.142"]
@@ -312,6 +316,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a pine cone, a pebble and a feather.
+  "3.143":
+    file: images/3.143.webp
+    remarks: ["3.143"]
+    width: 1610
+    height: 977
+    alt: Pencil drawing. A king, a knight and a pawn stand on a chessboard by the lake.
   "3.1431":
     file: images/3.1431.webp
     remarks: ["3.1431"]
@@ -336,10 +346,9 @@ plates:
   "3.203":
     file: images/3.203.webp
     remarks: ["3.203", "3.21", "3.22", "3.221"]
-    words_from: 43%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a blank metal plate on wood.
+    width: 1860
+    height: 845
+    alt: Pencil drawing. A wooden box with a blank metal plate on its front stands between books on a shelf.
   "3.23":
     file: images/3.23.webp
     remarks: ["3.23"]
@@ -347,13 +356,30 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a magnifying glass over a rope.
+  "3.24":
+    file: images/3.24.webp
+    remarks: ["3.24"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A wooden clothes peg grips a fold of cloth on a line above the lake. A jetty extends into the water beyond.
+  "3.25":
+    file: images/3.25.webp
+    remarks: ["3.25", "3.251"]
+    width: 1586
+    height: 992
+    alt: Pencil drawing. A straight pin passes through a fold of dark cloth by a window. A spool of thread stands behind it.
   "3.26":
     file: images/3.26.webp
     remarks: ["3.26", "3.261", "3.262"]
-    words_from: 39%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of wooden boat parts on a bench.
+    width: 2172
+    height: 724
+    alt: Pencil drawing. Two halves of a wooden boat lie beside a complete model on a workbench.
+  "3.263":
+    file: images/3.263.webp
+    remarks: ["3.263"]
+    width: 1586
+    height: 992
+    alt: Pencil drawing. A match lies beside a half-open matchbox and an unlit lantern in a cabin at dusk.
   "3.3":
     file: images/3.3.webp
     remarks: ["3.3"]
@@ -368,6 +394,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a gap in a row of blocks.
+  "3.313":
+    file: images/3.313.webp
+    remarks: ["3.313", "3.314"]
+    width: 1881
+    height: 836
+    alt: Pencil drawing. Three buttons and a loose thread run along the edge of a knitted garment on a chair by the stove.
   "3.315":
     file: images/3.315.webp
     remarks: ["3.315", "3.316"]
@@ -375,6 +407,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a branching tree.
+  "3.317":
+    file: images/3.317.webp
+    remarks: ["3.317", "3.318"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A short pencil and curled shavings lie on a bench in front of a wooden boat.
   "3.32":
     file: images/3.32.webp
     remarks: ["3.32", "3.321"]
@@ -385,10 +423,15 @@ plates:
   "3.322":
     file: images/3.322.webp
     remarks: ["3.322"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of an iron ring at the foot of a door with a ring knocker.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. An iron ring lies on the threshold below a second ring fastened to the door.
+  "3.323":
+    file: images/3.323.webp
+    remarks: ["3.323", "3.324"]
+    width: 2172
+    height: 724
+    alt: Pencil drawing. A key lies across the keyhole of a loose metal plate on a wooden surface. A screw lies to the left.
   "3.325":
     file: images/3.325.webp
     remarks: ["3.325", "3.326", "3.327"]
@@ -396,6 +439,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of keys hanging from a rack.
+  "3.328":
+    file: images/3.328.webp
+    remarks: ["3.328"]
+    width: 1561
+    height: 1007
+    alt: Pencil drawing. A forked twig casts a long shadow on snow beside the lake. A jetty stands in the distance.
   "3.33":
     file: images/3.33.webp
     remarks: ["3.33"]
@@ -410,6 +459,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of nested wooden boxes.
+  "3.333":
+    file: images/3.333.webp
+    remarks: ["3.333", "3.334"]
+    width: 2172
+    height: 664
+    alt: Pencil drawing. A small square frame stands inside a larger one on a ledge in a boat shed. The lake shows through both.
   "3.34":
     file: images/3.34.webp
     remarks: ["3.34", "3.341"]
@@ -417,6 +472,18 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of paper and wooden boats.
+  "3.3411":
+    file: images/3.3411.webp
+    remarks: ["3.3411", "3.342"]
+    width: 1586
+    height: 992
+    alt: Pencil drawing. Light shows the veins of a leaf against a rain-speckled window overlooking the lake.
+  "3.3421":
+    file: images/3.3421.webp
+    remarks: ["3.3421"]
+    width: 1586
+    height: 992
+    alt: Pencil drawing. A wooden wheel leans against a shed and casts a shadow across the snow by the lake.
   "3.343":
     file: images/3.343.webp
     remarks: ["3.343", "3.344"]
@@ -424,6 +491,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a stamp beside a leaf impression.
+  "3.3441":
+    file: images/3.3441.webp
+    remarks: ["3.3441", "3.3442"]
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A low plank bridge spans a stream between two snowy banks.
   "3.4":
     file: images/3.4.webp
     remarks: ["3.4", "3.41"]
@@ -434,10 +507,9 @@ plates:
   "3.411":
     file: images/3.411.webp
     remarks: ["3.411", "3.42"]
-    words_from: 44%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two strings crossing on a workbench.
+    width: 2060
+    height: 763
+    alt: Pencil drawing. Two threads cross between tacks on a workbench.
   "3.5":
     file: images/3.5.webp
     remarks: ["3.5"]
@@ -455,11 +527,16 @@ plates:
   "4.002":
     file: images/4.002.webp
     remarks: ["4.002"]
-    words_from: 29%
     own_page: true
     width: 1122
     height: 1402
-    alt: Pencil drawing of a coat hanging on a peg.
+    alt: Pencil drawing. A long coat hangs on a peg beside a doorway overlooking the jetty.
+  "4.003":
+    file: images/4.003.webp
+    remarks: ["4.003", "4.0031"]
+    width: 2207
+    height: 712
+    alt: Pencil drawing. A length of string with a loose knot in the middle lies across the seat of a rowing boat.
   "4.01":
     file: images/4.01.webp
     remarks: ["4.01"]
@@ -474,6 +551,12 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a shell beside a spiral of rope.
+  "4.013":
+    file: images/4.013.webp
+    remarks: ["4.013"]
+    width: 1609
+    height: 977
+    alt: Pencil drawing. A spiral cut from paper casts a curved shadow beside an open notebook.
   "4.014":
     file: images/4.014.webp
     remarks: ["4.014"]
@@ -481,6 +564,18 @@ plates:
     width: 1122
     height: 1402
     alt: Pencil drawing of a gramophone and record.
+  "4.0141":
+    file: images/4.0141.webp
+    remarks: ["4.0141", "4.015"]
+    width: 1881
+    height: 836
+    alt: Pencil drawing. A gramophone needle touches the grooves of a record. Light from a window falls across the disc.
+  "4.016":
+    file: images/4.016.webp
+    remarks: ["4.016"]
+    width: 1586
+    height: 992
+    alt: Pencil drawing. A charcoal outline of a bison covers a cave wall. The lake is visible through the opening on the right.
   "4.02":
     file: images/4.02.webp
     remarks: ["4.02", "4.021", "4.022"]
@@ -513,10 +608,9 @@ plates:
   "4.04":
     file: images/4.04.webp
     remarks: ["4.04", "4.041"]
-    words_from: 57%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a mitten beside a handprint in snow.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A woollen mitten lies beside its own impression in the snow on a jetty.
   "4.05":
     file: images/4.05.webp
     remarks: ["4.05", "4.06", "4.061"]
@@ -594,11 +688,10 @@ plates:
   "4.1272":
     file: images/4.1272.webp
     remarks: ["4.1272"]
-    words_from: 29%
     own_page: true
     width: 1122
     height: 1402
-    alt: Pencil drawing of open wooden drawers.
+    alt: Pencil drawing. Three drawers stand open at different depths in a workshop cabinet.
   "4.2":
     file: images/4.2.webp
     remarks: ["4.2", "4.21", "4.211"]
@@ -659,10 +752,9 @@ plates:
   "4.44":
     file: images/4.44.webp
     remarks: ["4.44", "4.441"]
-    words_from: 54%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of oil lamps on a sill.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Three oil lamps stand on a sill above the lake at dusk. Only the lamp on the right burns.
   "4.46":
     file: images/4.46.webp
     remarks: ["4.46"]
@@ -710,10 +802,9 @@ plates:
   "5.01":
     file: images/5.01.webp
     remarks: ["5.01"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of wooden bowls on a shelf.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Three bowls rest on a shelf. A fourth stands on the table below.
   "5.101":
     file: images/5.101.webp
     remarks: ["5.101"]
@@ -753,10 +844,9 @@ plates:
   "5.134":
     file: images/5.134.webp
     remarks: ["5.134", "5.135", "5.136", "5.1361"]
-    words_from: 49%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of an axe in a stump beside a log.
+    width: 1942
+    height: 809
+    alt: Pencil drawing. Two halves of a log lie in the snow beside a chopping block.
   "5.1362":
     file: images/5.1362.webp
     remarks: ["5.1362", "5.1363"]
@@ -824,10 +914,9 @@ plates:
   "5.25":
     file: images/5.25.webp
     remarks: ["5.25", "5.251"]
-    words_from: 51%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of wooden hoops of different sizes.
+    width: 1902
+    height: 827
+    alt: Pencil drawing. Wooden hoops of different sizes lean against a workshop wall.
   "5.2521":
     file: images/5.2521.webp
     remarks: ["5.2521"]
@@ -903,10 +992,9 @@ plates:
   "5.472":
     file: images/5.472.webp
     remarks: ["5.472", "5.473"]
-    words_from: 41%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a drawing compass and a circle.
+    width: 2021
+    height: 778
+    alt: Pencil drawing. A compass rests with one point at the centre of a circle and the other on its rim.
   "5.4733":
     file: images/5.4733.webp
     remarks: ["5.4733"]
@@ -939,10 +1027,9 @@ plates:
   "5.512":
     file: images/5.512.webp
     remarks: ["5.512"]
-    words_from: 50%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a dark feather beside a pale one.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A dark feather and a pale feather float beside the jetty.
   "5.52":
     file: images/5.52.webp
     remarks: ["5.52"]
@@ -988,10 +1075,9 @@ plates:
   "5.5321":
     file: images/5.5321.webp
     remarks: ["5.5321"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of two glass bottles.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Two clear glass bottles stand on a sill overlooking the lake.
   "5.54":
     file: images/5.54.webp
     remarks: ["5.54", "5.541"]
@@ -1074,10 +1160,9 @@ plates:
   "5.6331":
     file: images/5.6331.webp
     remarks: ["5.6331", "5.634"]
-    words_from: 44%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a telescope on a tripod.
+    width: 2060
+    height: 763
+    alt: Pencil drawing. A telescope stands on a tripod on the jetty and points towards an island.
   "5.64":
     file: images/5.64.webp
     remarks: ["5.64", "5.641"]
@@ -1102,11 +1187,10 @@ plates:
   "6.02":
     file: images/6.02.webp
     remarks: ["6.02"]
-    words_from: 29%
     own_page: true
     width: 1122
     height: 1402
-    alt: Pencil drawing of nested hoops.
+    alt: Pencil drawing. Four wooden hoops lie one inside another on a workshop floor. A rowing boat rests on trestles near a tall window.
   "6.1":
     file: images/6.1.webp
     remarks: ["6.1", "6.11"]
@@ -1153,10 +1237,9 @@ plates:
   "6.1233":
     file: images/6.1233.webp
     remarks: ["6.1233"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of rope around a peg.
+    width: 1610
+    height: 977
+    alt: Pencil drawing. A coil of rope lies flat on the jetty beside a boat. A frayed end extends across the boards.
   "6.125":
     file: images/6.125.webp
     remarks: ["6.125", "6.1251"]
@@ -1209,10 +1292,9 @@ plates:
   "6.24":
     file: images/6.24.webp
     remarks: ["6.24"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a stone and weights on a balance.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A stone balances two weights on a pair of scales.
   "6.3":
     file: images/6.3.webp
     remarks: ["6.3"]
@@ -1266,10 +1348,9 @@ plates:
   "6.363":
     file: images/6.363.webp
     remarks: ["6.363", "6.3631"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a snowy landscape beneath a roof.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. Tracks fade into the snow along the shore.
   "6.36311":
     file: images/6.36311.webp
     remarks: ["6.36311", "6.37"]
@@ -1287,10 +1368,9 @@ plates:
   "6.375":
     file: images/6.375.webp
     remarks: ["6.375"]
-    words_from: 58%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a sphere in a patch of light.
+    width: 1774
+    height: 887
+    alt: Pencil drawing. A ball casts a shadow in a patch of sunlight on the floor.
   "6.4":
     file: images/6.4.webp
     remarks: ["6.4"]
@@ -1351,10 +1431,9 @@ plates:
   "6.51":
     file: images/6.51.webp
     remarks: ["6.51", "6.52"]
-    words_from: 50%
-    width: 1122
-    height: 1402
-    alt: Pencil drawing of a book with a ribbon.
+    width: 1902
+    height: 827
+    alt: Pencil drawing. A ribbon trails from a closed book on a table beside an empty chair.
   "6.522":
     file: images/6.522.webp
     remarks: ["6.522"]
