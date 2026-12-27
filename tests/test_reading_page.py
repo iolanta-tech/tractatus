@@ -16,6 +16,7 @@ from mkdocs.config import load_config
 from playwright.sync_api import expect, sync_playwright
 import yaml
 
+from jeeves.book import _pdf
 from tractatus.macros import _place
 
 ENGLISH = "pears-mcguinness"
@@ -404,7 +405,7 @@ class ReadingPageTest(unittest.TestCase):
     def printed_pages(self):
         """Print the page, give the size of each sheet, and keep the print styles on."""
         size = rb"/MediaBox \[0 0 (\S+) (\S+)\]"
-        pages = re.findall(size, self.page.pdf(prefer_css_page_size=True))
+        pages = re.findall(size, _pdf(self.page))
         self.page.emulate_media(media="print")
         return [(float(width), float(height)) for width, height in pages]
 
