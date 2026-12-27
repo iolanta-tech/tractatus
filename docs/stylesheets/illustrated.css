@@ -99,9 +99,23 @@ article.md-typeset {
 }
 /* A wide drawing has the width of the page and its own height. The page is its blank paper. */
 .md-typeset .sheet.wide > .plate { height: calc(var(--drawing) * var(--sheet-height)); mask-image: none; }
+/* The edges of a drawing that fills its frame fade into the paper. */
+.sheet:is(.wide, .own-page)::after {
+  --fade: calc(4 * var(--unit));
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: calc(var(--drawing, 1) * var(--sheet-height));
+  pointer-events: none;
+  background:
+    linear-gradient(to right, var(--paper), transparent var(--fade) calc(100% - var(--fade)), var(--paper)),
+    linear-gradient(var(--paper), transparent var(--fade) calc(100% - var(--fade)), var(--paper));
+  print-color-adjust: exact;
+}
 /* The words stand above the drawing. Words that need more room push the drawing down. */
 .sheet.words-above { padding-bottom: calc((1 - var(--words-to)) * var(--sheet-height)); }
-.md-typeset .sheet.words-above > .plate { inset: auto 0 0; }
+.md-typeset .sheet.words-above > .plate, .sheet.words-above::after { inset: auto 0 0; }
 @media screen {
   /* On a narrow screen the words can run past the picture: it fades into the paper. */
   .sheet > .plate { mask-image: linear-gradient(#000 82%, transparent); }
