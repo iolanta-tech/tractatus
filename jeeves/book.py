@@ -1,0 +1,98 @@
+"""Print the illustrated page as PDF books, one for each edition."""
+
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+import re
+import sys
+from tempfile import TemporaryDirectory
+from threading import Thread
+from typing import Annotated
+
+import sh
+import typer
+
+_ROOT = Path(__file__).resolve().parents[1]
+# The fonts that the page brings along. Any other font comes from the computer.
+_OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "NotoSansMath", "DejaVuSans")
+_PREPARE = """async () => {
+    await loadPrintFonts();
+    await Promise.all([["Book Math", "∃"], ["Book Signs", "✕"]].map(
+        ([font, sign]) => document.fonts.load(`1em "${font}"`, sign)));
+    const missing = ["EB Garamond", "Tiro Devanagari Hindi", "Book Math", "Book Signs"]
+        .filter(font => ![...document.fonts].some(
+            face => face.family.replaceAll('"', "") === font && face.status === "loaded"));
+    if (missing.length) throw new Error(`These fonts did not load: ${missing.join(", ")}`);
+    await Promise.all([...document.querySelectorAll("img.plate")].map(plate => {
+        plate.loading = "eager";
+        return plate.decode();
+    }));
+}"""
+
+
+class _QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *arguments):
+        pass
+
+
+@contextmanager
+def _built_site():
+    """Build the site in a temporary directory and serve it."""
+    from mkdocs.commands.build import build
+    from mkdocs.config import load_config
+
+    with TemporaryDirectory() as site:
+        build(load_config(str(_ROOT / "mkdocs.yml"), site_dir=site))
+        with ThreadingHTTPServer(("127.0.0.1", 0), partial(_QuietHandler, directory=site)) as server:
+            Thread(target=server.serve_forever, daemon=True).start()
+            try:
+                yield f"http://127.0.0.1:{server.server_port}/"
+            finally:
+                server.shutdown()
+
+
+def _computer_fonts(pdf: bytes) -> list[str]:
+    """Name the fonts in a PDF that do not belong to the book."""
+    names = {name.decode() for name in re.findall(rb"/FontName\s*/(?:[A-Z]{6}\+)?([^\s/<>\[\]()]+)", pdf)}
+    return sorted(name for name in names if not name.startswith(_OWN_FONTS))
+
+
+def _print(address: str, edition: str) -> bytes:
+    """Print one edition in a browser of its own, so that several can print at the same time."""
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as playwright, playwright.chromium.launch() as browser:
+        page = browser.new_page()
+        page.goto(f"{address}illustrated/?edition={edition}")
+        page.evaluate(_PREPARE)
+        return page.pdf(prefer_css_page_size=True, print_background=True)
+
+
+def _editions(address: str) -> list[str]:
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as playwright, playwright.chromium.launch() as browser:
+        page = browser.new_page()
+        page.goto(f"{address}illustrated/")
+        return page.locator("#reading-edition option").evaluate_all("options => options.map(option => option.value)")
+
+
+def print_book(
+    editions: Annotated[list[str] | None, typer.Argument(help="Editions to print, such as `german`. Default: all.")] = None,
+    directory: Annotated[Path, typer.Option(help="Where to write the PDF files.")] = _ROOT / "books",
+) -> None:
+    """Print the illustrated Tractatus as PDF books, with the Chromium of this project."""
+    sh.Command(sys.executable)("-m", "playwright", "install", "--only-shell", "chromium", _fg=True)
+    directory.mkdir(parents=True, exist_ok=True)
+    with _built_site() as address, ThreadPoolExecutor(4) as pool:
+        known = _editions(address)
+        if unknown := set(editions or ()) - set(known):
+            raise typer.BadParameter(f"{', '.join(sorted(unknown))}. Choose from: {', '.join(known)}")
+        chosen = editions or known
+        for edition, pdf in zip(chosen, pool.map(partial(_print, address), chosen)):
+            target = directory / f"tractatus-{edition}.pdf"
+            target.write_bytes(pdf)
+            fonts = ", ".join(_computer_fonts(pdf))
+            print(f"{target}: {len(pdf) / 1e6:.0f} MB" + (f". Fonts of this computer: {fonts}" if fonts else ""), flush=True)
