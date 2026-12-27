@@ -16,6 +16,8 @@ from mkdocs.config import load_config
 from playwright.sync_api import expect, sync_playwright
 import yaml
 
+from tractatus.macros import _place
+
 ENGLISH = "pears-mcguinness"
 DESKTOP = {"viewport": {"width": 1440, "height": 900}}
 PLATES = yaml.safe_load(
@@ -390,7 +392,7 @@ class ReadingPageTest(unittest.TestCase):
                 expect(self.page.locator("img.plate")).to_have_count(len(PLATES))
                 expect(self.page.locator("article h1")).to_have_text("Tractatus Logico-Philosophicus")
                 illustrator = self.page.locator(".illustrator")
-                expect(illustrator).to_have_text("Illustrated by Anatoly Scherbakov with ChatGPT 6.3 & Claude")
+                expect(illustrator).to_have_text("Illustrated by Anatoly Scherbakov with ChatGPT & Claude")
                 expect(illustrator.get_by_role("link", name="Anatoly Scherbakov")).to_have_attribute("href", "https://yeti.sh/")
                 expect(illustrator.locator("svg")).to_have_count(2)
                 for logo in illustrator.locator("svg").all():
@@ -458,7 +460,10 @@ class ReadingPageTest(unittest.TestCase):
 
     def test_the_remarks_of_a_sheet_stand_on_its_calm_part_in_each_edition(self):
         shared = [plate for plate in PLATES.values() if "remarks" in plate]
-        calm_parts = [float(plate["words_from"].removesuffix("%")) / 100 for plate in shared]
+        calm_parts = [
+            [_place(plate)[0], float(plate.get("words_to", "100%").removesuffix("%")) / 100]
+            for plate in shared
+        ]
         self.open("illustrated/")
         sheets = self.page.locator(".sheet")
         self.assertEqual(
@@ -475,15 +480,17 @@ class ReadingPageTest(unittest.TestCase):
             for media, width in (("screen", 1440), ("screen", 375), ("print", 1440)):
                 self.page.emulate_media(media=media)
                 self.page.set_viewport_size({"width": width, "height": 812})
-                for sheet, calm in zip(sheets.all(), calm_parts, strict=True):
+                for sheet, (calm, end) in zip(sheets.all(), calm_parts, strict=True):
                     with self.subTest(edition=edition, media=media, width=width, calm=calm):
                         page, plate, first, last = sheet.evaluate("""sheet => [
                             sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
                             [...sheet.querySelectorAll(".remark")].at(-1),
                         ].map(part => part.getBoundingClientRect().toJSON())""")
                         self.assertAlmostEqual(plate["width"], page["width"], delta=1)
-                        self.assertAlmostEqual(first["top"], plate["top"] + calm * plate["height"], delta=2)
-                        self.assertLess(last["bottom"], page["bottom"])
+                        height = page["width"] * 4 / 3
+                        self.assertAlmostEqual(first["top"], page["top"] + calm * height, delta=2)
+                        # The words end above the drawing, or above the foot of the page.
+                        self.assertLessEqual(last["bottom"], page["bottom"] - (1 - end) * height + 1)
 
     def test_a_long_remark_continues_from_its_plate_to_the_next_printed_page(self):
         self.open(f"illustrated/?edition={ENGLISH}")
@@ -498,7 +505,8 @@ class ReadingPageTest(unittest.TestCase):
             expect(sheet).to_have_css("box-decoration-break", "clone")
             expect(sheet).to_have_css("overflow", "visible")
             words, plate = (part.bounding_box() for part in (sheet, sheet.locator(".plate")))
-            self.assertGreater(words["height"], plate["height"])
+            # In a short edition, the words can end on the first page.
+            self.assertGreaterEqual(words["height"], plate["height"])
 
     def test_remarks_look_the_same_on_a_plate_and_on_a_plain_page(self):
         self.open(f"illustrated/?edition={ENGLISH}")
