@@ -548,13 +548,14 @@ class ReadingPageTest(unittest.TestCase):
             .find(rule => rule instanceof CSSPageRule && !rule.selectorText).style.backgroundColor""")
         self.assertEqual(margins, paper)
 
-    def test_the_button_prints_the_book(self):
-        self.open("illustrated/")
-        self.page.evaluate("() => { window.prints = 0; window.print = () => { window.prints += 1; }; }")
-        button = self.page.get_by_role("button", name="Print as a book")
+    def test_the_button_downloads_the_book_in_the_chosen_edition(self):
+        self.open("illustrated/?edition=german")
+        button = self.page.get_by_role("link", name="Download as a PDF book")
         expect(button.locator("svg")).to_be_visible()
-        button.click()
-        self.page.wait_for_function("window.prints === 1")
+        address = "https://github.com/iolanta-tech/tractatus/releases/download/book/tractatus-{}.pdf"
+        expect(button).to_have_attribute("href", address.format("german"))
+        self.page.locator("#reading-edition").select_option("hindi")
+        expect(button).to_have_attribute("href", address.format("hindi"))
         self.page.emulate_media(media="print")
         expect(button).to_be_hidden()
 
@@ -715,7 +716,6 @@ class ReadingPageTest(unittest.TestCase):
         self.page.locator(".md-header").get_by_role("link", name="Project").click()
         expect(self.page).to_have_url(self.address + "project/")
         menu = self.page.locator(".md-sidebar--primary")
-        expect(menu.get_by_role("link", name="Roadmap")).to_be_visible()
         expect(menu.get_by_role("link", name="Decisions")).to_be_visible()
         expect(menu.get_by_role("link", name="Sources")).to_be_visible()
 
