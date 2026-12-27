@@ -250,11 +250,6 @@ def define_env(env):
         return _adr_metadata(date, status, prerequisite)
 
     @env.macro
-    def roadmap_tasks():
-        query = Path(env.project_dir, "docs/project/roadmap/tasks.rq")
-        return env.sparqld.query(query.read_text(encoding="utf-8"))
-
-    @env.macro
     def source_files():
         catalog = Path(env.project_dir, "docs/sources/sources.yamlld")
         return yaml.safe_load(catalog.read_text(encoding="utf-8"))["schema:hasPart"]
