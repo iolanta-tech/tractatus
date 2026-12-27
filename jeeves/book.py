@@ -1,5 +1,6 @@
 """Print the illustrated page as PDF books, one for each edition."""
 
+from base64 import b64decode
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from functools import partial
@@ -74,6 +75,29 @@ def _is_shrunk(pdf: bytes) -> bool:
     return False
 
 
+def _pdf(page) -> bytes:
+    """Print the open page. `Page.pdf` of Playwright runs out of memory for a book of this size, so read it in parts."""
+    browser = page.context.new_cdp_session(page)
+    stream = browser.send("Page.printToPDF", {
+        "transferMode": "ReturnAsStream",
+        "preferCSSPageSize": True,
+        "printBackground": True,
+        "marginTop": 0,
+        "marginBottom": 0,
+        "marginLeft": 0,
+        "marginRight": 0,
+        "generateTaggedPDF": False,
+    })["stream"]
+    parts = []
+    while True:
+        part = browser.send("IO.read", {"handle": stream, "size": 2**23})
+        parts.append(b64decode(part["data"]) if part.get("base64Encoded") else part["data"].encode())
+        if part["eof"]:
+            browser.send("IO.close", {"handle": stream})
+            browser.detach()
+            return b"".join(parts)
+
+
 def _print(address: str, edition: str) -> bytes:
     """Print one edition in a browser of its own, so that several can print at the same time."""
     from playwright.sync_api import sync_playwright
@@ -82,7 +106,7 @@ def _print(address: str, edition: str) -> bytes:
         page = browser.new_page()
         page.goto(f"{address}illustrated/?edition={edition}")
         page.evaluate(_PREPARE)
-        return page.pdf(prefer_css_page_size=True, print_background=True)
+        return _pdf(page)
 
 
 def _editions(address: str) -> list[str]:
