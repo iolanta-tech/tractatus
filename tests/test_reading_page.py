@@ -481,6 +481,8 @@ class ReadingPageTest(unittest.TestCase):
                 self.page.emulate_media(media=media)
                 self.page.set_viewport_size({"width": width, "height": 812})
                 for sheet, (calm, end) in zip(sheets.all(), calm_parts, strict=True):
+                    if media == "print" and "own-page" in sheet.get_attribute("class"):
+                        continue
                     with self.subTest(edition=edition, media=media, width=width, calm=calm):
                         page, plate, first, last = sheet.evaluate("""sheet => [
                             sheet, sheet.querySelector(".plate"), sheet.querySelector(".remark"),
@@ -492,21 +494,25 @@ class ReadingPageTest(unittest.TestCase):
                         # The words end above the drawing, or above the foot of the page.
                         self.assertLessEqual(last["bottom"], page["bottom"] - (1 - end) * height + 1)
 
-    def test_a_long_remark_continues_from_its_plate_to_the_next_printed_page(self):
+    def test_the_drawing_of_a_long_remark_has_a_printed_page_of_its_own(self):
         self.open(f"illustrated/?edition={ENGLISH}")
         self.page.emulate_media(media="print")
-        continued = self.page.locator(".sheet.continued")
-        self.assertEqual(
-            continued.evaluate_all("sheets => sheets.map(sheet => sheet.querySelector('.remark').id)"),
-            [number for number, plate in PLATES.items() if plate.get("continued")],
+        breaks = self.page.locator(".remark").evaluate_all(
+            "remarks => [...new Set(remarks.map(remark => getComputedStyle(remark).breakInside))]"
         )
-        for sheet in continued.all():
-            # Each page of the words has the margins of a plain page.
-            expect(sheet).to_have_css("box-decoration-break", "clone")
-            expect(sheet).to_have_css("overflow", "visible")
-            words, plate = (part.bounding_box() for part in (sheet, sheet.locator(".plate")))
-            # In a short edition, the words can end on the first page.
-            self.assertGreaterEqual(words["height"], plate["height"])
+        self.assertEqual(breaks, ["avoid"])
+        sheets = self.page.locator(".sheet.own-page")
+        self.assertEqual(
+            sheets.evaluate_all("sheets => sheets.map(sheet => sheet.querySelector('.remark').id)"),
+            [number for number, plate in PLATES.items() if plate.get("own_page")],
+        )
+        for sheet in sheets.all():
+            plate, first = sheet.locator(".plate"), sheet.locator(".remark").first
+            expect(plate).to_have_css("break-after", "page")
+            expect(plate).to_have_css("page", "plate")
+            expect(first).to_have_css("page", "text")
+            drawing, words = plate.bounding_box(), first.bounding_box()
+            self.assertGreaterEqual(words["y"], drawing["y"] + drawing["height"])
 
     def test_remarks_look_the_same_on_a_plate_and_on_a_plain_page(self):
         self.open(f"illustrated/?edition={ENGLISH}")
