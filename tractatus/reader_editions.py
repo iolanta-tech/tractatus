@@ -39,6 +39,30 @@ def typeset(formula, display=False):
     return convert(formula, display="block" if display else "inline")
 
 
+_MATH = r'<math [^>]*display="inline"[^>]*>(?:(?!</math>).)*</math>'
+_FORMULA = rf'(?:<span class="arithmatex">{_MATH}</span>|{_MATH})'
+# A line may break at a space and after a dash or a hyphen, but not at a no-break space.
+_ATTACHED = r"[^ \t\r\n<>—–-]"
+_ATTACHED_FORMULAS = re.compile(
+    rf"(?<!{_ATTACHED}){_ATTACHED}*{_FORMULA}(?:{_ATTACHED}+{_FORMULA})*{_ATTACHED}*[—–-]?", re.S
+)
+
+
+def bind_formulas(html):
+    """Keep each formula on one line with the quotation marks and punctuation that touch it."""
+    def bind(match):
+        attached = match[0]
+        if re.fullmatch(_FORMULA, attached, re.S):
+            return attached
+        return f'<span class="unbroken">{attached}</span>'
+
+    html = _ATTACHED_FORMULAS.sub(bind, html)
+    # The emphasis closes and opens again, so that the tags stay nested.
+    return re.sub(
+        rf"({_FORMULA})</em>({_ATTACHED}+)", r'</em><span class="unbroken"><em>\1</em>\2</span>', html, flags=re.S
+    )
+
+
 def truth_table(match):
     """Typeset fenced truth tables while preserving empty result cells."""
     rows = [line.split("|") for line in match[1].splitlines()]
@@ -220,9 +244,11 @@ def parallel_editions(env, parser_class):
                 parser = render_passage(entries, parser_class, number if first else f"{edition}-{number}")
                 if first:
                     labels[number] = parser.toc_label(number)
+                # Markdown replaces a literal tab with spaces that depend on the tags before it.
+                html = bind_formulas("".join(parser.parts)).replace("\t", "&#9;")
                 block = (
                     f'<div class="passage" data-edition="{escape(edition)}" lang="{escape(language)}"{attributes}>'
-                    f"{''.join(parser.parts)}</div>"
+                    f"{html}</div>"
                 )
             if first:
                 blocks.insert(0, block)
