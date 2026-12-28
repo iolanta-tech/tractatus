@@ -7,9 +7,11 @@ from pathlib import Path
 from shutil import copyfile
 from stat import S_IMODE
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 import yaml
 
+from jeeves import pdf_editions
 from jeeves.parse import (
     _iowa_passages,
     _parse_gutenberg,
@@ -102,6 +104,22 @@ class GutenbergParserTest(unittest.TestCase):
             _passages(r"\PropositionE{1}{\unknown{body}}", "en", "E")
         with self.assertRaisesRegex(ValueError, r"Unexpected E proposition 1"):
             _passages(r"\PropositionE{1}{First}\PropositionE{1}{Second}", "en", "E")
+
+
+class PDFParserTest(unittest.TestCase):
+    def read(self, *pages):
+        with patch.object(pdf_editions, "sh") as shell:
+            shell.pdftotext.return_value = "\f".join(pages)
+            passages, _ = pdf_editions.read_edition("source.pdf", "spanish", ["1", "2", "7"])
+        return [line.split() for line in passages["1"].splitlines() if line.strip()]
+
+    def test_a_table_that_a_page_break_cuts_has_one_header(self):
+        rows = self.read(" 1 Texto:\n\n p   q\n V   V\n\n   51", " p   q\n F   V\n\n p\n V\n\n   52", " 2 Dos\n 7 Siete\n")
+        self.assertEqual(rows, [["Texto:"], ["p", "q"], ["V", "V"], ["F", "V"], ["p"], ["V"]])
+
+    def test_a_new_table_on_the_next_page_keeps_its_header(self):
+        rows = self.read(" 1 Texto:\n\n p   q\n V   V\n\n   51", " p\n V\n\n   52", " 2 Dos\n 7 Siete\n")
+        self.assertEqual(rows, [["Texto:"], ["p", "q"], ["V", "V"], ["p"], ["V"]])
 
 
 class IowaParserTest(unittest.TestCase):
