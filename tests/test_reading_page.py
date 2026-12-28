@@ -621,6 +621,40 @@ class ReadingPageTest(unittest.TestCase):
             }""")
             self.assertEqual({edition: found for edition, found in broken.items() if found}, {}, address)
 
+    def test_only_printed_paragraphs_without_formulas_are_justified(self):
+        self.open("illustrated/")
+        self.page.emulate_media(media="print")
+        justified, ragged, plain = self.page.evaluate("""() => {
+          const justified = new Set(), ragged = new Set();
+          let plain = 0;
+          const inline = item => getComputedStyle(item).display.startsWith("inline");
+          for (const passage of document.querySelectorAll('.remark:not([data-level="0"]) .passage')) {
+            const name = `${passage.closest(".remark").id} ${passage.dataset.edition}`;
+            const blocks = new Map();
+            const walker = document.createTreeWalker(passage, NodeFilter.SHOW_TEXT);
+            for (let node; (node = walker.nextNode());) {
+              if (!node.data.trim() || node.parentElement.closest(".source-page")) continue;
+              const math = node.parentElement.closest("math");
+              // A displayed formula has lines of its own.
+              if (math?.matches('[display="block"], div.equation *, div.arithmatex *')) continue;
+              let block = (math ?? node).parentElement;
+              while (block !== passage && inline(block)) block = block.parentElement;
+              blocks.set(block, blocks.get(block) || Boolean(math));
+            }
+            for (const [block, formula] of blocks) {
+              const align = getComputedStyle(block).textAlign;
+              if (formula && align === "justify") justified.add(name);
+              if (formula || !block.matches(".passage, .passage > p")) continue;
+              plain += 1;
+              if (align !== "justify") ragged.add(name);
+            }
+          }
+          return [[...justified], [...ragged], plain];
+        }""")
+        self.assertEqual(justified, [])
+        self.assertEqual(ragged, [])
+        self.assertGreater(plain, 1000)
+
     def test_the_credits_of_each_edition_fit_on_the_printed_title_page(self):
         # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
         self.open("illustrated/")
