@@ -66,6 +66,10 @@
 .remark .lefttight { text-align: left; }
 .remark table.alignedmath td { vertical-align: baseline; }
 .remark table.truthtable, .remark table.possibilities { display: inline-table; vertical-align: middle; }
+/* The source separates the three tables of 4.31 with these empty spans. */
+.remark .padrthree { padding-right: 3em; }
+/* On a phone, a narrower gap keeps the tables in one row. */
+@media screen and (max-width: 30em) { .remark .padrthree { padding-right: .75em; } }
 .remark .truthtable th { border-bottom: 3px double; text-align: center; font-weight: normal; }
 .remark .truthtable td { border-bottom: 1px solid; text-align: center; }
 .remark .truthtable .l, .remark .truthtable .m { border-right: 1px solid; }
