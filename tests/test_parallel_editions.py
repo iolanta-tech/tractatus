@@ -4,15 +4,55 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from shutil import copyfile
 from types import SimpleNamespace
+import re
 import unittest
 
 from sparqld import Sparqld
 
 from tractatus.macros import PassageHTML
-from tractatus.reader_editions import edition_rows, parallel_editions
+from tractatus.reader_editions import bind_formulas, edition_rows, parallel_editions, typeset
+
+
+def _attached(html):
+    """List the text that touches an inline formula outside an unbroken span."""
+    html = html.replace("&#9;", "\t")
+    html = re.sub(r'<span class="arithmatex">(<math .*?</math>)</span>', r"\1", html, flags=re.S)
+    html = re.sub(r'<span class="unbroken">.*?</math>(?:</em>)?[^<]*</span>', "", html, flags=re.S)
+    html = html.replace("</em>", "")
+    html = re.sub(r'<math [^>]*display="inline".*?</math>', "\0", html, flags=re.S)
+    return re.findall(r"[^ \t\r\n<>\0—–-]+\0|\0[^ \t\r\n<>\0]+", html)
 
 
 class ParallelEditionTest(unittest.TestCase):
+    def test_formula_stays_with_its_punctuation(self):
+        formula = typeset("p")
+        for before, after in (("‘", "’,"), ("«", "»."), ("(", ")"), ("", ";"), ("", "-"), ("", "—"), ("of\xa0", ".")):
+            self.assertEqual(
+                bind_formulas(f"word {before}{formula}{after} word"),
+                f'word <span class="unbroken">{before}{formula}{after}</span> word',
+            )
+        self.assertEqual(
+            bind_formulas(f"‘{formula}’/‘{formula}’"),
+            f'<span class="unbroken">‘{formula}’/‘{formula}’</span>',
+        )
+        self.assertEqual(
+            bind_formulas(f'<span class="x">{formula}</span>.'), f'<span class="x">{formula}</span>.'
+        )
+        self.assertEqual(
+            bind_formulas(f"<em>that {formula}</em>”."),
+            f'<em>that </em><span class="unbroken"><em>{formula}</em>”.</span>',
+        )
+        for text in (f"word {formula} word", f"word—{formula} word", typeset("p", True) + ".", typeset("p=q", True)):
+            self.assertEqual(bind_formulas(text), text)
+
+        root = Path(__file__).resolve().parents[1]
+        store = Sparqld(root / "docs", patterns=("editions/**/*.yamlld",), watch=False)
+        env = SimpleNamespace(project_dir=root, sparqld=store)
+        _, blocks, _ = parallel_editions(env, PassageHTML)
+        for number, parts in blocks.items():
+            self.assertEqual(_attached("".join(parts)), [], number)
+            self.assertNotIn("\t", "".join(parts), number)
+
     def test_1922_passages_and_missing_text(self):
         root = Path(__file__).resolve().parents[1]
         store = Sparqld(root / "docs", patterns=("editions/**/*.yamlld",), watch=False)
