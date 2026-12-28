@@ -47,6 +47,8 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 class ReadingPageTest(unittest.TestCase):
+    maxDiff = None
+
     @classmethod
     def setUpClass(cls):
         root = Path(__file__).resolve().parents[1]
@@ -581,6 +583,43 @@ class ReadingPageTest(unittest.TestCase):
                     tables += 1
                     self.assertLess(table.bounding_box()["height"], 196 / 25.4 * 96)
         self.assertGreater(tables, 4)
+
+    def test_a_formula_stays_on_the_line_of_its_punctuation_in_each_edition(self):
+        for address in ("", "illustrated/"):
+            self.open(address, PHONE)
+            broken = self.page.evaluate("""() => {
+              const passages = [...document.querySelectorAll(".passage")];
+              const broken = {};
+              for (const edition of new Set(passages.map(passage => passage.dataset.edition))) {
+                for (const passage of passages) passage.hidden = passage.dataset.edition !== edition;
+                const formulas = [...document.querySelectorAll(".passage:not([hidden]) .unbroken")];
+                broken[edition] = formulas.filter(formula => {
+                  const maths = [...formula.querySelectorAll("math")].map(math => math.getBoundingClientRect());
+                  const boxes = [];
+                  const walker = document.createTreeWalker(formula, NodeFilter.SHOW_TEXT);
+                  for (let node; (node = walker.nextNode());) {
+                    if (node.parentElement.closest("math")) continue;
+                    const range = new Range();
+                    range.selectNodeContents(node);
+                    boxes.push(...range.getClientRects());
+                  }
+                  const column = formula.closest("td, th, .passage").getBoundingClientRect();
+                  // A transcription scrolls sideways on a phone.
+                  const outside = !formula.closest(".transcription")
+                    && maths.every(math => math.width < column.width)
+                    && formula.getBoundingClientRect().right > column.right + 2;
+                  const oneLine = boxes.every(box => maths.some(math => {
+                    const middle = (math.top + math.bottom) / 2;
+                    return box.top < middle && middle < box.bottom;
+                  }));
+                  const width = [...maths, ...boxes].reduce((sum, box) => sum + box.width, 0);
+                  return outside || (!oneLine && width < column.width);
+                }).map(formula => formula.closest(".remark").id);
+                if (!formulas.length) broken[edition].push("no formulas");
+              }
+              return broken;
+            }""")
+            self.assertEqual({edition: found for edition, found in broken.items() if found}, {}, address)
 
     def test_the_credits_of_each_edition_fit_on_the_printed_title_page(self):
         # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
