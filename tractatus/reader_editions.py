@@ -63,15 +63,38 @@ def bind_formulas(html):
     )
 
 
-def truth_table(match):
-    """Typeset fenced truth tables while preserving empty result cells."""
-    rows = [line.split("|") for line in match[1].splitlines()]
-    if any("$" in cell for row in rows for cell in row):
-        # Keep the translated explanations in Markdown alongside the formulas.
-        return "| | | |\n|---|---|---|\n" + match[1].replace(r"\mathbin{|}", r"\mathbin{\vert}")
-    columns = "|".join("c" for cell in rows[0])
-    body = r" \\ ".join(" & ".join(cell.strip() for cell in row) for row in rows)
-    return rf"$$\begin{{array}}{{{columns}}}{body}\end{{array}}$$"
+_FENCED_TABLES = re.compile(
+    r"(?P<opening>[“„]\s*)?(?P<tables>(?:```text\n(?:(?!```).)*```\s*)+)(?(opening)(?P<closing>[”“]))", re.S
+)
+
+
+def truth_tables(match):
+    """Set neighbouring truth tables side by side, with the lines and quotation marks of the source."""
+    tables = [
+        [[cell.strip() for cell in line.split("|")] for line in table.splitlines()]
+        for table in re.findall(r"```text\n(.*?)```", match["tables"], re.S)
+    ]
+    drawn = []
+    for header, *rows in tables:
+        # The classes name the left, middle and end columns, as in the Pears–McGuinness source.
+        columns = ["l", *["m"] * (len(header) - 2), "e"][-len(header):]
+        # The source has upright letters here.
+        header = [rf"$\text{{{cell}}}$" if cell else "" for cell in header]
+        drawn.append("<table class=\"truthtable\">" + "".join(
+            "<tr>" + "".join(f'<{tag} class="{column}">{cell}</{tag}>' for column, cell in zip(columns, row)) + "</tr>"
+            for tag, row in [("th", header), *(("td", row) for row in rows)]
+        ) + "</table>")
+    opening, closing = (f"<span>{mark.strip()}</span>" if mark else "" for mark in match.group("opening", "closing"))
+    return f'\n\n<div class="schemata">{opening}{"".join(drawn)}{closing}</div>\n\n'
+
+
+def fenced_tables(match):
+    """Tell truth tables from the list of truth-functions, which has formulas in Markdown."""
+    if "$" not in match["tables"]:
+        return truth_tables(match)
+    # Keep the translated explanations in Markdown alongside the formulas.
+    rows = re.search(r"```text\n(.*?)```", match["tables"], re.S)[1]
+    return "| | | |\n|---|---|---|\n" + rows.replace(r"\mathbin{|}", r"\mathbin{\vert}") + "\n"
 
 
 def render_inline(parser):
@@ -85,7 +108,7 @@ def render_inline(parser):
 def render_markdown(parser, text):
     # Sanitize passage markup before inserting generated MathML.
     text = markdown_math.convert_passage(text)
-    text = re.sub(r"```text\n(.*?)```", truth_table, text, flags=re.S)
+    text = _FENCED_TABLES.sub(fenced_tables, text)
     html = markdown.markdown(
         text, extensions=["footnotes", "tables", "fenced_code", "pymdownx.arithmatex"],
         extension_configs={"pymdownx.arithmatex": {
@@ -133,15 +156,19 @@ def render_plain(parser, text):
 
 
 def render_plain_lines(parser, text):
+    displayed = False
     for index, line in enumerate(plain_lines(text)):
-        if index:
+        # A displayed formula ends its line by itself.
+        if index and not displayed:
             parser.parts.append("<br>")
+        displayed = False
         for part in re.split(r"(\[math\].*?\[/math\])", plain_text.convert_passage(line)):
             if part.startswith("[math]") and part.endswith("[/math]"):
                 formula = part[6:-7]
                 if formula.startswith(r"\displaystyle{") and formula.endswith("}"):
                     formula = formula[len(r"\displaystyle{"):-1]
-                parser.parts.append(typeset(formula, part == line))
+                displayed = part == line
+                parser.parts.append(typeset(formula, displayed))
             else:
                 parser.feed(escape(part))
 
