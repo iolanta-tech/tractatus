@@ -106,6 +106,12 @@ article.md-typeset {
 .md-typeset .passage p + p { text-indent: 1em; }
 /* Wider tabs wrap one more row of the Hindi 5.101, and its last words then need a page of their own. */
 .passage .transcription { white-space: pre-wrap; text-align: start; tab-size: 1; }
+/* Truth tables stand close to the text, so that 4.442 fits on one page. */
+.passage .schemata { margin: .4em 0; }
+.passage .truthtable { margin-block: .4em; line-height: 1.2; }
+.passage .truthtable :is(td, th) { padding-block: .05em; }
+/* The three tables of 4.31 stand below each other in some editions, and fit on one page. */
+[data-remark="4.31"] .passage mtd { padding-block: .3ex; }
 .passage :is(table, math, .equation, img), .md-typeset__table { break-inside: avoid; }
 .passage :is(table, pre, code), .md-typeset .passage table:not([class]) { font: inherit; font-size: 13pt; background: none; }
 /* The table of the sixteen truth-functions fits on one page. */
