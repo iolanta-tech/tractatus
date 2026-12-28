@@ -11,16 +11,27 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      # A failure in one part does not hide the failures in the others.
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - run: uv run --locked playwright install --with-deps --only-shell chromium
-      - run: uv run --locked python -m unittest discover -s tests
-      - run: uv run --locked mkdocs build --strict
+      - run: uv run --locked python -m tests.part ${{ matrix.part }} 4
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --locked --no-dev mkdocs build --strict
 
   book:
-    needs: test
+    needs: [test, build]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
@@ -43,7 +54,7 @@ jobs:
       - run: gh release upload book books/*.pdf --clobber
 
   deploy:
-    needs: [test, book]
+    needs: [test, build, book]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
