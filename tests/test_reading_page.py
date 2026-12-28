@@ -636,6 +636,57 @@ class ReadingPageTest(unittest.TestCase):
             for left, right in zip(boxes, boxes[1:]):
                 self.assertGreater(right["x"] - left["x"] - left["width"], 8, address)
 
+    def test_the_tables_of_the_1922_edition_stand_side_by_side(self):
+        for edition in ("german", "ogden-ramsey"):
+            for device in (DESKTOP, PHONE):
+                with self.subTest(edition=edition, device=device):
+                    self.open(f"illustrated/?edition={edition}", device)
+                    passage = self.remark("4.31").locator(".passage:visible")
+                    tables = [table.bounding_box() for table in passage.locator(".truthtable").all()]
+                    self.assertEqual(len(tables), 3)
+                    for left, right in zip(tables, tables[1:]):
+                        self.assertAlmostEqual(left["y"], right["y"], delta=1)
+                        self.assertGreater(right["x"] - left["x"] - left["width"], 8)
+                    row = tables[0]["height"] / 9
+                    for table, rows in zip(tables, (9, 5, 3)):
+                        self.assertAlmostEqual(table["height"], rows * row, delta=row / 2)
+                    column = passage.bounding_box()
+                    self.assertLessEqual(tables[-1]["x"] + tables[-1]["width"], column["x"] + column["width"] + 1)
+
+    def test_the_quoted_table_of_the_1922_edition_has_its_lines_and_quotation_marks(self):
+        for edition, opening_is_high in (("german", False), ("ogden-ramsey", True)):
+            with self.subTest(edition=edition):
+                self.open(f"illustrated/?edition={edition}")
+                schemata = self.remark("4.442").locator(".passage:visible .schemata")
+                table = schemata.locator("table").bounding_box()
+                opening, closing = (mark.bounding_box() for mark in schemata.locator("> span").all())
+                self.assertLessEqual(opening["x"] + opening["width"], table["x"] + 1)
+                self.assertGreaterEqual(closing["x"], table["x"] + table["width"] - 1)
+                middle = table["y"] + table["height"] / 2
+                self.assertEqual(opening["y"] + opening["height"] < middle, opening_is_high)
+                self.assertEqual(closing["y"] > middle, opening_is_high)
+                expect(schemata.locator("th").first).to_have_css("border-bottom-style", "double")
+                expect(schemata.locator("td").first).to_have_css("border-bottom-style", "solid")
+                expect(schemata.locator("td").first).to_have_css("border-right-style", "solid")
+                fonts = "(cell) => getComputedStyle(cell.querySelector('math')).fontFamily === getComputedStyle(cell).fontFamily"
+                self.assertTrue(schemata.locator("th").first.evaluate(fonts))
+
+    def test_the_truth_tables_leave_room_on_the_printed_page(self):
+        # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
+        self.open("illustrated/")
+        self.page.set_viewport_size({"width": 529, "height": 740})
+        choice = self.page.locator("#reading-edition")
+        for edition in choice.locator("option").evaluate_all("options => options.map(option => option.value)"):
+            self.page.emulate_media(media="screen")
+            choice.select_option(edition)
+            self.page.emulate_media(media="print")
+            self.page.evaluate("document.body.style.width = '140mm'")
+            with self.subTest(edition=edition):
+                self.assertLess(self.remark("4.31").bounding_box()["height"], 740)
+                # The text of 4.442 fills the page. Its height depends on the font, so only the table counts here.
+                for table in self.remark("4.442").locator(".passage:visible .truthtable").all():
+                    self.assertLess(table.bounding_box()["height"], 130)
+
     def test_only_printed_paragraphs_without_formulas_are_justified(self):
         self.open("illustrated/")
         self.page.emulate_media(media="print")
