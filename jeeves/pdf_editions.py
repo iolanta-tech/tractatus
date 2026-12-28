@@ -11,6 +11,23 @@ PAGE_FOOTER = re.compile(r"\n\n+ +\d+\s*$")
 # PDF but are extracted on the same line as the preceding word.
 SPANISH_NOTES = re.compile(r"(?<=[^\W\d_\s]|[\]»)])([2-9]|1\d|2[0-5])\b")
 
+TABLE_HEADER = re.compile(r"\s*p(?:\s+q(?:\s+r)?)?\s*")
+TABLE_ROW = re.compile(r"\s*[VF](?:\s+[VF])*\s*")
+
+
+def continues_table(collected, line):
+    """Tell whether a line only repeats the header of a table that a page break cuts."""
+    if not TABLE_HEADER.fullmatch(line):
+        return False
+    collected = list(collected)
+    while collected and not collected[-1].strip():
+        collected.pop()
+    if not collected or not TABLE_ROW.fullmatch(collected[-1]):
+        return False
+    while collected and TABLE_ROW.fullmatch(collected[-1]):
+        collected.pop()
+    return bool(collected) and collected[-1].split() == line.split()
+
 
 def clean_text(lines, slug):
     text = "\n".join(lines).strip()
@@ -49,6 +66,11 @@ def read_edition(pdf, slug, expected):
                 "La proposizione è articolata.\n  3.142 ",
             )
         lines = content.splitlines()
+        printed = [index for index, line in enumerate(lines) if line.strip()]
+        if current and printed and continues_table(passages[current], lines[printed[0]]):
+            while passages[current] and not passages[current][-1].strip():
+                passages[current].pop()
+            lines = lines[printed[0] + 1 :]
         if current and lines and lines[0].startswith(" "):
             previous = passages[current][-1].rstrip()
             if previous.endswith((".", ":", ")", "»", "?", "!")):
