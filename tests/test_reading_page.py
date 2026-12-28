@@ -621,6 +621,21 @@ class ReadingPageTest(unittest.TestCase):
             }""")
             self.assertEqual({edition: found for edition, found in broken.items() if found}, {}, address)
 
+    def test_the_truth_tables_of_a_remark_stand_apart(self):
+        for address in ("", "illustrated/"):
+            self.open(f"{address}?edition=pears-mcguinness")
+            for media in ("screen", "print"):
+                self.page.emulate_media(media=media)
+                boxes = [table.bounding_box() for table in self.remark("4.31").locator(".passage:visible .truthtable").all()]
+                with self.subTest(address=address, media=media):
+                    self.assertEqual(len(boxes), 3)
+                    for left, right in zip(boxes, boxes[1:]):
+                        self.assertGreater(right["x"] - left["x"] - left["width"], 2 * 16)
+            self.open(f"{address}?edition=pears-mcguinness", PHONE)
+            boxes = [table.bounding_box() for table in self.remark("4.31").locator(".passage:visible .truthtable").all()]
+            for left, right in zip(boxes, boxes[1:]):
+                self.assertGreater(right["x"] - left["x"] - left["width"], 8, address)
+
     def test_only_printed_paragraphs_without_formulas_are_justified(self):
         self.open("illustrated/")
         self.page.emulate_media(media="print")
