@@ -76,6 +76,21 @@ class ParallelEditionTest(unittest.TestCase):
         for passage, _ in blocks.values():
             self.assertNotIn('class="mathmode"', passage)
         self.assertIn("<mtable>", rendered["4.31"])
+        for edition, true in (("german", "W"), ("ogden-ramsey", "T")):
+            schemata = rendered["4.31"].split(f'data-edition="{edition}"')[1].split("</div>")[0]
+            tables = schemata.split('<div class="schemata">')[1].split("</table>")[:-1]
+            self.assertEqual([table.count("<tr>") for table in tables], [9, 5, 3], edition)
+            self.assertEqual([table.count(f">{true}</td>") for table in tables], [12, 4, 1], edition)
+            sign = rendered["4.442"].split(f'data-edition="{edition}"')[1].split("</div>")[0]
+            self.assertRegex(sign, r'<div class="schemata"><span>[“„]</span><table .*</table><span>[”“]</span>$')
+        for edition in ("spanish", "italian", "portuguese", "hindi"):
+            # A displayed formula ends its line; one more break would leave an empty line.
+            schemata = rendered["4.31"].split(f'data-edition="{edition}"')[1].split("</div>")[0]
+            self.assertNotIn("</math><br><br>", schemata, edition)
+        # The source PDFs repeat a header where a page break cuts the table.
+        for edition in ("spanish", "italian", "portuguese"):
+            schemata = rendered["4.31"].split(f'data-edition="{edition}"')[1].split("</div>")[0]
+            self.assertEqual([table.count("<mtr>") for table in schemata.split("</mtable>")[:-1]], [9, 5, 3], edition)
         self.assertIn("<msubsup>", rendered["4.42"].split('data-edition="hindi"')[1].split("</div>")[0])
         for edition in ("spanish", "italian", "portuguese"):
             self.assertIn("<mover>", rendered["6"].split(f'data-edition="{edition}"')[1].split("</div>")[0])
