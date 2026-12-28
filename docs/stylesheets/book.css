@@ -93,7 +93,15 @@ article.md-typeset {
 /* Each main proposition opens a page. */
 .remark[data-level="0"] { break-before: page; }
 .passage { overflow: visible; orphans: 2; widows: 2; }
-.remark:not([data-level="0"]) .passage { text-align: justify; hyphens: auto; }
+.remark:not([data-level="0"]) .passage { hyphens: auto; }
+.remark:not([data-level="0"]) :is(.passage, .passage > p) { text-align: justify; }
+/* A formula does not break, so a justified paragraph or cell would have wide gaps between its words.
+   A displayed formula has lines of its own and does no harm. The first paragraph of a passage
+   can stand without a tag of its own. */
+.remark:not([data-level="0"]) :is(
+  .passage:has(> math:not([display="block"]), > :not(p, div, table) math:not([display="block"])),
+  .passage > :is(p, table):has(math:not([display="block"]))
+) { text-align: start; }
 .md-typeset .passage p { margin: 0 0 1.4mm; }
 .md-typeset .passage p + p { text-indent: 1em; }
 /* Wider tabs wrap one more row of the Hindi 5.101, and its last words then need a page of their own. */
