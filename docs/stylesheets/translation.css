@@ -70,6 +70,20 @@
 .remark .padrthree { padding-right: 3em; }
 /* On a phone, a narrower gap keeps the tables in one row. */
 @media screen and (max-width: 30em) { .remark .padrthree { padding-right: .75em; } }
+/* Tables that follow each other directly stay apart. */
+.passage math[display="block"]:has(mtable) + math[display="block"] { margin-top: 1em; }
+/* The 1922 edition sets its tables side by side, level at the top. */
+.remark .schemata { display: flex; align-items: flex-start; justify-content: center; margin: 1em 0; }
+.remark .schemata table { margin: 0; }
+.remark .schemata math { font-family: inherit; }
+.remark .schemata table + table { margin-inline-start: 1.4em; }
+/* English quotation marks open at the top and close at the bottom. The German ones do the opposite. */
+.remark .schemata table + span, .remark [lang="de"] .schemata span:first-child { align-self: flex-end; }
+.remark [lang="de"] .schemata table + span { align-self: flex-start; }
+@media screen and (max-width: 30em) {
+  .remark .schemata table + table { margin-inline-start: .75em; }
+  .remark .schemata :is(td, th) { padding-inline: .3em; }
+}
 .remark .truthtable th { border-bottom: 3px double; text-align: center; font-weight: normal; }
 .remark .truthtable td { border-bottom: 1px solid; text-align: center; }
 .remark .truthtable .l, .remark .truthtable .m { border-right: 1px solid; }
