@@ -298,6 +298,11 @@ table[data-adr-comparison] a > .twemoji { pointer-events: none; }
   margin-block: .65em;
 }
 .passage math { font-family: math; }
+/* Browsers break a line on each side of a formula, also next to a quotation mark.
+   This box stays on one line, unless it is wider than its column. */
+.passage .unbroken { display: inline-block; max-width: 100%; text-indent: 0; }
+/* A cell widens for it. */
+.passage table .unbroken { white-space: nowrap; }
 .passage[lang] { tab-size: 4; }
 .passage .transcription { white-space: pre; overflow-x: auto; }
 .passage[data-edition="wikisource-spanish"] .transcription { white-space: pre-wrap; }
