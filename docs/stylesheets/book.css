@@ -96,7 +96,8 @@ article.md-typeset {
 .remark:not([data-level="0"]) .passage { text-align: justify; hyphens: auto; }
 .md-typeset .passage p { margin: 0 0 1.4mm; }
 .md-typeset .passage p + p { text-indent: 1em; }
-.passage .transcription { white-space: pre-wrap; text-align: start; }
+/* Wider tabs wrap one more row of the Hindi 5.101, and its last words then need a page of their own. */
+.passage .transcription { white-space: pre-wrap; text-align: start; tab-size: 1; }
 .passage :is(table, math, .equation, img), .md-typeset__table { break-inside: avoid; }
 .passage :is(table, pre, code), .md-typeset .passage table:not([class]) { font: inherit; font-size: 13pt; background: none; }
 /* The table of the sixteen truth-functions fits on one page. */
