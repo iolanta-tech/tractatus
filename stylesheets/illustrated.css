@@ -1,6 +1,7 @@
 /* The look that the illustrated page and its printed book share. */
 /* The fonts of the formulas and signs come with the site, so that each browser shows the same signs. */
-@font-face { font-family: "Book Math"; src: url("fonts/NotoSansMath-Regular.ttf"); }
+/* Garamond-Math belongs to EB Garamond, the font of the words. */
+@font-face { font-family: "Book Math"; src: url("fonts/Garamond-Math.otf"); }
 @font-face { font-family: "Book Signs"; src: url("fonts/DejaVuSans.ttf"); }
 /* The words use these fonts only for signs, never for letters. */
 @font-face { font-family: "Book Text Signs"; src: url("fonts/NotoSansMath-Regular.ttf"); unicode-range: U+370-3FF, U+2190-22FF, U+27C0-2AFF; }
@@ -70,6 +71,9 @@ article.md-typeset {
   article.md-typeset { --line: 1.5; --text: clamp(.95rem, .8rem + .6vw, 1.1rem); font-size: var(--text); }
   .md-typeset .download-book { margin: 1.2rem 0 2rem; text-align: center; }
   .md-typeset .download-book a { padding: .4em 1em; border-width: 1px; font-size: .8rem; }
+  .md-typeset .signs-link { margin: -1rem 0 2rem; text-align: center; font-size: .8rem; }
+  /* On the site, the key to the signs has a page of its own. */
+  .signs { display: none; }
   .md-typeset .remark { grid-template-columns: 3.6em minmax(0, 1fr); column-gap: .7em; }
 }
 
