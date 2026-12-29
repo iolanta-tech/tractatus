@@ -35,6 +35,21 @@ _PREPARE = """async () => {
     }));
 }"""
 
+# Invisible links at the start and at the end of each remark. In the PDF, each link is on a page.
+# A main proposition is short and opens a page. Its footnote is placed on the whole page, and a mark would move it.
+_MARK = "https://mark.invalid/"
+_MARK_REMARKS = """mark => {
+    for (const passage of document.querySelectorAll('.remark:not([data-level="0"]) .passage:not([hidden])')) {
+        passage.style.position = "relative";
+        for (const [side, end] of [["top", "start"], ["bottom", "end"]]) {
+            const link = document.createElement("a");
+            link.href = `${mark}${end}/${passage.closest(".remark").dataset.remark}`;
+            link.style.cssText = `position: absolute; ${side}: 0; left: 0; width: 1px; height: 1px`;
+            passage.append(link);
+        }
+    }
+}"""
+
 
 class _QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *arguments):
@@ -77,6 +92,26 @@ def _is_shrunk(pdf: bytes) -> bool:
     return False
 
 
+def _marks(page) -> list:
+    """Find the invisible links of a PDF page."""
+    return [link for link in page.get("/Annots", []) if str(link.get("/A", {}).get("/URI", "")).startswith(_MARK)]
+
+
+def _broken_remarks(pdf: bytes) -> list[str]:
+    """Name the remarks that start on one page and end on another."""
+    from pikepdf import Pdf
+
+    pages = {"start": {}, "end": {}}
+    with Pdf.open(BytesIO(pdf)) as book:
+        for number, page in enumerate(book.pages):
+            for link in _marks(page):
+                end, remark = str(link.A.URI).removeprefix(_MARK).split("/")
+                pages[end][remark] = number
+    if pages["start"].keys() != pages["end"].keys():
+        raise RuntimeError("Some remarks have only one of their two marks in the PDF.")
+    return [remark for remark, number in pages["start"].items() if pages["end"][remark] != number]
+
+
 def _pdf(page) -> bytes:
     """Print the open page. `Page.pdf` of Playwright runs out of memory for a book of this size, so read it in parts."""
     browser = page.context.new_cdp_session(page)
@@ -101,8 +136,11 @@ def _pdf(page) -> bytes:
 
 
 def _with_jpeg(pdf: bytes) -> bytes:
-    """Store the pictures of a PDF as JPEG with the same pixels. Chromium stores them without loss, in far more space."""
-    from pikepdf import Name, ObjectStreamMode, Pdf, Stream
+    """Store the pictures of a PDF as JPEG with the same pixels, and remove the marks of the remarks.
+
+    Chromium stores the pictures without loss, in far more space.
+    """
+    from pikepdf import Array, Name, ObjectStreamMode, Pdf, Stream
     from PIL import Image
 
     with Pdf.open(BytesIO(pdf)) as book:
@@ -118,24 +156,31 @@ def _with_jpeg(pdf: bytes) -> bytes:
             Image.frombytes("RGB", size, pixels).save(jpeg, "JPEG", quality=_JPEG_QUALITY, subsampling=0, optimize=True)
             if jpeg.tell() < len(picture.read_raw_bytes()):
                 picture.write(jpeg.getvalue(), filter=Name.DCTDecode)
+        for page in book.pages:
+            if marks := _marks(page):
+                page.Annots = Array([link for link in page.Annots if link not in marks])
         output = BytesIO()
         # Without object streams, the fonts and page sizes stay readable for the checks.
         book.save(output, object_stream_mode=ObjectStreamMode.disable)
         return output.getvalue()
 
 
-def _print(address: str, edition: str) -> bytes:
-    """Print one edition in a browser of its own, so that several can print at the same time."""
+def _print(address: str, edition: str) -> tuple[bytes, list[str]]:
+    """Print one edition and name its broken remarks.
+
+    Each edition has a browser of its own, so that several can print at the same time.
+    """
     from playwright.sync_api import sync_playwright
 
     with sync_playwright() as playwright, playwright.chromium.launch() as browser:
         page = browser.new_page()
         page.goto(f"{address}illustrated/?edition={edition}")
         page.evaluate(_PREPARE)
+        page.evaluate(_MARK_REMARKS, _MARK)
         pdf = _pdf(page)
     if _is_shrunk(pdf):
         raise RuntimeError(f"The pages of {edition} are shrunk: something is wider than its page.")
-    return _with_jpeg(pdf)
+    return _with_jpeg(pdf), _broken_remarks(pdf)
 
 
 def _editions(address: str) -> list[str]:
@@ -159,8 +204,12 @@ def print_book(
         if unknown := set(editions or ()) - set(known):
             raise typer.BadParameter(f"{', '.join(sorted(unknown))}. Choose from: {', '.join(known)}")
         chosen = editions or known
-        for edition, pdf in zip(chosen, pool.map(partial(_print, address), chosen)):
+        for edition, (pdf, broken) in zip(chosen, pool.map(partial(_print, address), chosen)):
             target = directory / f"tractatus-{edition}.pdf"
             target.write_bytes(pdf)
-            fonts = ", ".join(_computer_fonts(pdf))
-            print(f"{target}: {len(pdf) / 1e6:.0f} MB" + (f". Fonts of this computer: {fonts}" if fonts else ""), flush=True)
+            report = f"{target}: {len(pdf) / 1e6:.0f} MB"
+            if fonts := _computer_fonts(pdf):
+                report += f". Fonts of this computer: {', '.join(fonts)}"
+            if broken:
+                report += f". Broken between pages: {', '.join(broken)}"
+            print(report, flush=True)
