@@ -18,6 +18,7 @@ from mkdocs.structure.toc import get_toc
 from tractatus.concordance import Concordance
 from tractatus.conversation import render_turn
 from tractatus.reader_editions import parallel_editions
+from tractatus.signs import render_signs
 
 
 _ADR_STATUS = {
@@ -259,6 +260,10 @@ def define_env(env):
     @env.macro
     def agent_turn(conversation, turn):
         return render_turn(Path(env.project_dir, "docs/conversations", conversation, turn))
+
+    @env.macro
+    def key_to_signs(text_address=""):
+        return render_signs(text_address)
 
     @env.macro
     def edition_metadata():
