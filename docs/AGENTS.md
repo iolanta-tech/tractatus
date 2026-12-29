@@ -43,7 +43,8 @@ license, or a known defect in a source.
    header icon, chooses an edition, and reads the full text with pictures. The
    reader prints it as a book, or saves it as a PDF for an e-ink reader. This
    page has no comparison and no term filter. The pictures accompany the
-   remarks and do not explain them.
+   remarks and do not explain them. A key to the logical signs helps the reader
+   to read the formulas.
 
 ## No commentary
 
@@ -53,5 +54,5 @@ The reader's professor or own agent supplies those. Notes that belong to an
 edition stay, as part of that edition.
 
 Help the reader through navigation, comparison, typography, and exact source
-references. Site text may explain the controls, the numbering, the sources, and
-defects in a source.
+references. Site text may explain the controls, the numbering, the logical signs,
+the sources, and defects in a source.
