@@ -12,6 +12,7 @@ theme:
 nav:
   - index.md
   - illustrated/index.md
+  - signs.md
   - Project:
       - project/index.md
       - Decisions: project/decisions/index.md
