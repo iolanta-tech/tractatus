@@ -1777,4 +1777,11 @@ By [Ludwig Wittgenstein](https://plato.stanford.edu/entries/wittgenstein/#TracLo
 
 <p class="download-book" markdown><a id="download-book" class="md-button" href="https://github.com/iolanta-tech/tractatus/releases/download/book/tractatus-pears-mcguinness.pdf">:material-download: Download as a PDF book</a></p>
 
+<p class="signs-link" markdown>[:material-function-variant: Key to the logical signs](../signs.md)</p>
+
 {{ illustrated_text() }}
+
+<section class="signs" lang="en">
+<h2>Key to the signs</h2>
+{{ key_to_signs() }}
+</section>
