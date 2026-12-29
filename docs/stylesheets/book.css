@@ -60,6 +60,8 @@ article.md-typeset {
 }
 .edition-metadata strong { color: #000; font-weight: 600; }
 .edition-metadata .md-icon { display: none; }
+/* The link to a saved transcription is of no use on paper. */
+.passage small a { display: none; }
 /* On paper, each source is a line with its address. */
 .edition-metadata :is(.site-file, .separator), .edition-metadata a ~ br { display: none; }
 .edition-metadata a[data-address] { display: block; overflow-wrap: anywhere; }
@@ -117,6 +119,8 @@ article.md-typeset {
 /* The table of the sixteen truth-functions fits on one page. */
 .md-typeset [data-remark="5.101"] .passage table { font-size: 11pt; }
 .md-typeset [data-remark="5.101"] .passage table td { padding: .1em .3em; }
+/* Its rows of plain text stay on one page with the words after them. */
+.md-typeset [data-remark="5.101"] .passage .transcription { font-size: 14pt; }
 .md-typeset .footnote { color: #000; font-size: 12pt; }
 
 /* A plate stays on the page of its remark. */
