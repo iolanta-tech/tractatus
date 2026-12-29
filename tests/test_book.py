@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 import typer
 import yaml
 
-from jeeves.book import _computer_fonts, _is_shrunk, _pdf, _with_jpeg, print_book
+from jeeves.book import _MARK, _MARK_REMARKS, _broken_remarks, _computer_fonts, _is_shrunk, _marks, _pdf, _with_jpeg, print_book
 
 PLATES = yaml.safe_load(
     (Path(__file__).resolve().parents[1] / "docs/illustrated/index.md").read_text(encoding="utf-8").split("---\n")[1]
@@ -35,6 +35,28 @@ class BookTest(unittest.TestCase):
                         f'<div style="width: {width}; background: red">words</div>'
                     )
                     self.assertEqual(_is_shrunk(_pdf(page)), shrunk)
+
+    def test_a_remark_that_breaks_between_pages_is_named(self):
+        with sync_playwright() as playwright, playwright.chromium.launch() as browser:
+            page = browser.new_page()
+            page.set_content(
+                "<style>@page { size: 180mm 240mm; margin: 20mm } * { margin: 0 }</style>"
+                + "".join(
+                    f'<div class="remark" data-level="{len(number) // 2}" data-remark="{number}"><div class="passage" hidden>other edition</div>'
+                    f'<div class="passage"><a href="https://example.org/">link</a><p style="height: {height}mm"></p></div></div>'
+                    for number, height in (("1", 100), ("1.1", 60), ("1.11", 60), ("1.12", 60))
+                )
+            )
+            page.evaluate(_MARK_REMARKS, _MARK)
+            pdf = _pdf(page)
+        with Pdf.open(BytesIO(pdf)) as book:
+            marks = [str(mark.A.URI).removeprefix(_MARK) for page in book.pages for mark in _marks(page)]
+        self.assertCountEqual(marks, [f"{end}/{number}" for end in ("start", "end") for number in ("1.1", "1.11", "1.12")])
+        self.assertEqual(_broken_remarks(pdf), ["1.11"])
+        # The book keeps its own links and loses the marks.
+        with Pdf.open(BytesIO(_with_jpeg(pdf))) as book:
+            links = [str(link.A.URI) for page in book.pages for link in page.get("/Annots", [])]
+        self.assertEqual(links, ["https://example.org/"] * 4)
 
     def test_an_edition_becomes_a_book(self):
         with TemporaryDirectory() as directory:
