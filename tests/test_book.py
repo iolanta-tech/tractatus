@@ -1,12 +1,22 @@
+from base64 import b64encode
+from collections import Counter
+from io import BytesIO
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 import unittest
 
+from PIL import Image, ImageChops
+from pikepdf import Name, Pdf, PdfImage, Stream
 from playwright.sync_api import sync_playwright
 import typer
+import yaml
 
-from jeeves.book import _computer_fonts, _is_shrunk, _pdf, print_book
+from jeeves.book import _computer_fonts, _is_shrunk, _pdf, _with_jpeg, print_book
+
+PLATES = yaml.safe_load(
+    (Path(__file__).resolve().parents[1] / "docs/illustrated/index.md").read_text(encoding="utf-8").split("---\n")[1]
+)["plates"]
 
 
 class BookTest(unittest.TestCase):
@@ -33,10 +43,53 @@ class BookTest(unittest.TestCase):
             self.assertEqual(book.name, "tractatus-german.pdf")
             pdf = book.read_bytes()
         self.assertEqual(_computer_fonts(pdf), [])
-        pages = re.findall(rb"/MediaBox \[0 0 (\S+) (\S+)\]", pdf)
+        pages = re.findall(rb"/MediaBox \[ ?0 0 (\S+) (\S+?) ?\]", pdf)
         self.assertGreater(len(pages), 100)
         for width, height in pages:
             self.assertAlmostEqual(float(width) / float(height), 3 / 4, delta=0.01)
+        # Each picture is a JPEG file with the pixels of its drawing.
+        with Pdf.open(BytesIO(pdf)) as opened:
+            pictures = Counter(
+                (int(item.Width), int(item.Height))
+                for item in opened.objects
+                if isinstance(item, Stream) and item.get("/Filter") == Name.DCTDecode
+            )
+        drawings = Counter((plate["width"], plate["height"]) for plate in PLATES.values())
+        self.assertEqual(pictures, drawings)
+        self.assertLess(len(pdf), 200e6)
+
+    def test_a_picture_keeps_its_transparency_and_colors_as_jpeg(self):
+        # Colored lines on soft shades, with a transparent border.
+        shade = Image.linear_gradient("L").resize((600, 400))
+        drawing = Image.merge("RGB", (shade, shade.transpose(Image.Transpose.ROTATE_180), Image.new("L", shade.size, 90)))
+        for left in range(100, 500, 9):
+            drawing.paste(("crimson", "navy", "olive")[left % 3 - 1 if left % 2 else 0], (left, 100, left + 3, 300))
+        drawing.putalpha(Image.radial_gradient("L").resize(shade.size).point(lambda distance: 255 - distance))
+        file = BytesIO()
+        drawing.save(file, "PNG")
+        with sync_playwright() as playwright, playwright.chromium.launch() as browser:
+            page = browser.new_page()
+            page.set_content(f'<img src="data:image/png;base64,{b64encode(file.getvalue()).decode()}">')
+            page.evaluate("document.images[0].decode()")
+            printed = _pdf(page)
+        before, after = (self.pictures(pdf) for pdf in (printed, _with_jpeg(printed)))
+        [(old, old_mask, _)], [(new, new_mask, kind)] = before, after
+        self.assertEqual(kind, Name.DCTDecode)
+        self.assertEqual(new_mask, old_mask)
+        self.assertEqual(new.size, old.size)
+        # Only the visible pixels count.
+        mask = Image.frombytes("L", old.size, old_mask).point(lambda opacity: 255 if opacity > 32 else 0)
+        difference = ImageChops.multiply(ImageChops.difference(old, new), Image.merge("RGB", [mask] * 3))
+        self.assertLess(max(highest for _, highest in difference.getextrema()), 32)
+
+    def pictures(self, pdf):
+        """Give the pixels, the transparency mask and the storage of each picture with a mask."""
+        with Pdf.open(BytesIO(pdf)) as opened:
+            return [
+                (PdfImage(item).as_pil_image().convert("RGB"), item.SMask.read_bytes(), item.Filter)
+                for item in opened.objects
+                if isinstance(item, Stream) and item.get("/Subtype") == Name.Image and "/SMask" in item
+            ]
 
     def test_an_unknown_edition_is_refused(self):
         with TemporaryDirectory() as directory, self.assertRaisesRegex(typer.BadParameter, "klingon"):
