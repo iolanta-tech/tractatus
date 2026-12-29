@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from io import BytesIO
 from pathlib import Path
 import re
 import sys
@@ -19,6 +20,7 @@ import typer
 _ROOT = Path(__file__).resolve().parents[1]
 # The fonts that the page brings along. Any other font comes from the computer.
 _OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "NotoSansMath", "DejaVuSans")
+_JPEG_QUALITY = 92
 _PREPARE = """async () => {
     await loadPrintFonts();
     await Promise.all([["Book Math", "∃"], ["Book Signs", "✕"]].map(
@@ -98,6 +100,30 @@ def _pdf(page) -> bytes:
             return b"".join(parts)
 
 
+def _with_jpeg(pdf: bytes) -> bytes:
+    """Store the pictures of a PDF as JPEG with the same pixels. Chromium stores them without loss, in far more space."""
+    from pikepdf import Name, ObjectStreamMode, Pdf, Stream
+    from PIL import Image
+
+    with Pdf.open(BytesIO(pdf)) as book:
+        for picture in book.objects:
+            if not isinstance(picture, Stream) or picture.get("/Subtype") != Name.Image:
+                continue
+            size = picture.Width, picture.Height
+            pixels = picture.read_bytes()
+            # Transparency masks have one byte for each pixel and stay as they are.
+            if picture.get("/Filter") != Name.FlateDecode or len(pixels) != size[0] * size[1] * 3:
+                continue
+            jpeg = BytesIO()
+            Image.frombytes("RGB", size, pixels).save(jpeg, "JPEG", quality=_JPEG_QUALITY, subsampling=0, optimize=True)
+            if jpeg.tell() < len(picture.read_raw_bytes()):
+                picture.write(jpeg.getvalue(), filter=Name.DCTDecode)
+        output = BytesIO()
+        # Without object streams, the fonts and page sizes stay readable for the checks.
+        book.save(output, object_stream_mode=ObjectStreamMode.disable)
+        return output.getvalue()
+
+
 def _print(address: str, edition: str) -> bytes:
     """Print one edition in a browser of its own, so that several can print at the same time."""
     from playwright.sync_api import sync_playwright
@@ -106,7 +132,10 @@ def _print(address: str, edition: str) -> bytes:
         page = browser.new_page()
         page.goto(f"{address}illustrated/?edition={edition}")
         page.evaluate(_PREPARE)
-        return _pdf(page)
+        pdf = _pdf(page)
+    if _is_shrunk(pdf):
+        raise RuntimeError(f"The pages of {edition} are shrunk: something is wider than its page.")
+    return _with_jpeg(pdf)
 
 
 def _editions(address: str) -> list[str]:
@@ -131,8 +160,6 @@ def print_book(
             raise typer.BadParameter(f"{', '.join(sorted(unknown))}. Choose from: {', '.join(known)}")
         chosen = editions or known
         for edition, pdf in zip(chosen, pool.map(partial(_print, address), chosen)):
-            if _is_shrunk(pdf):
-                raise RuntimeError(f"The pages of {edition} are shrunk: something is wider than its page.")
             target = directory / f"tractatus-{edition}.pdf"
             target.write_bytes(pdf)
             fonts = ", ".join(_computer_fonts(pdf))
