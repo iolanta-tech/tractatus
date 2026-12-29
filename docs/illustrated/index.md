@@ -109,7 +109,7 @@ plates:
     remarks: ["2.0231", "2.0232"]
     width: 1831
     height: 859
-    alt: Pencil drawing of a narrow beam of sunlight passing through a slit in a closed shutter. A glass prism bends the light into a small fan of colour on the sill.
+    alt: Pencil drawing. A thread runs from a ball of plain wool to a half-finished piece of knitting with a raised cable. A second needle lies beside it on the table.
   "2.0233":
     file: images/2.0233.webp
     remarks: ["2.0233", "2.02331"]
