@@ -89,7 +89,7 @@ plates:
     words_from: 62%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a wet rope end on a wooden jetty. It comes apart into strands, and the strands into fine fibers.
+    alt: Pencil drawing. The boards of a crate lie side by side on a bench. Six nails lie in a row in front of them.
   "2.0211":
     file: images/2.0211.webp
     remarks: ["2.0211", "2.0212"]
@@ -560,7 +560,7 @@ plates:
     remarks: ["4.02", "4.021", "4.022"]
     width: 1774
     height: 887
-    alt: Pencil drawing. A track curves across the snow towards a cabin with lit windows, seen through a round opening in a stone wall.
+    alt: Pencil drawing. A cabin, two pines and a winding path are carved on a board in the snow. Behind it, a path with the same bends disappears into fog.
   "4.023":
     file: images/4.023.webp
     remarks: ["4.023"]
@@ -619,11 +619,17 @@ plates:
     alt: Pencil drawing. A flower cut into a wooden mould rises in relief on a biscuit beside it. A rolling pin lies behind them.
   "4.063":
     file: images/4.063.webp
-    remarks: ["4.063", "4.064"]
+    remarks: ["4.063"]
     own_page: true
     width: 1122
     height: 1402
-    alt: Pencil drawing. A glass dropper rests on paper above a single black spot. An open ink bottle stands on the desk below the sheet.
+    alt: Pencil drawing. A large black ink blot with a ragged outline and white openings lies on a sheet of paper. An open ink bottle stands on the desk below the sheet.
+  "4.064":
+    file: images/4.064.webp
+    remarks: ["4.064"]
+    width: 1600
+    height: 1000
+    alt: Pencil drawing. A finished sketch of a sailing boat by a rocky island lies on a desk. A seal and an unused stick of wax lie beside the sheet.
   "4.0641":
     file: images/4.0641.webp
     remarks: ["4.0641"]
@@ -716,11 +722,17 @@ plates:
     alt: Pencil drawing. Three drawers stand open at different depths in a workshop cabinet.
   "4.12721":
     file: images/4.12721.webp
-    remarks: ["4.12721", "4.1273", "4.1274", "4.128"]
+    remarks: ["4.12721", "4.1273", "4.1274"]
     own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing. A stone viaduct crosses a ravine above a stream. Its arches recede into mist along a curve.
+  "4.128":
+    file: images/4.128.webp
+    remarks: ["4.128"]
+    width: 1600
+    height: 1000
+    alt: Pencil drawing. Smooth pebbles of similar size cover a beach up to the edge of still water.
   "4.2":
     file: images/4.2.webp
     remarks: ["4.2", "4.21", "4.211"]
@@ -800,11 +812,17 @@ plates:
     alt: Pencil drawing. Three oil lamps stand on a sill above the lake at dusk. Only the lamp on the right burns.
   "4.442":
     file: images/4.442.webp
-    remarks: ["4.442", "4.45"]
+    remarks: ["4.442"]
     own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing. A path climbs a rocky headland to a lighthouse. A beam of light cuts across the fog above breaking waves.
+  "4.45":
+    file: images/4.45.webp
+    remarks: ["4.45"]
+    width: 1600
+    height: 1000
+    alt: Pencil drawing. Pegs stand in five rows of four holes on a board. The rows hold four, three, two, one and no pegs.
   "4.46":
     file: images/4.46.webp
     remarks: ["4.46"]
@@ -843,7 +861,7 @@ plates:
     remarks: ["4.4661"]
     width: 1774
     height: 887
-    alt: Pencil drawing. Two halves of a broken saucer lie a little apart on a tiled floor. A dark line follows the rim.
+    alt: Pencil drawing. Two crossed oars lie on a jetty. A rope ties them together where they cross.
   "4.5":
     file: images/4.5.webp
     remarks: ["4.5"]
@@ -928,13 +946,13 @@ plates:
     remarks: ["5.134", "5.135", "5.136", "5.1361"]
     width: 1942
     height: 809
-    alt: Pencil drawing. Two halves of a log lie in the snow beside a chopping block.
+    alt: Pencil drawing. Two swings stand in a field. One is high in the air and the other hangs still.
   "5.1362":
     file: images/5.1362.webp
     remarks: ["5.1362", "5.1363"]
     width: 2021
     height: 778
-    alt: Pencil drawing. A trail of paw prints fades into blowing snow before it reaches the trees.
+    alt: Pencil drawing. A pair of skis and two poles stand in the snow above a slope without tracks.
   "5.14":
     file: images/5.14.webp
     remarks: ["5.14", "5.141", "5.142"]
@@ -1046,7 +1064,7 @@ plates:
     words_from: 78%
     width: 1122
     height: 1402
-    alt: Pencil drawing of two mirrors that face each other beside a window. Their frames repeat in the glass, smaller and smaller.
+    alt: Pencil drawing. A rope lies on a bench by a window. It is straight apart from two soft bends in the middle.
   "5.3":
     file: images/5.3.webp
     remarks: ["5.3"]
@@ -1075,11 +1093,17 @@ plates:
     alt: Pencil drawing. Open scissors lie on a length of cloth under a skylight.
   "5.43":
     file: images/5.43.webp
-    remarks: ["5.43", "5.44", "5.441", "5.442"]
+    remarks: ["5.43", "5.44", "5.441"]
     own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing. Rows of rafters cross the beams above sacks in a granary. Stripes of sunlight fall on the sacks.
+  "5.442":
+    file: images/5.442.webp
+    remarks: ["5.442"]
+    width: 1600
+    height: 1000
+    alt: Pencil drawing. A wooden folding rule lies closed on a table. Its brass joints show at both ends.
   "5.45":
     file: images/5.45.webp
     remarks: ["5.45"]
@@ -1249,7 +1273,7 @@ plates:
     remarks: ["5.5321"]
     width: 1774
     height: 887
-    alt: Pencil drawing. Two clear glass bottles stand on a sill overlooking the lake.
+    alt: Pencil drawing. A coil of rope hangs on one of seven wooden pegs. The other six are bare.
   "5.533":
     file: images/5.533.webp
     remarks: ["5.533", "5.534", "5.535", "5.5351", "5.5352"]
@@ -1312,7 +1336,7 @@ plates:
     remarks: ["5.5561"]
     width: 1610
     height: 977
-    alt: Pencil drawing. A swallow flies above an empty cage on a terrace. Moonlight falls on the hills and the water beyond.
+    alt: Pencil drawing. Four different rowing boats lie on a small lake, seen from above. The shore closes around them.
   "5.5562":
     file: images/5.5562.webp
     remarks: ["5.5562", "5.5563"]
@@ -1338,7 +1362,7 @@ plates:
     remarks: ["5.61"]
     width: 2021
     height: 778
-    alt: Pencil drawing. An oval porthole frames a mountain peak above the clouds.
+    alt: Pencil drawing. A lantern lights stones and grasses in the snow. The drawing ends where its light ends.
   "5.62":
     file: images/5.62.webp
     remarks: ["5.62", "5.621"]
@@ -1430,11 +1454,17 @@ plates:
     alt: Pencil drawing. Three dominoes lie end to end on a boat seat. The numbers of dots match at both joins.
   "6.1203":
     file: images/6.1203.webp
-    remarks: ["6.1203", "6.121"]
+    remarks: ["6.1203"]
     own_page: true
     width: 1122
     height: 1402
     alt: Pencil drawing. An inkblot spreads symmetrically on either side of a crease in a sheet of paper. A screw press stands behind it.
+  "6.121":
+    file: images/6.121.webp
+    remarks: ["6.121"]
+    width: 1600
+    height: 1000
+    alt: Pencil drawing. Two level ropes hold an iron ring midway between two equal posts on a shore.
   "6.122":
     file: images/6.122.webp
     remarks: ["6.122", "6.1221"]
@@ -1597,7 +1627,7 @@ plates:
     remarks: ["6.35"]
     width: 1774
     height: 887
-    alt: Pencil drawing. A colander rests on its side by an open window. Spots of sunlight punctuate its shadow.
+    alt: Pencil drawing. A sheet with irregular ink spots lies beside an empty wooden frame with a square mesh.
   "6.36":
     file: images/6.36.webp
     remarks: ["6.36", "6.361"]
@@ -1679,7 +1709,7 @@ plates:
     remarks: ["6.422", "6.423"]
     width: 2024
     height: 777
-    alt: Pencil drawing. Brass weights balance a sack on the other pan of a shop scale.
+    alt: Pencil drawing. A lantern burns at the end of a jetty at dusk. The lake is empty.
   "6.43":
     file: images/6.43.webp
     remarks: ["6.43", "6.431", "6.4311"]
