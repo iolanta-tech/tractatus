@@ -16,7 +16,7 @@
 
 html, body { background: var(--paper); print-color-adjust: exact; }
 .md-header, .md-sidebar, .md-footer, .md-skip, .headerlink, .copy-link,
-.source-page, .download-book, .footnote-backref, h1 .twemoji { display: none !important; }
+.source-page, .download-book, .signs-link, .footnote-backref, h1 .twemoji { display: none !important; }
 .md-main__inner, .md-content, .md-content__inner { display: block; max-width: none; margin: 0; padding: 0 !important; }
 .md-content__inner::before { display: none; }
 article.md-typeset {
@@ -171,3 +171,15 @@ article.md-typeset {
 .md-typeset .sheet.own-page.wide > .plate { height: calc(var(--drawing) * var(--sheet-height)); }
 .sheet .remark[data-level="0"] { break-before: auto; }
 .sheet .source-page { display: none; }
+
+/* The key to the signs is the last page of the book. */
+.signs { page: text; break-before: page; font-size: 12.5pt; line-height: 1.3; }
+.md-typeset .signs h2 { margin: 0 0 4mm; color: #000; font: 400 20pt/1.2 "EB Garamond", Georgia, serif; letter-spacing: 0; }
+.md-typeset .signs p { margin: 3mm 0 1.5mm; }
+.md-typeset .signs table:not([class]) { display: table; width: 100%; border: 0; border-collapse: collapse; background: none; font: inherit; }
+.md-typeset .signs table:not([class]) :is(th, td) { min-width: 0; padding: .6mm 3mm .6mm 0; border: 0; border-bottom: .2mm solid #6b5d4d66; vertical-align: baseline; }
+.md-typeset .signs table:not([class]) th { font-weight: 600; white-space: nowrap; }
+/* Material puts each table in boxes that reach into the margins, and the browser would then shrink every page. */
+.md-typeset .signs :is(.md-typeset__scrollwrap, .md-typeset__table) { display: block; margin: 0; padding: 0; overflow: visible; }
+/* Only the book of the Spanish Wikisource edition needs its line. */
+body:not(:has(#reading-edition option[value="wikisource-spanish"]:checked)) .signs-wikisource { display: none; }
