@@ -18,6 +18,7 @@ import yaml
 
 from jeeves.book import _pdf
 from tractatus.macros import _place
+from tractatus.signs import _DOTS, _SIGNS
 
 ENGLISH = "pears-mcguinness"
 DESKTOP = {"viewport": {"width": 1440, "height": 900}}
@@ -746,6 +747,59 @@ class ReadingPageTest(unittest.TestCase):
                     address = link.evaluate("link => getComputedStyle(link, '::after').content")
                     self.assertRegex(address, r'^": [a-z.]+[.](com|edu|org)/')
                 self.assertLess(bottom, 740)
+
+    def test_each_link_of_the_key_leads_to_a_remark_of_the_home_page(self):
+        self.open("signs/")
+        links = self.page.locator("article a[href*='/#']").evaluate_all(
+            "links => links.map(link => [link.textContent, link.href])"
+        )
+        # One link for each row of the two tables, and two in the paragraph about letters.
+        self.assertEqual(len(links), len(_SIGNS) + len(_DOTS) + 2)
+        self.page.goto(self.address)
+        for number, address in links:
+            with self.subTest(remark=number):
+                self.assertEqual(address, f"{self.address}#{number}")
+                expect(self.page.locator(f'[id="{number}"][data-remark="{number}"]')).to_have_count(1)
+
+    def test_the_key_is_a_page_of_the_printed_book_only(self):
+        # The text area of a printed page: 140 by 196 mm, at 96 pixels per inch.
+        self.open("illustrated/")
+        section = self.page.locator("section.signs")
+        expect(section).to_be_hidden()
+        self.page.set_viewport_size({"width": 529, "height": 740})
+        choice = self.page.locator("#reading-edition")
+        for edition in choice.locator("option").evaluate_all("options => options.map(option => option.value)"):
+            with self.subTest(edition=edition):
+                self.page.emulate_media(media="screen")
+                choice.select_option(edition)
+                expect(section).to_be_hidden()
+                self.page.emulate_media(media="print")
+                expect(section).to_be_visible()
+                expect(section).to_have_css("break-before", "page")
+                expect(section.locator(".signs-wikisource")).to_be_visible(visible=edition == "wikisource-spanish")
+                # Material's boxes around a table must not reach into the margins or hide a part of it.
+                left, right, height, clipped = section.evaluate("""section => {
+                    const boxes = [section, ...section.querySelectorAll("*")]
+                        .filter(item => item.checkVisibility() && item.getClientRects().length);
+                    const edges = boxes.map(item => item.getBoundingClientRect());
+                    return [
+                        Math.min(...edges.map(edge => edge.left)),
+                        Math.max(...edges.map(edge => edge.right)),
+                        Math.max(...edges.map(edge => edge.bottom)) - section.getBoundingClientRect().top,
+                        boxes.filter(item => item.clientWidth && item.scrollWidth > item.clientWidth + 1)
+                            .map(item => item.outerHTML.slice(0, 80)),
+                    ];
+                }""")
+                self.assertGreaterEqual(left, 0)
+                self.assertLessEqual(right, 529)
+                self.assertLessEqual(height, 740)
+                self.assertEqual(clipped, [])
+
+    def test_the_illustrated_page_links_to_the_key(self):
+        self.open(f"illustrated/?edition={ENGLISH}")
+        self.page.get_by_role("link", name="Key to the logical signs").click()
+        expect(self.page).to_have_url(re.compile(rf"^{re.escape(self.address)}signs/(\?.*)?$"))
+        expect(self.page.get_by_role("heading", level=1, name="Key to the signs")).to_be_visible()
 
     def test_the_illustrated_link_is_before_the_project_link(self):
         for address in ("", "illustrated/"):
