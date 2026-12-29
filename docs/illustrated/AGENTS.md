@@ -57,5 +57,6 @@ The plate for 2.012 is the example: it follows 2.011, the same cleat without the
 ## Check
 
 Run `j print-book` to print every edition into `books/`, or `j print-book german` for
-one. Look at the changed plate and both its neighbours in the PDF. Look for a page
-that starts in the middle of a remark. Check the page on a narrow screen too.
+one. Look at the changed plate and both its neighbours in the PDF. The command
+names each remark that breaks between pages. Only a remark longer than a page may
+be there. Check the page on a narrow screen too.
