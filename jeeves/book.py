@@ -19,7 +19,7 @@ import typer
 
 _ROOT = Path(__file__).resolve().parents[1]
 # The fonts that the page brings along. Any other font comes from the computer.
-_OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "NotoSansMath", "DejaVuSans")
+_OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "Garamond-Math", "NotoSansMath", "DejaVuSans")
 _JPEG_QUALITY = 92
 _PREPARE = """async () => {
     await loadPrintFonts();
