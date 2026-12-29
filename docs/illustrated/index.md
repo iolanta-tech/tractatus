@@ -330,7 +330,7 @@ plates:
     words_from: 66%
     width: 1122
     height: 1402
-    alt: Pencil drawing of a composing stick with a row of metal type, seen from the side. Three spare pieces of type lie next to it on the wood.
+    alt: Pencil drawing. A composing stick holds six pieces of metal type with raised letters in a row. Two loose pieces lie in front of it on a table by the lake.
   "3.203":
     file: images/3.203.webp
     remarks: ["3.203", "3.21", "3.22", "3.221"]
