@@ -30,6 +30,8 @@ article.md-typeset {
   font-variant-numeric: oldstyle-nums;
 }
 .md-typeset a { color: inherit; }
+/* A thin line tells the reader of the PDF that the number of the remark is a link. */
+.md-typeset .remark-reference { text-decoration: underline .2mm #6b5d4d99; text-underline-offset: .15em; }
 
 /* Title page. The credits stand at its foot, like a publisher's imprint. */
 .md-typeset h1 {
@@ -181,7 +183,7 @@ article.md-typeset {
 .md-typeset .signs h2 { margin: 0 0 4mm; color: #000; font: 400 20pt/1.2 "EB Garamond", Georgia, serif; letter-spacing: 0; }
 .md-typeset .signs p { margin: 3mm 0 1.5mm; }
 .md-typeset .signs table:not([class]) { display: table; width: 100%; border: 0; border-collapse: collapse; background: none; font: inherit; }
-.md-typeset .signs table:not([class]) :is(th, td) { min-width: 0; padding: .6mm 3mm .6mm 0; border: 0; border-bottom: .2mm solid #6b5d4d66; vertical-align: baseline; }
+.md-typeset .signs table:not([class]) :is(th, td) { min-width: 0; padding: .45mm 3mm .45mm 0; border: 0; border-bottom: .2mm solid #6b5d4d66; vertical-align: baseline; }
 .md-typeset .signs table:not([class]) th { font-weight: 600; white-space: nowrap; }
 /* Material puts each table in boxes that reach into the margins, and the browser would then shrink every page. */
 .md-typeset .signs :is(.md-typeset__scrollwrap, .md-typeset__table) { display: block; margin: 0; padding: 0; overflow: visible; }

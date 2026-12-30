@@ -160,6 +160,8 @@
       const number = remark.querySelector(".remark-number");
       number.setAttribute("aria-label", term ? `Read ${remark.id} in context` : `Remark ${remark.id}`);
       number.href = contextPrefix + "#" + remark.id;
+      // The results can leave out the remark that a passage refers to, so its link opens the full text.
+      for (const link of remark.querySelectorAll(".remark-reference")) link.href = contextPrefix + "#" + link.textContent;
       if (term && !remark.hidden && !remark.querySelector(".copy-link")) {
         const button = copyLink.cloneNode(true);
         button.setAttribute("aria-label", `Copy link to ${remark.id} in these results`);
