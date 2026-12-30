@@ -82,7 +82,7 @@ plates:
     remarks: ["2.014", "2.0141"]
     width: 1818
     height: 865
-    alt: Pencil drawing. The two halves of a dovetail joint stand just apart on a bench among curled shavings.
+    alt: Pencil drawing. Two boards with matching square fingers stand just apart on a bench among curled shavings.
   "2.02":
     file: images/2.02.webp
     remarks: ["2.02", "2.0201", "2.021"]
