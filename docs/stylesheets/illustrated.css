@@ -1,7 +1,9 @@
 /* The look that the illustrated page and its printed book share. */
 /* The fonts of the formulas and signs come with the site, so that each browser shows the same signs. */
-/* Garamond-Math belongs to EB Garamond, the font of the words. */
-@font-face { font-family: "Book Math"; src: url("fonts/Garamond-Math.otf"); }
+/* Garamond-Math belongs to EB Garamond, the font of the words. Its ∃ is narrow and touches the variable,
+   so this sign comes from Latin Modern Math, the standard font of TeX. */
+@font-face { font-family: "Book Math"; src: url("fonts/Garamond-Math.otf"); unicode-range: U+0-2202, U+2204-10FFFF; }
+@font-face { font-family: "Book Exists"; src: url("fonts/latinmodern-math.otf"); unicode-range: U+2203; }
 @font-face { font-family: "Book Signs"; src: url("fonts/DejaVuSans.ttf"); }
 /* The words use these fonts only for signs, never for letters. */
 @font-face { font-family: "Book Text Signs"; src: url("fonts/NotoSansMath-Regular.ttf"); unicode-range: U+370-3FF, U+2190-22FF, U+27C0-2AFF; }
@@ -9,7 +11,7 @@
 /* The paper of the pictures. `book.css` repeats the color for the page margins. */
 :root { --paper: #fcf4e6; --md-default-bg-color: var(--paper); }
 article.md-typeset { font-family: "EB Garamond", "Tiro Devanagari Hindi", "Book Text Signs", Georgia, serif; }
-article.md-typeset math { font-family: "Book Math", "EB Garamond", "Book Signs", math; }
+article.md-typeset math { font-family: "Book Math", "Book Exists", "EB Garamond", "Book Signs", math; }
 article.md-typeset :is(.symbol, .sfmiddle) { font-family: "Book Signs"; }
 .md-typeset h1 { font-family: inherit; }
 .md-typeset h1, .md-typeset h1 + p, .md-typeset .illustrator, .edition-metadata { text-align: center; }
