@@ -835,7 +835,7 @@ plates:
     remarks: ["4.461", "4.4611"]
     width: 2021
     height: 778
-    alt: Pencil drawing. A strap passes through one of two iron rings on a stable door.
+    alt: Pencil drawing. A diagonal line divides a lake with a jetty and a moored boat. The sun shines on calm water on the left. Rain and lightning fall on rough water on the right.
   "4.462":
     file: images/4.462.webp
     remarks: ["4.462", "4.463"]
@@ -855,7 +855,7 @@ plates:
     remarks: ["4.466"]
     width: 2172
     height: 724
-    alt: Pencil drawing. The teeth of two iron wheels mesh between the hubs on a wooden board.
+    alt: Pencil drawing. Three cog wheels mesh on the pins of an oval plate on a workbench. Five loose cog wheels lie to the right.
   "4.4661":
     file: images/4.4661.webp
     remarks: ["4.4661"]
@@ -868,7 +868,7 @@ plates:
     own_page: true
     width: 1122
     height: 1402
-    alt: Pencil drawing. A blank sheet lies beneath the raised plate of a screw press. Wood shavings lie around its feet.
+    alt: Pencil drawing. An empty brick mould lies on a bench. Rows of bricks dry on boards behind it by a lake. A leaf, a bird track and a ring mark the nearest ones.
   "4.51":
     file: images/4.51.webp
     remarks: ["4.51", "4.52", "4.53"]
@@ -1077,7 +1077,7 @@ plates:
     remarks: ["5.31", "5.32"]
     width: 2022
     height: 778
-    alt: Pencil drawing. A rope lies coiled on the cobbles at the foot of a stone well.
+    alt: Pencil drawing. A rope runs from a coil on the cobbles to a bucket on the rim of a stone well.
   "5.4":
     file: images/5.4.webp
     remarks: ["5.4", "5.41"]
@@ -1406,7 +1406,7 @@ plates:
     remarks: ["6.001", "6.002", "6.01"]
     width: 2022
     height: 778
-    alt: Pencil drawing. A broad belt twists between two pulleys in a sunlit textile mill.
+    alt: Pencil drawing. A crossed belt runs round two pulleys in a sunlit textile mill.
   "6.02":
     file: images/6.02.webp
     remarks: ["6.02"]
