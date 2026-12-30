@@ -173,6 +173,18 @@ def render_plain_lines(parser, text):
                 parser.feed(escape(part))
 
 
+def link_remarks(html, numbers):
+    """Link each number of a remark in the words of a passage to that remark. Formulas and links stay as they are."""
+    def link(match):
+        if not match["number"] or match["number"] not in numbers:
+            return match[0]
+        return f'<a class="remark-reference" href="#{match["number"]}">{match["number"]}</a>'
+
+    return re.sub(
+        r"(?s)<(math|a)\b.*?</\1>|<[^>]*>|(?<![\d.,])(?P<number>[1-7]\.\d+)(?!\d|[.,]\d)", link, html
+    )
+
+
 def edition_rows(env):
     query = Path(env.project_dir, "docs/queries/parallel-editions.rq").read_text(encoding="utf-8")
     editions = {}
@@ -272,7 +284,7 @@ def parallel_editions(env, parser_class):
                 if first:
                     labels[number] = parser.toc_label(number)
                 # Markdown replaces a literal tab with spaces that depend on the tags before it.
-                html = bind_formulas("".join(parser.parts)).replace("\t", "&#9;")
+                html = link_remarks(bind_formulas("".join(parser.parts)), grouped).replace("\t", "&#9;")
                 block = (
                     f'<div class="passage" data-edition="{escape(edition)}" lang="{escape(language)}"{attributes}>'
                     f"{html}</div>"
