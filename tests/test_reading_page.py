@@ -266,6 +266,32 @@ class ReadingPageTest(unittest.TestCase):
                 self.assertGreaterEqual(self.below_header("4.05"), 0)
                 self.assertLess(self.below_header("4.05"), 60)
 
+    def test_a_remark_that_the_text_names_is_a_link_in_each_edition(self):
+        for path in ("", "illustrated/"):
+            self.open(path)
+            choice = self.page.locator("#reading-edition")
+            for edition in choice.locator("option").evaluate_all("options => options.map(option => option.value)"):
+                with self.subTest(path=path, edition=edition):
+                    choice.select_option(edition)
+                    links = self.page.locator(".remark-reference:visible").evaluate_all(
+                        "links => links.map(link => [link.closest('.remark').id, link.textContent, link.getAttribute('href')])"
+                    )
+                    self.assertEqual(links, [["5.151", "5.101", "#5.101"], ["5.31", "4.31", "#4.31"], ["5.31", "4.442", "#4.442"]])
+            self.remark("5.31").get_by_role("link", name="4.442").last.click()
+            expect(self.page).to_have_url(re.compile(r"#4[.]442$"))
+            self.settle()
+            self.assertGreaterEqual(self.below_header("4.442"), 0)
+
+    def test_a_remark_that_a_result_names_opens_in_the_full_text(self):
+        self.open(f"?edition={ENGLISH}&term=elementarsatz")
+        expect(self.remark("4.442")).to_be_hidden()
+        self.remark("5.31").get_by_role("link", name="4.442").click()
+        expect(self.page).to_have_url(f"{self.address}?edition={ENGLISH}#4.442")
+        expect(self.remark("4.442")).to_be_visible()
+        expect(self.label).to_be_hidden()
+        self.page.go_back()
+        expect(self.label).to_contain_text("Elementarsatz")
+
     def test_a_result_opens_in_context_without_a_reload(self):
         self.open(f"?edition=german&compare={ENGLISH}&term=wirklichkeit#2.06")
         self.center("4.05")
