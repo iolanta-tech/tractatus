@@ -699,7 +699,7 @@ plates:
     remarks: ["4.1252"]
     width: 2172
     height: 724
-    alt: Pencil drawing. Stone steps wind round the outside of a tower beneath a curved iron rail.
+    alt: Pencil drawing. Stone steps project from the wall of a round tower and wind away to the right.
   "4.126":
     file: images/4.126.webp
     remarks: ["4.126"]
