@@ -17,6 +17,8 @@ _SIGNS = [
     (r"(x) \mathbin{.} fx", r"\forall x \, fx", "$fx$ is true for every $x$", "5.441"),
     (r"(\exists x) \mathbin{.} fx", r"\exists x \, fx", "$fx$ is true for at least one $x$", "5.441"),
     (r"aRb", r"R(a, b)", "$a$ stands in the relation $R$ to $b$", "3.1432"),
+    (r"O' a", r"O(a)", "the operation $O$ applied to $a$", "5.2521"),
+    (r"\xi", r"x", "a variable: it stands for any of its values", "5.2521"),
     (r"a = b \; \text{Def.}", r"b \coloneqq a", "$b$ is a new sign for $a$", "4.241"),
 ]
 # Formulas of the book whose dots group, and their form with brackets.
