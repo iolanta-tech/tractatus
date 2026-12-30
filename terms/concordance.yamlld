@@ -74,3 +74,8 @@ terms:
     german: [Satzzeichen, Satzzeichens]
     pears: propositional sign
     ogden: [propositional sign, sign of a proposition]
+  - $id: term:Erläuterung
+    $type: Term
+    german: [Erläuterungen, erläutern]
+    pears: elucidations
+    ogden: [elucidations, elucidatory]
