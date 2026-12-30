@@ -19,13 +19,13 @@ import typer
 
 _ROOT = Path(__file__).resolve().parents[1]
 # The fonts that the page brings along. Any other font comes from the computer.
-_OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "Garamond-Math", "NotoSansMath", "DejaVuSans")
+_OWN_FONTS = ("EBGaramond", "TiroDevaHindi", "Garamond-Math", "LatinModernMath", "NotoSansMath", "DejaVuSans")
 _JPEG_QUALITY = 92
 _PREPARE = """async () => {
     await loadPrintFonts();
-    await Promise.all([["Book Math", "∃"], ["Book Signs", "✕"]].map(
+    await Promise.all([["Book Math", "x"], ["Book Exists", "∃"], ["Book Signs", "✕"]].map(
         ([font, sign]) => document.fonts.load(`1em "${font}"`, sign)));
-    const missing = ["EB Garamond", "Tiro Devanagari Hindi", "Book Math", "Book Signs"]
+    const missing = ["EB Garamond", "Tiro Devanagari Hindi", "Book Math", "Book Exists", "Book Signs"]
         .filter(font => ![...document.fonts].some(
             face => face.family.replaceAll('"', "") === font && face.status === "loaded"));
     if (missing.length) throw new Error(`These fonts did not load: ${missing.join(", ")}`);
