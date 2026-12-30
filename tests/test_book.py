@@ -69,6 +69,14 @@ class BookTest(unittest.TestCase):
         self.assertGreater(len(pages), 100)
         for width, height in pages:
             self.assertAlmostEqual(float(width) / float(height), 3 / 4, delta=0.01)
+        # The remarks that the text names are links to their pages.
+        with Pdf.open(BytesIO(pdf)) as opened:
+            targets = Counter(
+                str(link.get("/Dest", link.get("/A", {}).get("/D", ""))).removeprefix("/")
+                for page in opened.pages for link in page.get("/Annots", []) if "/URI" not in link.get("/A", {})
+            )
+        # Each remark has a link at its own number. 5.101 also has one in the key to the signs.
+        self.assertEqual([targets[number] for number in ("4.31", "4.442", "5.101")], [2, 2, 3])
         # Each picture is a JPEG file with the pixels of its drawing.
         with Pdf.open(BytesIO(pdf)) as opened:
             pictures = Counter(
