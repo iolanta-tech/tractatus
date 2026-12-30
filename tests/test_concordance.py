@@ -72,3 +72,10 @@ class ConcordanceTest(unittest.TestCase):
         self.assertIn("3.12", numbers["german"])
         self.assertEqual(numbers["pears-mcguinness"], numbers["german"])
         self.assertEqual(numbers["ogden-ramsey"], numbers["german"])
+
+    def test_elucidation_includes_the_german_verb_and_is_labelled_with_the_noun(self):
+        term = self.concordance.filters()["erläuterung"]
+        self.assertEqual(term["german"], "Erläuterung")
+        self.assertEqual(term["numbers"], ["3.263", "4.112", "6.54"])
+        for edition, numbers in self.concordance.occurrences["Erläuterung"].items():
+            self.assertEqual(numbers, set(term["numbers"]), edition)
