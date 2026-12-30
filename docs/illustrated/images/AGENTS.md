@@ -59,7 +59,12 @@ Let the page supply the blank paper.
    light source. Count repeated details and match them to their reflections.
 5. Check the editorial metadata in the plate entry. Verify the file path,
    dimensions, ordered `remarks`, and `words_from` where applicable.
-   Describe the visible scene in `alt`. Keep the interpretation private.
+   Describe the visible scene in `alt`. Keep the interpretation out of the site.
+   Record it in `illustrations/ideas.yamlld` at the root of the repository, one entry for
+   each picture. `idea` says in one sentence what in the picture stands for what in the
+   remark. `fit` is `clear` when a reader sees that at once, `loose` when the reader
+   needs the sentence, and `none` when the picture does not show it. `expresses` names
+   the remarks that the picture shows.
    Avoid `: ` and ` #` in unquoted YAML descriptions.
 
 ## Prompt recipe
