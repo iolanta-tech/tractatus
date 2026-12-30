@@ -12,7 +12,7 @@ from tractatus.signs import _DOTS, _SIGNS
 # The saved transcription has characters where the key has TeX commands.
 SIGNS = {
     r"\mathbin": "", r"\text": "", r"\sim": "~", r"\vee": "∨", r"\vert": "|", r"\supset": "⊃",
-    r"\equiv": "≡", r"\exists": "∃", r"\,": "", r"\;": "",
+    r"\equiv": "≡", r"\exists": "∃", r"\xi": "ξ", "'": "’", r"\,": "", r"\;": "",
 }
 
 
