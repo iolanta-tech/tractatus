@@ -1,7 +1,31 @@
 # Illustrated plates
 
-Read the remarks together. Choose one visible relation that suggests the idea
-without a caption. Reuse the lake house, winter shore, window, desk, or boat
+## Start from the idea
+
+The idea is primary, and the picture carries it out. Each picture has one entry in
+`illustrations/ideas.yamlld` at the root of the repository. For a new picture, or for
+another subject, work in this order:
+
+1. **Write the idea.** Read the remarks together, with their neighbours. Choose one
+   visible relation that suggests the thought without a caption. In `idea`, say in one
+   sentence what in the picture stands for what in the remark.
+2. **Check the idea against the text.** It must not claim what the remark does not say.
+   Change a weak idea now, before anything is drawn.
+3. **Draw from the idea.** Put its visible relation into the prompt.
+4. **Compare the picture with the idea.** If the picture misses it, draw again. Do not
+   rewrite the idea to describe what came out.
+5. **Rate the picture.** `fit` is `clear` when a reader sees the idea at once, `loose` when
+   the reader needs the sentence, and `none` when the picture does not show the remark.
+   `expresses` names the remarks that the picture shows. Do not add a new picture with `none`.
+
+When you correct an idea, look at its picture again: it may need a new drawing. A
+correction that leaves the idea as it is, such as a wrong shadow, starts at step 3.
+The `idea` of an entry with `none` only says what its picture misses. Write an idea to
+draw from before you redraw that picture.
+
+## Draw in one style
+
+Reuse the lake house, winter shore, window, desk, or boat
 when the same motif can carry a new idea.
 
 Use a plain style reference such as the [walnut shell halves](3.04.webp).
@@ -59,12 +83,8 @@ Let the page supply the blank paper.
    light source. Count repeated details and match them to their reflections.
 5. Check the editorial metadata in the plate entry. Verify the file path,
    dimensions, ordered `remarks`, and `words_from` where applicable.
-   Describe the visible scene in `alt`. Keep the interpretation out of the site.
-   Record it in `illustrations/ideas.yamlld` at the root of the repository, one entry for
-   each picture. `idea` says in one sentence what in the picture stands for what in the
-   remark. `fit` is `clear` when a reader sees that at once, `loose` when the reader
-   needs the sentence, and `none` when the picture does not show it. `expresses` names
-   the remarks that the picture shows.
+   Describe the visible scene in `alt`. Keep the interpretation out of the site: it
+   belongs in the ideas file.
    Avoid `: ` and ` #` in unquoted YAML descriptions.
 
 ## Prompt recipe
