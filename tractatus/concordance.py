@@ -55,7 +55,7 @@ class Concordance:
         """Select remarks by the German term. Give each edition's own words."""
         return {
             term.lower(): {
-                "german": self.label(term, "german"),
+                "german": term.replace("-", " "),
                 "numbers": sorted(self.occurrences[term]["german"]),
                 "words": {
                     edition: {
