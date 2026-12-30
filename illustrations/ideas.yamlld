@@ -93,7 +93,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.014.webp
     illustrates: [remark:2.014, remark:2.0141]
-    idea: "The two halves of the dovetail, apart but cut to fit each other: the remark's form of an object, its possibility of occurring in combination."
+    idea: "The two boards of the joint, apart but cut to fit each other: the remark's form of an object, its possibility of occurring in combination."
     fit: clear
     expresses: [remark:2.0141]
   - $id: plate:2.02
