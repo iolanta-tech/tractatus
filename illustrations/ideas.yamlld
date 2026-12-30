@@ -15,14 +15,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/1.webp
     illustrates: [remark:1]
-    idea: "The house and its reflection make an inverted A, the logical sign for 'all': the remark's world as all that is the case."
+    idea: "The upside-down gable with its crossbar makes an inverted A, the logical sign for all: the world as all that is the case."
     fit: loose
     expresses: [remark:1]
   - $id: plate:1.1
     $type: Plate
     image: docs/illustrated/images/1.1.webp
     illustrates: [remark:1.1, remark:1.11, remark:1.12, remark:1.13]
-    idea: "The rings spreading among reeds and pebbles are something happening, not one more thing: the remark's facts as against things."
+    idea: "The rings show how the water is disturbed among reeds and pebbles: a likeness for how things stand, as against the things themselves."
     fit: loose
     expresses: [remark:1.1]
   - $id: plate:1.2
@@ -57,14 +57,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.0121.webp
     illustrates: [remark:2.0121]
-    idea: "The boat hanging above the water, where no boat can be: the remark's thing outside every situation, which we cannot imagine."
+    idea: "Even lifted off the water, the boat stays in space above its shadow: we cannot imagine a spatial object outside space."
     fit: loose
     expresses: [remark:2.0121]
   - $id: plate:2.0122
     $type: Plate
     image: docs/illustrated/images/2.0122.webp
     illustrates: [remark:2.0122, remark:2.0123]
-    idea: "The loose peg that could go into any of the three holes: the remark's thing independent of each situation, yet dependent on possible connexions."
+    idea: "The loose peg occupies none of the three holes, yet knowing its shape lets us see all three possible placements."
     fit: loose
     expresses: [remark:2.0122, remark:2.0123]
   - $id: plate:2.01231
@@ -99,14 +99,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.02.webp
     illustrates: [remark:2.02, remark:2.0201, remark:2.021]
-    idea: "The separate boards and nails, the parts of something that could be assembled: the remark's complex resolved into its constituents."
+    idea: "Loose boards and nails lie as constituents of a possible whole: a likeness for how statements about a complex resolve into statements about constituents."
     fit: loose
     expresses: [remark:2.0201]
   - $id: plate:2.0211
     $type: Plate
     image: docs/illustrated/images/2.0211.webp
     illustrates: [remark:2.0211, remark:2.0212]
-    idea: "The blank sketchbook with the pencil lying idle across it: the remark's case in which we could not sketch any picture of the world."
+    idea: "The blank book with its idle pencil shows no picture of the lake, though the reason, a world without substance, is missing."
     fit: loose
     expresses: [remark:2.0212]
   - $id: plate:2.022
@@ -134,14 +134,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.024.webp
     illustrates: [remark:2.024, remark:2.025, remark:2.0251, remark:2.026, remark:2.027]
-    idea: "The branch that goes on behind the frosted pane, whatever can be made out there: the remark's substance subsisting independently of what is the case."
+    idea: "One branch runs from the clear pane into the frosted one, unchanged by the difference between them: a likeness for what subsists whatever is the case."
     fit: loose
     expresses: [remark:2.024]
   - $id: plate:2.0271
     $type: Plate
     image: docs/illustrated/images/2.0271.webp
     illustrates: [remark:2.0271, remark:2.0272]
-    idea: "The same two pebbles moved from their old hollows into a new arrangement: the remark's unalterable objects in a changing configuration."
+    idea: "The hollows show where the two pebbles lay: the same stones in new places, for unalterable objects whose configuration changes."
     fit: clear
     expresses: [remark:2.0271]
   - $id: plate:2.03
@@ -155,7 +155,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.033.webp
     illustrates: [remark:2.033, remark:2.034]
-    idea: "The two like chains lying one curved and one straight: the remark's form as the possibility of different structures."
+    idea: "Like links lie slack in one chain and straight in the other: a loose likeness for links whose form allows more than one arrangement."
     fit: loose
     expresses: [remark:2.033]
   - $id: plate:2.04
@@ -176,37 +176,36 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.1.webp
     illustrates: [remark:2.1, remark:2.11, remark:2.12, remark:2.13]
-    idea: "The small model jetty and boat made on the workbench: the remark's picture as a model of reality, with elements corresponding to objects."
+    idea: "The miniature boat tied to the model jetty pictures a fact, with each wooden part standing for its counterpart in the scene."
     fit: clear
-    expresses: [remark:2.1, remark:2.12]
+    expresses: [remark:2.1, remark:2.12, remark:2.13]
   - $id: plate:2.131
     $type: Plate
     image: docs/illustrated/images/2.131.webp
     illustrates: [remark:2.131, remark:2.14, remark:2.141]
-    idea: "The drawing of the boat that lies in the boat as one more thing among its seats: the remark's picture that is itself a fact."
+    idea: "The boat drawn on the card has its hull, seats and card in a definite relation: the picture is itself a fact."
     fit: loose
     expresses: [remark:2.141]
   - $id: plate:2.15
     $type: Plate
     image: docs/illustrated/images/2.15.webp
     illustrates: [remark:2.15, remark:2.151, remark:2.1511]
-    idea: "The set square that fits exactly into the corner of the sheet: the remark's same relation shared by two things, though no picture is drawn."
+    idea: "The set square and the corner of the sheet share one right angle: a likeness for one relation found in two things, though no picture is drawn."
     fit: loose
     expresses: [remark:2.151]
   - $id: plate:2.1512
     $type: Plate
     image: docs/illustrated/images/2.1512.webp
     illustrates: [remark:2.1512, remark:2.15121, remark:2.1513]
-    idea: "The folding ruler with its graduation lines laid along the plank: the remark's picture laid against reality like a measure."
+    idea: "The ruler lies along the plank like a picture against reality, with only the tips of its graduation lines meeting the wood below."
     fit: clear
-    expresses: [remark:2.1512]
+    expresses: [remark:2.1512, remark:2.15121]
   - $id: plate:2.1514
     $type: Plate
     image: docs/illustrated/images/2.1514.webp
     illustrates: [remark:2.1514, remark:2.1515]
-    idea: "The plumb bob whose point reaches down to the head of the nail: the remark's feelers with which a picture touches reality."
-    fit: loose
-    expresses: [remark:2.1515]
+    idea: "The plumb bob hangs just short of the nail head, so the feelers with which a picture touches reality are not shown."
+    fit: none
   - $id: plate:2.16
     $type: Plate
     image: docs/illustrated/images/2.16.webp
@@ -218,14 +217,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.17.webp
     illustrates: [remark:2.17, remark:2.171, remark:2.172]
-    idea: "The shadow that repeats the wire pyramid's edges on the floor: the remark's picture that depicts what has a form it shares."
+    idea: "The shadow preserves which rods meet at the apex despite flattening the pyramid, illustrating the shared form that makes depiction possible."
     fit: loose
-    expresses: [remark:2.17]
+    expresses: [remark:2.17, remark:2.171]
   - $id: plate:2.173
     $type: Plate
     image: docs/illustrated/images/2.173.webp
     illustrates: [remark:2.173, remark:2.174]
-    idea: "The empty frame that takes in the island from inside the room: the remark's representation of a subject from a position outside it."
+    idea: "The frame indoors singles out the island from a place outside it: a likeness for a standpoint, though no representation is made."
     fit: loose
     expresses: [remark:2.173]
   - $id: plate:2.18
@@ -294,7 +293,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.032.webp
     illustrates: [remark:3.032, remark:3.0321]
-    idea: "The three prongs that turn into two beams: a figure that contradicts the laws of space, which lines can draw but no spatial thing can be."
+    idea: "Three rounded ends seem to become two beams because the lines admit conflicting readings, so no single spatial arrangement satisfies them all."
     fit: loose
     expresses: [remark:3.032, remark:3.0321]
   - $id: plate:3.04
@@ -307,14 +306,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.1.webp
     illustrates: [remark:3.1, remark:3.11]
-    idea: "The frame on a tripod that takes in a distant boat: the projection of a situation, though the frame is no spoken or written sign."
+    idea: "The frame on a tripod sights the boat like a line of projection; the spoken or written sign that projects a situation is missing."
     fit: loose
     expresses: [remark:3.11]
   - $id: plate:3.12
     $type: Plate
     image: docs/illustrated/images/3.12.webp
     illustrates: [remark:3.12]
-    idea: "The bird tracks across the snow: a perceptible sign that stands in a relation to the world, though no thought is expressed in them."
+    idea: "Bird tracks are perceptible marks connected with the world, though a sign used to express a thought is missing."
     fit: loose
     expresses: [remark:3.12]
   - $id: plate:3.13
@@ -362,7 +361,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.203.webp
     illustrates: [remark:3.203, remark:3.21, remark:3.22, remark:3.221]
-    idea: "The plate on the front of the closed box: a name that stands for an object, though the plate is blank and no name appears."
+    idea: "The closed box with a blank plate: an object with a place ready for its name, though no name is written there to represent it."
     fit: loose
     expresses: [remark:3.22]
   - $id: plate:3.23
@@ -408,14 +407,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.31.webp
     illustrates: [remark:3.31, remark:3.311, remark:3.312]
-    idea: "The gap in the row of like blocks: the place that stays variable while the rest of the expression stays constant."
+    idea: "The blocks on both sides of the gap stand for the constant expression, while the gap marks what can vary between propositions."
     fit: loose
     expresses: [remark:3.312]
   - $id: plate:3.313
     $type: Plate
     image: docs/illustrated/images/3.313.webp
     illustrates: [remark:3.313, remark:3.314]
-    idea: "The place with a loose thread after three buttons: a variable place in an expression, which different values can fill."
+    idea: "The three attached buttons represent the common expression, and each way of completing the row at the loose thread represents a proposition containing it."
     fit: loose
     expresses: [remark:3.313]
   - $id: plate:3.315
@@ -434,21 +433,21 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.32.webp
     illustrates: [remark:3.32, remark:3.321]
-    idea: "The two identical iron rings, one bare and one with keys: one and the same sign that belongs to two symbols which signify in different ways."
+    idea: "The two identical iron rings show one perceivable sign twice; only one holds keys, so a second, different way of signifying is merely suggested."
     fit: loose
     expresses: [remark:3.321]
   - $id: plate:3.322
     $type: Plate
     image: docs/illustrated/images/3.322.webp
     illustrates: [remark:3.322]
-    idea: "The ring on the door and the like ring on the threshold: the same sign with two modes of signification, which shows no common characteristic."
+    idea: "The door ring and the like ring on the threshold look like one sign twice; the sentence must supply their two modes of signification."
     fit: loose
     expresses: [remark:3.322]
   - $id: plate:3.323
     $type: Plate
     image: docs/illustrated/images/3.323.webp
     illustrates: [remark:3.323, remark:3.324]
-    idea: "A key lies across the keyhole of a loose plate; a word that belongs to different symbols, and the confusion this produces, are not shown."
+    idea: "A key lies across a keyhole beside a screw, with no repeated word in different logical roles to cause confusion."
     fit: none
   - $id: plate:3.325
     $type: Plate
@@ -507,9 +506,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.343.webp
     illustrates: [remark:3.343, remark:3.344]
-    idea: "The raised star on the stamp and the dark star on the lid: two signs that a rule translates, with the form they have in common."
+    idea: "The raised star and its imprint suggest a rule for translating a sign from relief into ink."
     fit: loose
-    expresses: [remark:3.343, remark:3.344]
+    expresses: [remark:3.343]
   - $id: plate:3.3441
     $type: Plate
     image: docs/illustrated/images/3.3441.webp
@@ -520,7 +519,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.4.webp
     illustrates: [remark:3.4, remark:3.41]
-    idea: "The points of the dividers that mark places on the chart: a proposition that determines a place in logical space by its co-ordinates."
+    idea: "A divider point set on the faint grid of the chart: the propositional sign, with its logical co-ordinates, determines a place in logical space."
     fit: loose
     expresses: [remark:3.4, remark:3.41]
   - $id: plate:3.411
@@ -540,7 +539,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.webp
     illustrates: [remark:4, remark:4.001]
-    idea: "The single line written in the open notebook: a proposition that holds a thought, while the totality of propositions is not shown."
+    idea: "The single handwritten line stands for a proposition that, taken with its sense, is itself a thought."
     fit: loose
     expresses: [remark:4]
   - $id: plate:4.002
@@ -561,8 +560,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.01.webp
     illustrates: [remark:4.01]
-    idea: "The gramophone and violin suggest one music in another form, but nothing visibly copies or models anything: the proposition as a model of reality is missing."
-    fit: none
+    idea: "The mould on the wall repeats the outline of the violin on the bench: a model that shares the form of what it stands for."
+    fit: loose
+    expresses: [remark:4.01]
   - $id: plate:4.011
     $type: Plate
     image: docs/illustrated/images/4.011.webp
@@ -594,16 +594,16 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.016.webp
     illustrates: [remark:4.016]
-    idea: "The bison drawn in outline on the cave wall: a picture script that depicts what it describes, the ancestor from which alphabetic script developed."
+    idea: "The bison outlined on the cave wall depicts directly, as hieroglyphic script depicts facts; no script and no development into an alphabet are shown."
     fit: loose
     expresses: [remark:4.016]
   - $id: plate:4.02
     $type: Plate
     image: docs/illustrated/images/4.02.webp
     illustrates: [remark:4.02, remark:4.021, remark:4.022]
-    idea: "The carved board shows a cabin, pines and a bending path that the fog path repeats: we read what it represents without any explanation."
+    idea: "We can read the winding route to the cabin on the board without explanation, even while fog hides the destination."
     fit: loose
-    expresses: [remark:4.021, remark:4.022]
+    expresses: [remark:4.02, remark:4.021, remark:4.022]
   - $id: plate:4.023
     $type: Plate
     image: docs/illustrated/images/4.023.webp
@@ -621,9 +621,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.025.webp
     illustrates: [remark:4.025, remark:4.026, remark:4.027]
-    idea: "A bean sprouts in the rain beside a toppled pot: something new comes up, but translation, words and explained constituents are missing."
-    fit: loose
-    expresses: [remark:4.027]
+    idea: "A bean sprouts in the rain beside a toppled pot; translation, dictionary, explained words and a proposition that communicates a new sense are all missing."
+    fit: none
   - $id: plate:4.03
     $type: Plate
     image: docs/illustrated/images/4.03.webp
@@ -656,7 +655,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.05.webp
     illustrates: [remark:4.05, remark:4.06, remark:4.061]
-    idea: "The balance with a stone in one pan and nothing in the other: something is compared and comes out one way, as reality is compared with propositions."
+    idea: "The balance is an instrument of comparison, as reality is compared with propositions; the empty pan leaves unshown what reality is compared with."
     fit: loose
     expresses: [remark:4.05]
   - $id: plate:4.062
@@ -684,7 +683,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.0641.webp
     illustrates: [remark:4.0641]
-    idea: "The paper disc lies outside the hole it was cut from: negation determines a logical place lying outside that of the negated proposition."
+    idea: "The card around the hole is everything outside the disc shaped place: negation determines a logical place described as lying outside that of the negated proposition."
     fit: loose
     expresses: [remark:4.0641]
   - $id: plate:4.1
@@ -705,14 +704,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.1122.webp
     illustrates: [remark:4.1122, remark:4.113, remark:4.114, remark:4.115, remark:4.116]
-    idea: "The fence running along the shore into fog: philosophy sets limits to a sphere."
+    idea: "The fence marks a boundary running across the meadow into the distance, as philosophy sets limits to the sphere of natural science and of what can be thought."
     fit: loose
     expresses: [remark:4.113, remark:4.114]
   - $id: plate:4.12
     $type: Plate
     image: docs/illustrated/images/4.12.webp
     illustrates: [remark:4.12]
-    idea: "The window's triangle reappears as the patch of light on the floor, shown from inside the roof: logical form that reality and picture share, seen only from within."
+    idea: "We see the lake only from inside the window frame and cannot step outside it, as propositions cannot station themselves outside logic to represent logical form."
     fit: loose
     expresses: [remark:4.12]
   - $id: plate:4.121
@@ -745,14 +744,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.1241.webp
     illustrates: [remark:4.1241, remark:4.125, remark:4.1251]
-    idea: "The forked twig and its forked shadow share one form: an internal relation between situations expresses itself as an internal relation between what represents them."
+    idea: "The relation between the two prongs reappears between their two shadows, as an internal relation between situations shows in an internal relation between propositions."
     fit: loose
     expresses: [remark:4.125]
   - $id: plate:4.1252
     $type: Plate
     image: docs/illustrated/images/4.1252.webp
     illustrates: [remark:4.1252]
-    idea: "Stone steps follow one another round the tower, each the next after the last: a series of forms ordered by an internal relation."
+    idea: "Each stone step rises one level above the one before it: a likeness for the rule that orders the terms of a series of forms."
     fit: loose
     expresses: [remark:4.1252]
   - $id: plate:4.126
@@ -786,7 +785,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.128.webp
     illustrates: [remark:4.128]
-    idea: "Pebbles cover the beach into the distance, too many to count and none standing out: logical forms are without number and none is pre-eminent."
+    idea: "The pebbles stretch beyond counting, suggesting logical forms without number, with no particular count singled out as fundamental."
     fit: loose
     expresses: [remark:4.128]
   - $id: plate:4.2
@@ -826,9 +825,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.27.webp
     illustrates: [remark:4.27, remark:4.28]
-    idea: "Four ovens in a row, shut, one loaf, empty, two loaves: a set of chambers filled or not, but the systematic combinations of existing and non-existing are missing."
-    fit: loose
-    expresses: [remark:4.27]
+    idea: "The oven chambers hold nothing, one loaf or two, or are shut; the combinations of existing and non-existing states of affairs are missing."
+    fit: none
   - $id: plate:4.3
     $type: Plate
     image: docs/illustrated/images/4.3.webp
@@ -899,7 +897,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.462.webp
     illustrates: [remark:4.462, remark:4.463]
-    idea: "The upright cup with room inside and the upturned cup that admits nothing stand for tautology, which admits all situations, and contradiction, which admits none."
+    idea: "The upturned solid dome leaves no room, like contradiction filling logical space; the cup holds only bounded room, so the unlimited openness of tautology is not shown."
     fit: loose
     expresses: [remark:4.462, remark:4.463]
   - $id: plate:4.464
@@ -912,7 +910,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.466.webp
     illustrates: [remark:4.466]
-    idea: "The two wheels whose teeth fit together stand for a determinate combination of signs matching a determinate combination of objects; the disintegration in tautology is missing."
+    idea: "The meshed wheels stand for a determinate combination of signs; the corresponding combination of meanings and the disintegration in tautology are missing."
     fit: loose
     expresses: [remark:4.466]
   - $id: plate:4.4661
@@ -958,7 +956,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.101.webp
     illustrates: [remark:5.101]
-    idea: "The chest with some compartments filled and others empty stands for a schema of 'T' and 'F' places; its twelve places match no list of truth-functions."
+    idea: "Reading occupied places as T and empty ones as F, the three rows give TFFT, FFFF and FTFT, three of the listed truth functions."
     fit: loose
     expresses: [remark:5.101]
   - $id: plate:5.11
@@ -992,7 +990,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.131.webp
     illustrates: [remark:5.131]
-    idea: "The lens on chain links that hold each other without any further tie stands for internal relations between the forms of propositions."
+    idea: "The interlocked chain links show one form holding another with no third tie; that the relation could not fail to hold, being internal, is not shown."
     fit: loose
     expresses: [remark:5.131]
   - $id: plate:5.1311
@@ -1007,7 +1005,7 @@ plates:
     illustrates: [remark:5.134, remark:5.135, remark:5.136, remark:5.1361]
     idea: "One swing is high while the other, on its own frame, hangs still: from the one nothing can be deduced about the other."
     fit: clear
-    expresses: [remark:5.134]
+    expresses: [remark:5.134, remark:5.135]
   - $id: plate:5.1362
     $type: Plate
     image: docs/illustrated/images/5.1362.webp
@@ -1038,13 +1036,13 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.151.webp
     illustrates: [remark:5.151, remark:5.1511]
-    idea: "Glass marbles lie where they rolled from a pouch; the count of 'T's in two columns and the ratio between them are missing."
+    idea: "The spilled marbles show neither the columns where r is true nor the fraction of those where s is also true."
     fit: none
   - $id: plate:5.152
     $type: Plate
     image: docs/illustrated/images/5.152.webp
     illustrates: [remark:5.152, remark:5.153]
-    idea: "The two drops forming on separate icicles stand for independent propositions, neither of which has anything in common with the other."
+    idea: "The two drops forming on separate icicles stand for independent propositions: whether one falls does not settle whether the other does."
     fit: loose
     expresses: [remark:5.152]
   - $id: plate:5.154
@@ -1058,7 +1056,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.155.webp
     illustrates: [remark:5.155]
-    idea: "The coin caught on edge in a seam evokes a chance event shaped by circumstances; the degree of probability that those circumstances give is missing."
+    idea: "The coins and the one stuck on edge recall tossing and circumstances that decide a fall; a particular event with a given degree of probability is not shown."
     fit: loose
     expresses: [remark:5.155]
   - $id: plate:5.156
@@ -1078,9 +1076,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.21.webp
     illustrates: [remark:5.21, remark:5.22, remark:5.23, remark:5.231]
-    idea: "The unfolding glider beside the folded one shows two shapes linked by folding: an operation is what must be done to one to make the other."
+    idea: "The creases on the partly unfolded glider show how folding relates the starting shape to the finished plane, as an operation relates its bases to its result."
     fit: loose
-    expresses: [remark:5.21, remark:5.23]
+    expresses: [remark:5.21, remark:5.22, remark:5.23]
   - $id: plate:5.232
     $type: Plate
     image: docs/illustrated/images/5.232.webp
@@ -1092,26 +1090,26 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.234.webp
     illustrates: [remark:5.234, remark:5.2341]
-    idea: "A curled shaving lies beside an unfinished violin body; truth-functions as results of operations on elementary propositions are missing."
+    idea: "A thin curled strip runs from an unfinished violin form; truth-functions as results of operations on elementary propositions are missing."
     fit: none
   - $id: plate:5.24
     $type: Plate
     image: docs/illustrated/images/5.24.webp
     illustrates: [remark:5.24, remark:5.241, remark:5.242]
-    idea: "The stamp that leaves one fish print after another in the clay: the operation that leads from one form to the next, and on to further ones."
-    fit: loose
-    expresses: [remark:5.242, remark:5.24]
+    idea: "The stamp leaves a row of identical fish; it shows one act repeated, but not an operation leading from one form to a different one."
+    fit: none
   - $id: plate:5.25
     $type: Plate
     image: docs/illustrated/images/5.25.webp
     illustrates: [remark:5.25, remark:5.251]
-    idea: "The hoops shrinking one after another along the wall form a series, but no operation and no result taken as its own base is visible."
-    fit: none
+    idea: "Imagine reducing each hoop to make the next smaller one, just as an operation can take its previous result as its base."
+    fit: loose
+    expresses: [remark:5.251]
   - $id: plate:5.252
     $type: Plate
     image: docs/illustrated/images/5.252.webp
     illustrates: [remark:5.252]
-    idea: "The locks that descend one below another to the water: the step from one term of a series to the next, possible only one operation at a time."
+    idea: "Each lock brings a boat to the starting level for the next, as one operation’s result supplies the base for the next step."
     fit: loose
     expresses: [remark:5.252]
   - $id: plate:5.2521
@@ -1132,9 +1130,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.253.webp
     illustrates: [remark:5.253, remark:5.254]
-    idea: "The two opposite bends after which the rope runs straight again: one operation counteracting another, so that both vanish from the result."
+    idea: "The rope bends one way, then back, and keeps its old line: one operation counteracting another; a sign that vanishes entirely is not shown."
     fit: loose
-    expresses: [remark:5.253, remark:5.254]
+    expresses: [remark:5.253]
   - $id: plate:5.3
     $type: Plate
     image: docs/illustrated/images/5.3.webp
@@ -1152,7 +1150,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.4.webp
     illustrates: [remark:5.4, remark:5.41]
-    idea: "The stamp's three identical leaf prints: results of operations that are one and the same truth-function, though the missing 'logical object' is not shown."
+    idea: "The stamp leaves three identical prints, recalling identical results; different operations yielding one truth-function and the absence of logical objects are not shown."
     fit: loose
     expresses: [remark:5.41]
   - $id: plate:5.42
@@ -1171,14 +1169,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.442.webp
     illustrates: [remark:5.442]
-    idea: "The closed folding rule, whose whole length is already in it: with a proposition we are already given the results of all operations on it."
+    idea: "The folded rule already contains its full length, as a proposition already gives the results of all truth-operations based on it."
     fit: loose
     expresses: [remark:5.442]
   - $id: plate:5.45
     $type: Plate
     image: docs/illustrated/images/5.45.webp
     illustrates: [remark:5.45]
-    idea: "The carving tools hung in order above the half-carved flower: primitive signs whose relative places and construction of logic must be shown clearly."
+    idea: "The tools hung in order stand for primitive signs in clear relative places, and the half-carved flower for logic being visibly constructed out of them."
     fit: loose
     expresses: [remark:5.45]
   - $id: plate:5.451
@@ -1210,16 +1208,16 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.461.webp
     illustrates: [remark:5.461, remark:5.4611]
-    idea: "The one band that holds three sacks together: the brackets that logical signs need, which group things and have no independent meaning."
+    idea: "The band groups the three sacks as brackets group the terms of a logical expression without conveying a meaning of their own."
     fit: loose
-    expresses: [remark:5.461, remark:5.4611]
+    expresses: [remark:5.461]
   - $id: plate:5.47
     $type: Plate
     image: docs/illustrated/images/5.47.webp
     illustrates: [remark:5.47, remark:5.471, remark:5.4711]
-    idea: "The empty type case with all its compartments ready: the general propositional form, which says in advance and all at once what any proposition can hold."
+    idea: "The empty type case displays its entire arrangement at once, suggesting that everything knowable in advance about propositional form can be stated together."
     fit: loose
-    expresses: [remark:5.47, remark:5.471]
+    expresses: [remark:5.47]
   - $id: plate:5.472
     $type: Plate
     image: docs/illustrated/images/5.472.webp
@@ -1265,7 +1263,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.502.webp
     illustrates: [remark:5.502, remark:5.503]
-    idea: "The three candle snuffers lying together: N applied to all the values of the variable at once, putting each of them out."
+    idea: "The three idle candle snuffers suggest putting out several flames; one operation negating all the values at once is not shown."
     fit: loose
     expresses: [remark:5.502]
   - $id: plate:5.51
@@ -1279,14 +1277,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.512.webp
     illustrates: [remark:5.512]
-    idea: "The dark feather and the pale feather: 'p' and '~p', one false when the other is true, though the common rule that negates is not shown."
+    idea: "The dark and the pale feather suggest the opposed pair p and not p; neither their opposite truth nor the common rule that negates is shown."
     fit: loose
     expresses: [remark:5.512]
   - $id: plate:5.513
     $type: Plate
     image: docs/illustrated/images/5.513.webp
     illustrates: [remark:5.513, remark:5.514, remark:5.515, remark:5.5151]
-    idea: "The balusters whose shadows repeat their pattern down the steps: the rules of a notation in which the sense of propositions is mirrored."
+    idea: "The evenly spaced balusters cast an evenly spaced pattern of shadows: loosely, rules of a notation in which the sense of propositions is mirrored."
     fit: loose
     expresses: [remark:5.514]
   - $id: plate:5.52
@@ -1305,20 +1303,19 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.524.webp
     illustrates: [remark:5.524, remark:5.525]
-    idea: "The dish full of clay balls beside an empty dish shows a whole collection and its absence, the opposite of being given all objects together with any."
+    idea: "A dish full of clay balls and an empty one show a collection and its lack, but not that being given any objects gives all of them."
     fit: none
   - $id: plate:5.526
     $type: Plate
     image: docs/illustrated/images/5.526.webp
     illustrates: [remark:5.526]
-    idea: "The net and its shadow on the empty court: the world described by a general mesh before any name is tied to a particular object."
-    fit: loose
-    expresses: [remark:5.526]
+    idea: "The net and its shadow on the empty court show no complete description of the world by generalized propositions, with or without names."
+    fit: none
   - $id: plate:5.5261
     $type: Plate
     image: docs/illustrated/images/5.5261.webp
     illustrates: [remark:5.5261, remark:5.5262]
-    idea: "The two separate shafts of light on the paving: 'φ' and 'x' in a fully generalized proposition, each independently related to the world."
+    idea: "The two separate shafts of light loosely suggest φ and x, each independently related to the world, though nothing joins them into one proposition."
     fit: loose
     expresses: [remark:5.5261]
   - $id: plate:5.53
@@ -1331,7 +1328,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.5301.webp
     illustrates: [remark:5.5301, remark:5.5302]
-    idea: "The two alike pine needles lying apart on the rock: two distinct objects that may share their properties and still be two, against Russell's definition of '='."
+    idea: "The two similar pine needles invite a question Russell’s definition rules out: could two distinct objects share every property?"
     fit: loose
     expresses: [remark:5.5302]
   - $id: plate:5.5303
@@ -1364,21 +1361,20 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.54.webp
     illustrates: [remark:5.54, remark:5.541]
-    idea: "The small envelope tucked inside a larger one: the remark's question how one proposition can occur in another."
+    idea: "The small envelope tucked inside a larger one: how at first sight one proposition seems to occur inside another, as in 'A believes that p'."
     fit: loose
-    expresses: [remark:5.54, remark:5.541]
+    expresses: [remark:5.541]
   - $id: plate:5.542
     $type: Plate
     image: docs/illustrated/images/5.542.webp
     illustrates: [remark:5.542]
-    idea: "The spoon that only seems to bend in water: the remark's clearer form behind 'A believes that p', which misleads at first sight."
-    fit: loose
-    expresses: [remark:5.542]
+    idea: "The spoon in the glass of water shows no correlation of one fact with another through their objects, as in 'p' says p."
+    fit: none
   - $id: plate:5.5421
     $type: Plate
     image: docs/illustrated/images/5.5421.webp
     illustrates: [remark:5.5421, remark:5.5422]
-    idea: "The teacup that is no longer a cup once broken into pieces: the remark's composite soul, which would no longer be a soul."
+    idea: "The broken teacup, now only separate pieces, loosely echoes the composite soul that is no longer a soul, though the remark concerns being composite, not being broken."
     fit: loose
     expresses: [remark:5.5421]
   - $id: plate:5.5423
@@ -1419,7 +1415,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.5561.webp
     illustrates: [remark:5.5561]
-    idea: "The closed shore around a lake holding four boats: the remark's empirical reality, limited by the totality of objects."
+    idea: "The closed lake holding four boats shows a bounded reality with its objects, though here the shore sets the limit rather than the totality of objects."
     fit: loose
     expresses: [remark:5.5561]
   - $id: plate:5.5562
@@ -1445,7 +1441,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.61.webp
     illustrates: [remark:5.61]
-    idea: "The drawing that stops where the lantern's light stops, with nothing seen from beyond: the remark's limits of the world, which logic cannot cross."
+    idea: "The lantern and surrounding shadows fade together into blank paper, suggesting that logic and the world share a limit."
     fit: loose
     expresses: [remark:5.61]
   - $id: plate:5.62
@@ -1473,9 +1469,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.6331.webp
     illustrates: [remark:5.6331, remark:5.634]
-    idea: "The telescope seen from the side, looking out at an island: the remark's eye as a thing apart from the form of what it sees."
-    fit: loose
-    expresses: [remark:5.6331]
+    idea: "The telescope shown beside what it looks at resembles the rejected diagram of an Eye before its visual field, so it does not show the remark."
+    fit: none
   - $id: plate:5.64
     $type: Plate
     image: docs/illustrated/images/5.64.webp
@@ -1589,7 +1584,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.124.webp
     illustrates: [remark:6.124]
-    idea: "The wooden scaffolding standing all round a brick chimney: the remark's scaffolding of the world, which the propositions of logic describe."
+    idea: "The wooden scaffolding around the chimney stands for the structure of the world that logical propositions represent."
     fit: clear
     expresses: [remark:6.124]
   - $id: plate:6.125
@@ -1637,9 +1632,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.211.webp
     illustrates: [remark:6.211, remark:6.22]
-    idea: "The counting frame with four beads on each wire, beside a closed book: mathematics as something used in real life, though no inference is shown."
+    idea: "The three wires with four beads each, grouped differently: the equations in which mathematics shows the logic of the world."
     fit: loose
-    expresses: [remark:6.211]
+    expresses: [remark:6.22]
   - $id: plate:6.23
     $type: Plate
     image: docs/illustrated/images/6.23.webp
@@ -1650,14 +1645,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.232.webp
     illustrates: [remark:6.232, remark:6.2321]
-    idea: "The two separate rails that run towards the same barn: the two expressions joined by an equation, which have the same meaning."
+    idea: "The two separate rails run on beside each other to the same point in the distance: the two expressions of an equation, which have the same meaning."
     fit: loose
     expresses: [remark:6.232]
   - $id: plate:6.2322
     $type: Plate
     image: docs/illustrated/images/6.2322.webp
     illustrates: [remark:6.2322, remark:6.2323]
-    idea: "The two matching half discs that read as one disc across the cupboard doors: the two expressions whose equivalence in meaning an equation marks."
+    idea: "The two mirrored halves, seen together across the doors as one disc: the point of view from which an equation takes two expressions as equivalent."
     fit: loose
     expresses: [remark:6.2323]
   - $id: plate:6.233
@@ -1666,12 +1661,12 @@ plates:
     illustrates: [remark:6.233, remark:6.2331, remark:6.234, remark:6.2341]
     idea: "The pale triangle that visibly fits the triangular opening without being tried in it: the intuition that the signs themselves provide, without experiment."
     fit: loose
-    expresses: [remark:6.233]
+    expresses: [remark:6.233, remark:6.2331]
   - $id: plate:6.24
     $type: Plate
     image: docs/illustrated/images/6.24.webp
     illustrates: [remark:6.24]
-    idea: "The stone balanced by two weights on the scales: the two expressions that can be substituted for one another."
+    idea: "The stone and the two weights that leave the beam level: either could stand in the other place for weight, as equal expressions can be substituted."
     fit: loose
     expresses: [remark:6.24]
   - $id: plate:6.241
@@ -1685,9 +1680,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.3.webp
     illustrates: [remark:6.3]
-    idea: "The marked measuring post standing in irregular ripples: what is subject to law, set against what is accidental."
-    fit: loose
-    expresses: [remark:6.3]
+    idea: "A graduated post and a tethered float stand in water; nothing shows the exploration of logic or that everything outside logic is accidental."
+    fit: none
   - $id: plate:6.31
     $type: Plate
     image: docs/illustrated/images/6.31.webp
@@ -1762,7 +1756,7 @@ plates:
     image: docs/illustrated/images/6.36311.webp
     illustrates: [remark:6.36311, remark:6.37]
     idea: "The lake before sunrise, with only a thin strip of light: the sun that we do not know will rise."
-    fit: clear
+    fit: loose
     expresses: [remark:6.36311]
   - $id: plate:6.371
     $type: Plate
@@ -1808,7 +1802,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.42.webp
     illustrates: [remark:6.42, remark:6.421]
-    idea: "The path that climbs towards the sunrise beyond the mountains: what is higher, which lies past anything that propositions can express."
+    idea: "The path climbs from the valley to the high cairn at sunrise: what is higher, which lies past anything that propositions can express."
     fit: loose
     expresses: [remark:6.42]
   - $id: plate:6.422
@@ -1822,14 +1816,14 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.43.webp
     illustrates: [remark:6.43, remark:6.431, remark:6.4311]
-    idea: "The empty chair casting a long shadow as the sun goes down: death, at which the world does not alter but comes to an end."
+    idea: "The empty chair facing the sunset: death, at which the world does not change but, for the one who sat there, ends."
     fit: loose
     expresses: [remark:6.431]
   - $id: plate:6.4312
     $type: Plate
     image: docs/illustrated/images/6.4312.webp
     illustrates: [remark:6.4312, remark:6.432]
-    idea: "The dripping icicle beside the closed pocket watch: time still passing, and the solution of life's riddle, which lies outside time."
+    idea: "The closed watch beside the dripping icicle: time that merely goes on solves no riddle, for the solution of life lies outside space and time."
     fit: loose
     expresses: [remark:6.4312]
   - $id: plate:6.4321
@@ -1849,9 +1843,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.5.webp
     illustrates: [remark:6.5]
-    idea: "The book laid face down beside a misty lake: the question and answer that cannot be put into words."
-    fit: loose
-    expresses: [remark:6.5]
+    idea: "A book lies face down beside a misty lake; nothing shows a question, an answer, or that the riddle does not exist."
+    fit: none
   - $id: plate:6.51
     $type: Plate
     image: docs/illustrated/images/6.51.webp
