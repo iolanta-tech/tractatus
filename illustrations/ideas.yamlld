@@ -1,3 +1,4 @@
+# Change the idea here first, then draw the picture from it: docs/illustrated/images/AGENTS.md
 "@context":
   "@vocab": "urn:tractatus:"
   plate: "urn:tractatus:plate:"
@@ -127,7 +128,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.0233.webp
     illustrates: [remark:2.0233, remark:2.02331]
-    idea: "The two pebbles of the same size and shape, side by side: the remark's two objects of the same form that differ only in being different."
+    idea: "The two pebbles of the same size and shape, side by side: the remark's two objects of the same logical form which, apart from their external properties, differ only in being different."
     fit: clear
     expresses: [remark:2.0233]
   - $id: plate:2.024
@@ -259,7 +260,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/2.221.webp
     illustrates: [remark:2.221, remark:2.222]
-    idea: "The sketch shows an island where the lake outside is empty: the remark's sense that disagrees with reality and so is false."
+    idea: "The sketch shows an island where the lake outside is empty: its sense, which is what it represents, disagrees with reality, so the sketch is false."
     fit: clear
     expresses: [remark:2.222]
   - $id: plate:2.223
@@ -480,7 +481,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/3.333.webp
     illustrates: [remark:3.333, remark:3.334]
-    idea: "The small frame inside the large one: the inner and outer function, alike in shape but not the same, since none can contain itself."
+    idea: "The small frame inside the large one: the inner and outer function share only the letter F, as the frames share only their look, since no function can contain itself."
     fit: loose
     expresses: [remark:3.333]
   - $id: plate:3.34
@@ -877,8 +878,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.45.webp
     illustrates: [remark:4.45]
-    idea: "The rows of pegs run from four down to none: the possible groups stand in a series."
-    fit: clear
+    idea: "The rows of pegs run from four down to none: one way to put the groups of truth-conditions in a series, by how many truth-possibilities each admits."
+    fit: loose
     expresses: [remark:4.45]
   - $id: plate:4.46
     $type: Plate
@@ -891,8 +892,9 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.461.webp
     illustrates: [remark:4.461, remark:4.4611]
-    idea: "The strap through one of two iron rings shows an incomplete fastening; tautology and contradiction saying nothing, being true always or never, is missing."
-    fit: none
+    idea: "The two halves, one with rain and one without, fill the whole sheet: to know that it is raining or not raining is to know nothing about the weather."
+    fit: clear
+    expresses: [remark:4.461]
   - $id: plate:4.462
     $type: Plate
     image: docs/illustrated/images/4.462.webp
@@ -910,7 +912,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.466.webp
     illustrates: [remark:4.466]
-    idea: "The meshed wheels stand for a determinate combination of signs; the corresponding combination of meanings and the disintegration in tautology are missing."
+    idea: "The meshed wheels can stand in only one way, like signs in a determinate combination; the loose wheels allow any arrangement, like signs that are not combined."
     fit: loose
     expresses: [remark:4.466]
   - $id: plate:4.4661
@@ -924,7 +926,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/4.5.webp
     illustrates: [remark:4.5]
-    idea: "The blank sheet in the press, ready for any print, stands for the general propositional form, which fits every possible sense without fixing one."
+    idea: "Every brick has the form of the empty mould, whatever mark it carries: the general propositional form, which can be foreseen for every proposition."
     fit: loose
     expresses: [remark:4.5]
   - $id: plate:4.51
@@ -1163,7 +1165,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.43.webp
     illustrates: [remark:5.43, remark:5.44, remark:5.441]
-    idea: "The rafters repeating into the distance above the sacks suggest endless consequences, but nothing shows that they all say the same thing, namely nothing."
+    idea: "The rafters repeating into the distance above the sacks suggest the endless consequences of one fact, but nothing shows that all the propositions of logic say the same thing, namely nothing."
     fit: none
   - $id: plate:5.442
     $type: Plate
@@ -1256,7 +1258,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/5.501.webp
     illustrates: [remark:5.501]
-    idea: "The five envelopes held in one rack, one of them opened: the terms of a bracketed expression, whose values are stipulated and represented together by a variable."
+    idea: "The five envelopes held in one rack, one of them opened: the propositions stipulated as the values of a variable, which represents them all together in the brackets."
     fit: loose
     expresses: [remark:5.501]
   - $id: plate:5.502
@@ -1488,7 +1490,7 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.001.webp
     illustrates: [remark:6.001, remark:6.002, remark:6.01]
-    idea: "A broad belt with a half twist runs between two pulleys in a mill; the remark's successive applications of N to elementary propositions are not shown."
+    idea: "A crossed belt runs round two pulleys in a mill; the remark's successive applications of N to elementary propositions are not shown."
     fit: none
   - $id: plate:6.02
     $type: Plate
@@ -1693,9 +1695,8 @@ plates:
     $type: Plate
     image: docs/illustrated/images/6.3211.webp
     illustrates: [remark:6.3211]
-    idea: "The meltwater that winds round the boulder and drops over the ledge, taking the easiest way: the law of least action."
-    fit: loose
-    expresses: [remark:6.3211]
+    idea: "The meltwater takes an easy way round the boulder, which only hints at the name 'law of least action'; that people surmised such a law before they knew exactly how it went is not shown."
+    fit: none
   - $id: plate:6.33
     $type: Plate
     image: docs/illustrated/images/6.33.webp
