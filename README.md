@@ -3,7 +3,7 @@
 The source of [tractatus.iolanta.tech](https://tractatus.iolanta.tech/), a site for reading Ludwig Wittgenstein's *Tractatus* in German, English, Spanish, Italian, Portuguese and Hindi.
 
 - **[Read and compare](https://tractatus.iolanta.tech/):** two editions side by side, remark by remark. Click a term to see every remark that has it in the German.
-- **[Illustrated book](https://tractatus.iolanta.tech/illustrated/):** the full text with pictures, on the web or as a [PDF](https://github.com/iolanta-tech/tractatus/releases/tag/book) for each edition, about 530 MB each.
+- **[Illustrated book](https://tractatus.iolanta.tech/illustrated/):** the full text with pictures, on the web or as a [PDF](https://github.com/iolanta-tech/tractatus/releases/tag/book) for each edition, about 115 MB each.
 - **[Data](https://tractatus.iolanta.tech/project/reuse/):** the editions and an index of German terms as a knowledge graph, which you can query with a coding agent.
 
 ## Work on the site
@@ -38,6 +38,7 @@ Each push to `main` runs the tests, prints the PDFs and publishes the site.
 | `docs/sources/` | Saved copies of the published sources |
 | `docs/illustrated/` | The illustrated book and its pictures |
 | `docs/project/decisions/` | Decisions about the site and its sources |
+| `illustrations/` | The idea behind each picture, as YAML-LD. It is not part of the site. |
 | `tractatus/` | Code that turns the graph into pages |
 | `jeeves/` | The `j` commands |
 
