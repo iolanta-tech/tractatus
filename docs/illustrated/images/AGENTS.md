@@ -78,6 +78,8 @@ Let the page supply the blank paper.
    `words_to`, and the drawing fades in below. Follow the [layout rules](../AGENTS.md).
 3. For edits, supply the original plate and keep the camera position, lens,
    framing, and lighting. Specify exactly which detail to change.
+   After a repair, look at the picture with strongly raised contrast. If an edge or a
+   change of colour shows around the repaired part, redraw the whole picture in one pass.
 4. Inspect the result at full size and at reading size. Trace supports,
    contact points, reflections across the waterline, and shadows from the
    light source. Count repeated details and match them to their reflections.
